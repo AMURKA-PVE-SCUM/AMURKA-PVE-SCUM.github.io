@@ -1,11 +1,11 @@
 {
-  "online": 3,
+  "online": 4,
   "players": [
     {
       "steamId": "76561198085989464",
       "name": "daimon",
       "sessionSeconds": 19,
-      "playTimeSeconds": 23550,
+      "playTimeSeconds": 23610,
       "money": 131746,
       "gold": 160,
       "fame": 497,
@@ -15,22 +15,32 @@
       "steamId": "76561198306951793",
       "name": "Maki",
       "sessionSeconds": 19,
-      "playTimeSeconds": 22835,
+      "playTimeSeconds": 22895,
       "money": 66282,
       "gold": 60,
       "fame": 187,
       "rank": 61
     },
     {
+      "steamId": "76561198163390099",
+      "name": "Vlad Wolf",
+      "sessionSeconds": 19,
+      "playTimeSeconds": 41528,
+      "money": 406005,
+      "gold": 100,
+      "fame": 334,
+      "rank": 37
+    },
+    {
       "steamId": "76561198037904934",
       "name": "Astaf",
       "sessionSeconds": 19,
-      "playTimeSeconds": 102546,
+      "playTimeSeconds": 102586,
       "money": 6175463,
       "gold": 1016,
       "fame": 10374,
       "rank": 17
     }
   ],
-  "updated": "2026-11-29T22:14:08.765Z"
+  "updated": "2026-11-29T22:15:08.779Z"
 }
