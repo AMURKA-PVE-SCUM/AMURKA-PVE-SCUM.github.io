@@ -22,6 +22,16 @@
     },
     {
       "rank": 3,
+      "steamId": "76561198083074543",
+      "name": "ShilkA",
+      "playTimeSeconds": 161389,
+      "money": 1652350,
+      "gold": 612,
+      "fame": 4846,
+      "isOnline": true
+    },
+    {
+      "rank": 4,
       "steamId": "76561199136246088",
       "name": "ҀSTEBASLO_64",
       "playTimeSeconds": 161376,
@@ -29,16 +39,6 @@
       "gold": 635,
       "fame": 14449,
       "isOnline": false
-    },
-    {
-      "rank": 4,
-      "steamId": "76561198083074543",
-      "name": "ShilkA",
-      "playTimeSeconds": 161329,
-      "money": 1652350,
-      "gold": 612,
-      "fame": 4846,
-      "isOnline": true
     },
     {
       "rank": 5,
@@ -54,7 +54,7 @@
       "rank": 6,
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
-      "playTimeSeconds": 151704,
+      "playTimeSeconds": 151764,
       "money": 1416179,
       "gold": 2335,
       "fame": 5380,
@@ -104,20 +104,20 @@
       "rank": 11,
       "steamId": "76561198120086834",
       "name": "Myp3ilka",
-      "playTimeSeconds": 121362,
+      "playTimeSeconds": 121403,
       "money": 3209209,
       "gold": 3332,
       "fame": 13058,
-      "isOnline": true
+      "isOnline": false
     },
     {
       "rank": 12,
       "steamId": "76561198179021974",
       "name": "ПОТАСКУШКА",
-      "playTimeSeconds": 119701,
+      "playTimeSeconds": 119761,
       "money": 919513,
       "gold": 301,
-      "fame": 1881,
+      "fame": 1882,
       "isOnline": true
     },
     {
@@ -154,7 +154,7 @@
       "rank": 16,
       "steamId": "76561198775651698",
       "name": "Добряк",
-      "playTimeSeconds": 102384,
+      "playTimeSeconds": 102444,
       "money": 4203678,
       "gold": 695,
       "fame": 16714,
@@ -164,7 +164,7 @@
       "rank": 17,
       "steamId": "76561198037904934",
       "name": "Astaf",
-      "playTimeSeconds": 95233,
+      "playTimeSeconds": 95293,
       "money": 6171763,
       "gold": 1006,
       "fame": 10320,
@@ -174,7 +174,7 @@
       "rank": 18,
       "steamId": "76561198790887864",
       "name": "Roma",
-      "playTimeSeconds": 93869,
+      "playTimeSeconds": 93929,
       "money": 4631289,
       "gold": 2153,
       "fame": 17634,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-11-29T20:04:07.647Z"
+  "updated": "2026-11-29T20:05:07.662Z"
 }
