@@ -1,21 +1,21 @@
 {
-  "online": 4,
+  "online": 5,
   "players": [
     {
       "steamId": "76561198085989464",
       "name": "daimon",
-      "sessionSeconds": 13,
-      "playTimeSeconds": 28403,
-      "money": 215612,
-      "gold": 165,
-      "fame": 510,
+      "sessionSeconds": 12,
+      "playTimeSeconds": 28463,
+      "money": 216612,
+      "gold": 170,
+      "fame": 520,
       "rank": 51
     },
     {
       "steamId": "76561198306951793",
       "name": "Maki",
-      "sessionSeconds": 13,
-      "playTimeSeconds": 27688,
+      "sessionSeconds": 12,
+      "playTimeSeconds": 27748,
       "money": 215507,
       "gold": 65,
       "fame": 200,
@@ -24,8 +24,8 @@
     {
       "steamId": "76561198037904934",
       "name": "Astaf",
-      "sessionSeconds": 13,
-      "playTimeSeconds": 107379,
+      "sessionSeconds": 12,
+      "playTimeSeconds": 107439,
       "money": 6176463,
       "gold": 1021,
       "fame": 10396,
@@ -34,13 +34,23 @@
     {
       "steamId": "76561199580351165",
       "name": "ШРинат",
-      "sessionSeconds": 13,
-      "playTimeSeconds": 38930,
-      "money": 4373633,
-      "gold": 6404,
-      "fame": 10050,
+      "sessionSeconds": 12,
+      "playTimeSeconds": 38990,
+      "money": 4374633,
+      "gold": 6409,
+      "fame": 10060,
       "rank": 42
+    },
+    {
+      "steamId": "76561198326110657",
+      "name": "Launcelit",
+      "sessionSeconds": 12,
+      "playTimeSeconds": 1461,
+      "money": 0,
+      "gold": 0,
+      "fame": 2,
+      "rank": 105
     }
   ],
-  "updated": "2026-11-29T23:35:09.462Z"
+  "updated": "2026-11-29T23:36:09.465Z"
 }
