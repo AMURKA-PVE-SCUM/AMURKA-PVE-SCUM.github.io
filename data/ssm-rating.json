@@ -2,22 +2,22 @@
   "leaderboard": [
     {
       "rank": 1,
+      "steamId": "76561199136246088",
+      "name": "ҀSTEBASLO_64",
+      "playTimeSeconds": 204292,
+      "money": 4281987,
+      "gold": 697,
+      "fame": 16393,
+      "isOnline": true
+    },
+    {
+      "rank": 2,
       "steamId": "76561198384962778",
       "name": "Рик",
       "playTimeSeconds": 204272,
       "money": 4187323,
       "gold": 3725,
       "fame": 15418,
-      "isOnline": false
-    },
-    {
-      "rank": 2,
-      "steamId": "76561199136246088",
-      "name": "ҀSTEBASLO_64",
-      "playTimeSeconds": 204258,
-      "money": 4281987,
-      "gold": 697,
-      "fame": 16393,
       "isOnline": false
     },
     {
@@ -74,7 +74,7 @@
       "rank": 8,
       "steamId": "76561198179021974",
       "name": "ПОТАСКУШКА",
-      "playTimeSeconds": 159744,
+      "playTimeSeconds": 159804,
       "money": 1156973,
       "gold": 356,
       "fame": 2061,
@@ -114,11 +114,11 @@
       "rank": 12,
       "steamId": "76561199486830797",
       "name": "yuriiermolenko861",
-      "playTimeSeconds": 135342,
+      "playTimeSeconds": 135376,
       "money": 1554426,
       "gold": 825,
       "fame": 65640,
-      "isOnline": false
+      "isOnline": true
     },
     {
       "rank": 13,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-11-30T18:03:17.817Z"
+  "updated": "2026-11-30T18:04:17.823Z"
 }
