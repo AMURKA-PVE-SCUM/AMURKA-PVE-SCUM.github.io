@@ -1,26 +1,36 @@
 {
-  "online": 2,
+  "online": 3,
   "players": [
+    {
+      "steamId": "76561198156438506",
+      "name": "Tema HANT",
+      "sessionSeconds": 129825,
+      "playTimeSeconds": 1466,
+      "money": 704155,
+      "gold": 321,
+      "fame": 2334,
+      "rank": 105
+    },
+    {
+      "steamId": "76561198922600933",
+      "name": "Лися",
+      "sessionSeconds": 129817,
+      "playTimeSeconds": 1296,
+      "money": 440749,
+      "gold": 222,
+      "fame": 1590,
+      "rank": 107
+    },
     {
       "steamId": "76561198868466279",
       "name": "RAFIK71REGION",
-      "sessionSeconds": 33119,
-      "playTimeSeconds": 8107,
+      "sessionSeconds": 33179,
+      "playTimeSeconds": 8127,
       "money": 4418,
       "gold": 10,
       "fame": 79,
       "rank": 85
-    },
-    {
-      "steamId": "76561198602908478",
-      "name": "Славян",
-      "sessionSeconds": 29,
-      "playTimeSeconds": 21412,
-      "money": 6003,
-      "gold": 25,
-      "fame": 181,
-      "rank": 64
     }
   ],
-  "updated": "2026-11-30T03:00:11.026Z"
+  "updated": "2026-11-30T03:01:11.034Z"
 }
