@@ -1,11 +1,11 @@
 {
-  "online": 4,
+  "online": 5,
   "players": [
     {
       "steamId": "76561198868466279",
       "name": "RAFIK71REGION",
-      "sessionSeconds": 34139,
-      "playTimeSeconds": 8953,
+      "sessionSeconds": 34199,
+      "playTimeSeconds": 9012,
       "money": 4418,
       "gold": 10,
       "fame": 80,
@@ -14,8 +14,8 @@
     {
       "steamId": "76561198602908478",
       "name": "Славян",
-      "sessionSeconds": 29,
-      "playTimeSeconds": 22218,
+      "sessionSeconds": 28,
+      "playTimeSeconds": 22277,
       "money": 7003,
       "gold": 30,
       "fame": 191,
@@ -24,23 +24,33 @@
     {
       "steamId": "76561198120086834",
       "name": "Myp3ilka",
-      "sessionSeconds": 29,
-      "playTimeSeconds": 124219,
+      "sessionSeconds": 28,
+      "playTimeSeconds": 124278,
       "money": 3211259,
       "gold": 3337,
       "fame": 13080,
-      "rank": 11
+      "rank": 10
     },
     {
       "steamId": "76561198054804619",
       "name": "Zephyr",
-      "sessionSeconds": 29,
-      "playTimeSeconds": 29630,
+      "sessionSeconds": 28,
+      "playTimeSeconds": 29689,
       "money": 675393,
       "gold": 185,
       "fame": 525,
       "rank": 52
+    },
+    {
+      "steamId": "76561199552589497",
+      "name": "Raskalbasman",
+      "sessionSeconds": 27,
+      "playTimeSeconds": 67189,
+      "money": 816372,
+      "gold": 1875,
+      "fame": 6376,
+      "rank": 23
     }
   ],
-  "updated": "2026-11-30T03:17:11.163Z"
+  "updated": "2026-11-30T03:18:11.175Z"
 }
