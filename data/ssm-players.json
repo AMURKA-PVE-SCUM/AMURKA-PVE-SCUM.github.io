@@ -1,21 +1,31 @@
 {
-  "online": 5,
+  "online": 6,
   "players": [
     {
       "steamId": "76561198156375337",
       "name": "Domo",
-      "sessionSeconds": 6600,
-      "playTimeSeconds": 28048,
+      "sessionSeconds": 6660,
+      "playTimeSeconds": 28108,
       "money": 4392956,
       "gold": 11615,
       "fame": 398,
       "rank": 60
     },
     {
+      "steamId": "76561198824083852",
+      "name": "Злой Корнишон",
+      "sessionSeconds": 4855,
+      "playTimeSeconds": 4050,
+      "money": 71641,
+      "gold": 20,
+      "fame": 449,
+      "rank": 103
+    },
+    {
       "steamId": "76561199068619753",
       "name": "Fobos",
-      "sessionSeconds": 1166,
-      "playTimeSeconds": 27402,
+      "sessionSeconds": 1226,
+      "playTimeSeconds": 27462,
       "money": 424741,
       "gold": 130,
       "fame": 755,
@@ -25,7 +35,7 @@
       "steamId": "76561198602908478",
       "name": "Славян",
       "sessionSeconds": 0,
-      "playTimeSeconds": 65336,
+      "playTimeSeconds": 65396,
       "money": 963912,
       "gold": 95,
       "fame": 709,
@@ -35,7 +45,7 @@
       "steamId": "76561198384962778",
       "name": "Рик",
       "sessionSeconds": 0,
-      "playTimeSeconds": 204812,
+      "playTimeSeconds": 204872,
       "money": 4187323,
       "gold": 3725,
       "fame": 15418,
@@ -45,12 +55,12 @@
       "steamId": "76561199136246088",
       "name": "ҀSTEBASLO_64",
       "sessionSeconds": 0,
-      "playTimeSeconds": 227135,
-      "money": 4579458,
+      "playTimeSeconds": 227195,
+      "money": 4584458,
       "gold": 732,
-      "fame": 17673,
+      "fame": 17698,
       "rank": 1
     }
   ],
-  "updated": "2026-12-01T06:13:23.859Z"
+  "updated": "2026-12-01T06:14:23.869Z"
 }
