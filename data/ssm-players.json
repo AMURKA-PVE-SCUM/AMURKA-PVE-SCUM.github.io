@@ -1,11 +1,11 @@
 {
-  "online": 10,
+  "online": 12,
   "players": [
     {
       "steamId": "76561199189470290",
       "name": "Konffetka",
-      "sessionSeconds": 11318,
-      "playTimeSeconds": 49058,
+      "sessionSeconds": 11378,
+      "playTimeSeconds": 49118,
       "money": 2065385,
       "gold": 242,
       "fame": 16065,
@@ -14,28 +14,38 @@
     {
       "steamId": "76561198723404339",
       "name": "САКУРА",
-      "sessionSeconds": 2559,
-      "playTimeSeconds": 2155,
+      "sessionSeconds": 2619,
+      "playTimeSeconds": 2215,
       "money": 1000,
       "gold": 5,
       "fame": 119,
       "rank": 110
     },
     {
+      "steamId": "76561198417191053",
+      "name": "DAV",
+      "sessionSeconds": 622,
+      "playTimeSeconds": 163,
+      "money": 0,
+      "gold": 0,
+      "fame": 102,
+      "rank": 129
+    },
+    {
       "steamId": "76561199122759200",
       "name": "VreDokimg",
       "sessionSeconds": 2,
-      "playTimeSeconds": 45121,
+      "playTimeSeconds": 45181,
       "money": 485983,
       "gold": 61,
       "fame": 416,
-      "rank": 48
+      "rank": 47
     },
     {
       "steamId": "76561199569191127",
       "name": "Mira",
       "sessionSeconds": 2,
-      "playTimeSeconds": 90645,
+      "playTimeSeconds": 90705,
       "money": 667728,
       "gold": 1120,
       "fame": 16452,
@@ -45,7 +55,7 @@
       "steamId": "76561198075815394",
       "name": "Raiden",
       "sessionSeconds": 2,
-      "playTimeSeconds": 165560,
+      "playTimeSeconds": 165620,
       "money": 2985842,
       "gold": 363,
       "fame": 8313,
@@ -55,7 +65,7 @@
       "steamId": "76561199136246088",
       "name": "ҀSTEBASLO_64",
       "sessionSeconds": 2,
-      "playTimeSeconds": 247927,
+      "playTimeSeconds": 247987,
       "money": 5025093,
       "gold": 557,
       "fame": 19074,
@@ -65,7 +75,7 @@
       "steamId": "76561198179021974",
       "name": "ПОТАСКУШКА",
       "sessionSeconds": 2,
-      "playTimeSeconds": 196408,
+      "playTimeSeconds": 196468,
       "money": 1281902,
       "gold": 406,
       "fame": 2256,
@@ -75,17 +85,17 @@
       "steamId": "76561198790887864",
       "name": "Roma",
       "sessionSeconds": 2,
-      "playTimeSeconds": 139196,
-      "money": 5231142,
+      "playTimeSeconds": 139256,
+      "money": 5232342,
       "gold": 2220,
-      "fame": 19349,
+      "fame": 19359,
       "rank": 16
     },
     {
       "steamId": "76561199480908551",
       "name": "gv_61 rus",
       "sessionSeconds": 2,
-      "playTimeSeconds": 51088,
+      "playTimeSeconds": 51148,
       "money": 1211957,
       "gold": 2132,
       "fame": 3319,
@@ -95,12 +105,22 @@
       "steamId": "76561198384962778",
       "name": "Рик",
       "sessionSeconds": 2,
-      "playTimeSeconds": 222379,
+      "playTimeSeconds": 222439,
       "money": 4284311,
       "gold": 3751,
       "fame": 15861,
       "rank": 2
+    },
+    {
+      "steamId": "76561199095490074",
+      "name": "KeKsIk",
+      "sessionSeconds": 2,
+      "playTimeSeconds": 74705,
+      "money": 473273,
+      "gold": 765,
+      "fame": 10345,
+      "rank": 25
     }
   ],
-  "updated": "2026-12-01T12:08:26.402Z"
+  "updated": "2026-12-01T12:09:26.408Z"
 }
