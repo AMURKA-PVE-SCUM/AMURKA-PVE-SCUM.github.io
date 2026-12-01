@@ -44,7 +44,7 @@
       "rank": 5,
       "steamId": "76561198695697712",
       "name": "Симон",
-      "playTimeSeconds": 220586,
+      "playTimeSeconds": 220646,
       "money": 1290404,
       "gold": 500,
       "fame": 2807,
@@ -64,7 +64,7 @@
       "rank": 7,
       "steamId": "76561198075815394",
       "name": "Raiden",
-      "playTimeSeconds": 193573,
+      "playTimeSeconds": 193633,
       "money": 3624160,
       "gold": 404,
       "fame": 9548,
@@ -82,6 +82,16 @@
     },
     {
       "rank": 9,
+      "steamId": "76561198083074543",
+      "name": "ShilkA",
+      "playTimeSeconds": 183478,
+      "money": 1705450,
+      "gold": 642,
+      "fame": 5139,
+      "isOnline": true
+    },
+    {
+      "rank": 10,
       "steamId": "76561198083018086",
       "name": "Fearless",
       "playTimeSeconds": 183464,
@@ -89,16 +99,6 @@
       "gold": 1493,
       "fame": 7436,
       "isOnline": false
-    },
-    {
-      "rank": 10,
-      "steamId": "76561198083074543",
-      "name": "ShilkA",
-      "playTimeSeconds": 183418,
-      "money": 1705450,
-      "gold": 642,
-      "fame": 5139,
-      "isOnline": true
     },
     {
       "rank": 11,
@@ -114,10 +114,10 @@
       "rank": 12,
       "steamId": "76561198790887864",
       "name": "Roma",
-      "playTimeSeconds": 162922,
-      "money": 5480422,
+      "playTimeSeconds": 162982,
+      "money": 5482422,
       "gold": 2252,
-      "fame": 20203,
+      "fame": 20223,
       "isOnline": true
     },
     {
@@ -134,7 +134,7 @@
       "rank": 14,
       "steamId": "76561198037904934",
       "name": "Astaf",
-      "playTimeSeconds": 152132,
+      "playTimeSeconds": 152192,
       "money": 1695763,
       "gold": 1081,
       "fame": 10636,
@@ -154,7 +154,7 @@
       "rank": 16,
       "steamId": "76561199032843848",
       "name": "Varlon",
-      "playTimeSeconds": 145616,
+      "playTimeSeconds": 145676,
       "money": 1434209,
       "gold": 209,
       "fame": 2864,
@@ -194,12 +194,12 @@
       "rank": 20,
       "steamId": "76561199569191127",
       "name": "Mira",
-      "playTimeSeconds": 104307,
+      "playTimeSeconds": 104367,
       "money": 1043289,
       "gold": 1135,
       "fame": 16599,
       "isOnline": true
     }
   ],
-  "updated": "2026-12-01T20:12:30.290Z"
+  "updated": "2026-12-01T20:13:30.296Z"
 }
