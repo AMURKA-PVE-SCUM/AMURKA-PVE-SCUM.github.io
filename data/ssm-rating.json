@@ -12,6 +12,16 @@
     },
     {
       "rank": 2,
+      "steamId": "76561198352984050",
+      "name": "Vlad",
+      "playTimeSeconds": 232631,
+      "money": 1974788,
+      "gold": 3390,
+      "fame": 7439,
+      "isOnline": true
+    },
+    {
+      "rank": 3,
       "steamId": "76561198384962778",
       "name": "Рик",
       "playTimeSeconds": 232613,
@@ -21,33 +31,23 @@
       "isOnline": false
     },
     {
-      "rank": 3,
-      "steamId": "76561198352984050",
-      "name": "Vlad",
-      "playTimeSeconds": 232572,
-      "money": 1974788,
-      "gold": 3390,
-      "fame": 7439,
-      "isOnline": true
-    },
-    {
       "rank": 4,
       "steamId": "76561198179021974",
       "name": "ПОТАСКУШКА",
-      "playTimeSeconds": 213316,
+      "playTimeSeconds": 213375,
       "money": 1286902,
       "gold": 431,
-      "fame": 2324,
+      "fame": 2325,
       "isOnline": true
     },
     {
       "rank": 5,
       "steamId": "76561198695697712",
       "name": "Симон",
-      "playTimeSeconds": 209765,
+      "playTimeSeconds": 209824,
       "money": 899436,
       "gold": 485,
-      "fame": 2652,
+      "fame": 2653,
       "isOnline": true
     },
     {
@@ -64,7 +64,7 @@
       "rank": 7,
       "steamId": "76561198075815394",
       "name": "Raiden",
-      "playTimeSeconds": 182854,
+      "playTimeSeconds": 182913,
       "money": 3233124,
       "gold": 388,
       "fame": 8881,
@@ -94,7 +94,7 @@
       "rank": 10,
       "steamId": "76561198083018086",
       "name": "Fearless",
-      "playTimeSeconds": 175363,
+      "playTimeSeconds": 175422,
       "money": 7633673,
       "gold": 1483,
       "fame": 7415,
@@ -104,7 +104,7 @@
       "rank": 11,
       "steamId": "76561199486830797",
       "name": "yuriiermolenko861",
-      "playTimeSeconds": 175306,
+      "playTimeSeconds": 175365,
       "money": 1978373,
       "gold": 830,
       "fame": 67389,
@@ -114,7 +114,7 @@
       "rank": 12,
       "steamId": "76561199758816988",
       "name": "Nikolai",
-      "playTimeSeconds": 161462,
+      "playTimeSeconds": 161521,
       "money": 575803,
       "gold": 703,
       "fame": 4843,
@@ -124,7 +124,7 @@
       "rank": 13,
       "steamId": "76561198790887864",
       "name": "Roma",
-      "playTimeSeconds": 152571,
+      "playTimeSeconds": 152630,
       "money": 5389042,
       "gold": 2237,
       "fame": 19833,
@@ -164,7 +164,7 @@
       "rank": 17,
       "steamId": "76561199032843848",
       "name": "Varlon",
-      "playTimeSeconds": 135706,
+      "playTimeSeconds": 135765,
       "money": 1300850,
       "gold": 194,
       "fame": 2774,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-01T17:08:28.787Z"
+  "updated": "2026-12-01T17:09:28.801Z"
 }
