@@ -2,10 +2,20 @@
   "online": 6,
   "players": [
     {
+      "steamId": "76561198163390099",
+      "name": "Vlad Wolf",
+      "sessionSeconds": 60,
+      "playTimeSeconds": 83190,
+      "money": 418005,
+      "gold": 160,
+      "fame": 500,
+      "rank": 23
+    },
+    {
       "steamId": "76561198120086834",
       "name": "Myp3ilka",
       "sessionSeconds": 6,
-      "playTimeSeconds": 178598,
+      "playTimeSeconds": 178657,
       "money": 3821195,
       "gold": 3412,
       "fame": 14587,
@@ -15,7 +25,7 @@
       "steamId": "76561199480908551",
       "name": "gv_61 rus",
       "sessionSeconds": 6,
-      "playTimeSeconds": 46117,
+      "playTimeSeconds": 46176,
       "money": 1103482,
       "gold": 2122,
       "fame": 3095,
@@ -25,8 +35,8 @@
       "steamId": "76561198695697712",
       "name": "Симон",
       "sessionSeconds": 6,
-      "playTimeSeconds": 182948,
-      "money": 583335,
+      "playTimeSeconds": 183007,
+      "money": 588075,
       "gold": 450,
       "fame": 2419,
       "rank": 5
@@ -35,32 +45,22 @@
       "steamId": "76561198029599248",
       "name": "DAI_DENEG",
       "sessionSeconds": 6,
-      "playTimeSeconds": 12188,
+      "playTimeSeconds": 12247,
       "money": 703990,
       "gold": 231,
       "fame": 1892,
-      "rank": 81
+      "rank": 80
     },
     {
       "steamId": "76561198137764401",
       "name": "ЛАСКА",
       "sessionSeconds": 6,
-      "playTimeSeconds": 46841,
+      "playTimeSeconds": 46900,
       "money": 121668,
       "gold": 36,
       "fame": 598,
       "rank": 40
-    },
-    {
-      "steamId": "76561198163390099",
-      "name": "Vlad Wolf",
-      "sessionSeconds": 0,
-      "playTimeSeconds": 83130,
-      "money": 417005,
-      "gold": 155,
-      "fame": 490,
-      "rank": 23
     }
   ],
-  "updated": "2026-12-01T04:06:22.831Z"
+  "updated": "2026-12-01T04:07:22.845Z"
 }
