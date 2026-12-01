@@ -1,21 +1,21 @@
 {
-  "online": 7,
+  "online": 8,
   "players": [
     {
       "steamId": "76561198085989464",
       "name": "daimon",
       "sessionSeconds": 6,
-      "playTimeSeconds": 54504,
+      "playTimeSeconds": 54564,
       "money": 259969,
       "gold": 205,
       "fame": 677,
-      "rank": 43
+      "rank": 42
     },
     {
       "steamId": "76561198975090556",
       "name": "Dimon_763rus",
       "sessionSeconds": 6,
-      "playTimeSeconds": 58004,
+      "playTimeSeconds": 58064,
       "money": 384184,
       "gold": 159,
       "fame": 1377,
@@ -25,7 +25,7 @@
       "steamId": "76561198306951793",
       "name": "Maki",
       "sessionSeconds": 6,
-      "playTimeSeconds": 52718,
+      "playTimeSeconds": 52778,
       "money": 376859,
       "gold": 100,
       "fame": 346,
@@ -35,7 +35,7 @@
       "steamId": "76561198314365447",
       "name": "GANORCI",
       "sessionSeconds": 6,
-      "playTimeSeconds": 18553,
+      "playTimeSeconds": 18613,
       "money": 13550,
       "gold": 25,
       "fame": 70,
@@ -45,7 +45,7 @@
       "steamId": "76561198330024864",
       "name": "Alcohol",
       "sessionSeconds": 6,
-      "playTimeSeconds": 25381,
+      "playTimeSeconds": 25441,
       "money": 17886,
       "gold": 35,
       "fame": 195,
@@ -55,7 +55,7 @@
       "steamId": "76561198846871689",
       "name": "THE_PAHA",
       "sessionSeconds": 6,
-      "playTimeSeconds": 7154,
+      "playTimeSeconds": 7214,
       "money": 1217912,
       "gold": 380,
       "fame": 1227,
@@ -65,12 +65,22 @@
       "steamId": "76561198037904934",
       "name": "Astaf",
       "sessionSeconds": 6,
-      "playTimeSeconds": 164444,
+      "playTimeSeconds": 164504,
       "money": 1974909,
       "gold": 1152,
       "fame": 10991,
       "rank": 13
+    },
+    {
+      "steamId": "76561199121448434",
+      "name": "PixelDrop",
+      "sessionSeconds": 6,
+      "playTimeSeconds": 5,
+      "money": 0,
+      "gold": 0,
+      "fame": 0,
+      "rank": 146
     }
   ],
-  "updated": "2026-12-01T23:43:32.034Z"
+  "updated": "2026-12-01T23:44:32.045Z"
 }
