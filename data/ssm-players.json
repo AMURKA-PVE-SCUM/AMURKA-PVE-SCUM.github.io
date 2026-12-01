@@ -1,11 +1,11 @@
 {
-  "online": 6,
+  "online": 7,
   "players": [
     {
       "steamId": "76561198156375337",
       "name": "Domo",
-      "sessionSeconds": 1860,
-      "playTimeSeconds": 23419,
+      "sessionSeconds": 1920,
+      "playTimeSeconds": 23479,
       "money": 4391956,
       "gold": 11610,
       "fame": 385,
@@ -14,8 +14,8 @@
     {
       "steamId": "76561199136246088",
       "name": "ҀSTEBASLO_64",
-      "sessionSeconds": 261,
-      "playTimeSeconds": 222842,
+      "sessionSeconds": 321,
+      "playTimeSeconds": 222902,
       "money": 4543259,
       "gold": 722,
       "fame": 17510,
@@ -24,19 +24,29 @@
     {
       "steamId": "76561198824083852",
       "name": "Злой Корнишон",
-      "sessionSeconds": 54,
-      "playTimeSeconds": 71,
+      "sessionSeconds": 114,
+      "playTimeSeconds": 131,
       "money": 70641,
       "gold": 15,
       "fame": 437,
-      "rank": 129
+      "rank": 128
+    },
+    {
+      "steamId": "76561198834394431",
+      "name": "GroM",
+      "sessionSeconds": 45,
+      "playTimeSeconds": 50691,
+      "money": 3273,
+      "gold": 70,
+      "fame": 188,
+      "rank": 37
     },
     {
       "steamId": "76561199480908551",
       "name": "gv_61 rus",
       "sessionSeconds": 6,
-      "playTimeSeconds": 48996,
-      "money": 1202523,
+      "playTimeSeconds": 49056,
+      "money": 1200257,
       "gold": 2127,
       "fame": 3187,
       "rank": 40
@@ -45,22 +55,22 @@
       "steamId": "76561198695697712",
       "name": "Симон",
       "sessionSeconds": 6,
-      "playTimeSeconds": 185827,
+      "playTimeSeconds": 185887,
       "money": 588364,
       "gold": 455,
-      "fame": 2446,
+      "fame": 2447,
       "rank": 5
     },
     {
       "steamId": "76561198137764401",
       "name": "ЛАСКА",
       "sessionSeconds": 6,
-      "playTimeSeconds": 49720,
+      "playTimeSeconds": 49780,
       "money": 134771,
       "gold": 41,
       "fame": 611,
       "rank": 38
     }
   ],
-  "updated": "2026-12-01T04:54:23.176Z"
+  "updated": "2026-12-01T04:55:23.184Z"
 }
