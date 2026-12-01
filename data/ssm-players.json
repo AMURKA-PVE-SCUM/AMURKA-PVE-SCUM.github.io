@@ -1,26 +1,36 @@
 {
-  "online": 2,
+  "online": 3,
   "players": [
     {
       "steamId": "76561198156375337",
       "name": "Domo",
-      "sessionSeconds": 6000,
-      "playTimeSeconds": 27449,
+      "sessionSeconds": 6060,
+      "playTimeSeconds": 27509,
       "money": 4392956,
       "gold": 11615,
       "fame": 398,
       "rank": 62
     },
     {
+      "steamId": "76561199068619753",
+      "name": "Fobos",
+      "sessionSeconds": 626,
+      "playTimeSeconds": 26863,
+      "money": 424741,
+      "gold": 130,
+      "fame": 755,
+      "rank": 63
+    },
+    {
       "steamId": "76561198602908478",
       "name": "Славян",
       "sessionSeconds": 1,
-      "playTimeSeconds": 64737,
+      "playTimeSeconds": 64797,
       "money": 963912,
       "gold": 95,
       "fame": 708,
-      "rank": 28
+      "rank": 27
     }
   ],
-  "updated": "2026-12-01T06:03:23.792Z"
+  "updated": "2026-12-01T06:04:23.798Z"
 }
