@@ -1,16 +1,26 @@
 {
-  "online": 1,
+  "online": 2,
   "players": [
     {
       "steamId": "76561198120086834",
       "name": "Myp3ilka",
       "sessionSeconds": 15,
-      "playTimeSeconds": 173981,
+      "playTimeSeconds": 174041,
       "money": 3668426,
       "gold": 3407,
       "fame": 14264,
       "rank": 8
+    },
+    {
+      "steamId": "76561198137764401",
+      "name": "ЛАСКА",
+      "sessionSeconds": 15,
+      "playTimeSeconds": 42471,
+      "money": 233941,
+      "gold": 16,
+      "fame": 578,
+      "rank": 47
     }
   ],
-  "updated": "2026-12-01T02:40:22.103Z"
+  "updated": "2026-12-01T02:41:22.116Z"
 }
