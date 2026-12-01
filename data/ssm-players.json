@@ -1,11 +1,11 @@
 {
-  "online": 7,
+  "online": 6,
   "players": [
     {
       "steamId": "76561198156375337",
       "name": "Domo",
-      "sessionSeconds": 2940,
-      "playTimeSeconds": 24495,
+      "sessionSeconds": 3000,
+      "playTimeSeconds": 24555,
       "money": 4391956,
       "gold": 11610,
       "fame": 386,
@@ -14,18 +14,18 @@
     {
       "steamId": "76561199136246088",
       "name": "ҀSTEBASLO_64",
-      "sessionSeconds": 1341,
-      "playTimeSeconds": 223918,
-      "money": 4557318,
+      "sessionSeconds": 1401,
+      "playTimeSeconds": 223978,
+      "money": 4559918,
       "gold": 727,
-      "fame": 17520,
+      "fame": 17530,
       "rank": 1
     },
     {
       "steamId": "76561198824083852",
       "name": "Злой Корнишон",
-      "sessionSeconds": 1134,
-      "playTimeSeconds": 1147,
+      "sessionSeconds": 1194,
+      "playTimeSeconds": 1207,
       "money": 70641,
       "gold": 15,
       "fame": 438,
@@ -34,8 +34,8 @@
     {
       "steamId": "76561198834394431",
       "name": "GroM",
-      "sessionSeconds": 795,
-      "playTimeSeconds": 51564,
+      "sessionSeconds": 855,
+      "playTimeSeconds": 51624,
       "money": 3273,
       "gold": 70,
       "fame": 188,
@@ -44,8 +44,8 @@
     {
       "steamId": "76561199480908551",
       "name": "gv_61 rus",
-      "sessionSeconds": 4,
-      "playTimeSeconds": 50072,
+      "sessionSeconds": 5,
+      "playTimeSeconds": 50132,
       "money": 1203957,
       "gold": 2132,
       "fame": 3309,
@@ -54,23 +54,13 @@
     {
       "steamId": "76561198695697712",
       "name": "Симон",
-      "sessionSeconds": 4,
-      "playTimeSeconds": 186903,
+      "sessionSeconds": 5,
+      "playTimeSeconds": 186963,
       "money": 588364,
       "gold": 455,
       "fame": 2446,
       "rank": 5
-    },
-    {
-      "steamId": "76561198137764401",
-      "name": "ЛАСКА",
-      "sessionSeconds": 4,
-      "playTimeSeconds": 50796,
-      "money": 141584,
-      "gold": 41,
-      "fame": 612,
-      "rank": 37
     }
   ],
-  "updated": "2026-12-01T05:12:23.343Z"
+  "updated": "2026-12-01T05:13:23.358Z"
 }
