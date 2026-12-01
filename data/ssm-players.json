@@ -1,16 +1,26 @@
 {
-  "online": 1,
+  "online": 2,
   "players": [
     {
       "steamId": "76561198274455117",
       "name": "Baba_Yaga",
-      "sessionSeconds": 4,
-      "playTimeSeconds": 52581,
+      "sessionSeconds": 16,
+      "playTimeSeconds": 52643,
       "money": 875937,
       "gold": 166,
       "fame": 1053,
       "rank": 37
+    },
+    {
+      "steamId": "76561198352984050",
+      "name": "Vlad",
+      "sessionSeconds": 14,
+      "playTimeSeconds": 210785,
+      "money": 1907939,
+      "gold": 3360,
+      "fame": 7359,
+      "rank": 3
     }
   ],
-  "updated": "2026-12-01T09:02:25.067Z"
+  "updated": "2026-12-01T09:03:25.069Z"
 }
