@@ -1,11 +1,11 @@
 {
-  "online": 15,
+  "online": 11,
   "players": [
     {
       "steamId": "76561198083018086",
       "name": "Fearless",
-      "sessionSeconds": 2299,
-      "playTimeSeconds": 191770,
+      "sessionSeconds": 2359,
+      "playTimeSeconds": 191830,
       "money": 7849418,
       "gold": 1504,
       "fame": 7664,
@@ -14,8 +14,8 @@
     {
       "steamId": "76561198198157306",
       "name": "alekx838",
-      "sessionSeconds": 1822,
-      "playTimeSeconds": 104272,
+      "sessionSeconds": 1882,
+      "playTimeSeconds": 104332,
       "money": 2151348,
       "gold": 1096,
       "fame": 6795,
@@ -24,8 +24,8 @@
     {
       "steamId": "76561199552589497",
       "name": "Raskalbasman",
-      "sessionSeconds": 1433,
-      "playTimeSeconds": 101521,
+      "sessionSeconds": 1493,
+      "playTimeSeconds": 101581,
       "money": 853842,
       "gold": 1925,
       "fame": 6650,
@@ -34,8 +34,8 @@
     {
       "steamId": "76561198602908478",
       "name": "Славян",
-      "sessionSeconds": 736,
-      "playTimeSeconds": 143523,
+      "sessionSeconds": 796,
+      "playTimeSeconds": 143583,
       "money": 1085379,
       "gold": 226,
       "fame": 1395,
@@ -44,78 +44,38 @@
     {
       "steamId": "76561199486830797",
       "name": "yuriiermolenko861",
-      "sessionSeconds": 204,
-      "playTimeSeconds": 184653,
+      "sessionSeconds": 264,
+      "playTimeSeconds": 184713,
       "money": 2075655,
       "gold": 845,
       "fame": 67605,
       "rank": 12
     },
     {
-      "steamId": "76561198695697712",
-      "name": "Симон",
-      "sessionSeconds": 16,
-      "playTimeSeconds": 229104,
-      "money": 1696867,
-      "gold": 515,
-      "fame": 2856,
-      "rank": 5
-    },
-    {
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
       "sessionSeconds": 16,
-      "playTimeSeconds": 238678,
+      "playTimeSeconds": 238738,
       "money": 1497434,
       "gold": 3470,
       "fame": 5510,
       "rank": 4
     },
     {
-      "steamId": "76561198314365447",
-      "name": "GANORCI",
-      "sessionSeconds": 16,
-      "playTimeSeconds": 48603,
-      "money": 20055,
-      "gold": 65,
-      "fame": 203,
-      "rank": 56
-    },
-    {
-      "steamId": "76561198352984050",
-      "name": "Vlad",
-      "sessionSeconds": 16,
-      "playTimeSeconds": 268356,
-      "money": 1999080,
-      "gold": 3435,
-      "fame": 7558,
-      "rank": 2
-    },
-    {
       "steamId": "76561198083074543",
       "name": "ShilkA",
       "sessionSeconds": 16,
-      "playTimeSeconds": 218501,
-      "money": 334150,
+      "playTimeSeconds": 218561,
+      "money": 334062,
       "gold": 589,
       "fame": 5691,
       "rank": 7
     },
     {
-      "steamId": "76561198330024864",
-      "name": "Alcohol",
-      "sessionSeconds": 16,
-      "playTimeSeconds": 58889,
-      "money": 19119,
-      "gold": 80,
-      "fame": 327,
-      "rank": 42
-    },
-    {
       "steamId": "76561199557062401",
       "name": "Halloween",
       "sessionSeconds": 16,
-      "playTimeSeconds": 8878,
+      "playTimeSeconds": 8938,
       "money": 2000,
       "gold": 10,
       "fame": 135,
@@ -125,32 +85,32 @@
       "steamId": "76561199032843848",
       "name": "Varlon",
       "sessionSeconds": 16,
-      "playTimeSeconds": 157234,
+      "playTimeSeconds": 157294,
       "money": 1317897,
       "gold": 224,
       "fame": 3008,
       "rank": 15
     },
     {
-      "steamId": "76561198790887864",
-      "name": "Roma",
-      "sessionSeconds": 16,
-      "playTimeSeconds": 189214,
-      "money": 5664613,
-      "gold": 2287,
-      "fame": 20952,
-      "rank": 10
-    },
-    {
       "steamId": "76561198707187491",
       "name": "75iness",
       "sessionSeconds": 16,
-      "playTimeSeconds": 7397,
+      "playTimeSeconds": 7457,
       "money": 600182,
       "gold": 143,
       "fame": 1269,
       "rank": 105
+    },
+    {
+      "steamId": "76561198352984050",
+      "name": "Vlad",
+      "sessionSeconds": null,
+      "playTimeSeconds": 268415,
+      "money": 1999080,
+      "gold": 3435,
+      "fame": 7558,
+      "rank": 2
     }
   ],
-  "updated": "2026-12-02T17:58:40.179Z"
+  "updated": "2026-12-02T17:59:40.186Z"
 }
