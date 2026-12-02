@@ -1,11 +1,11 @@
 {
-  "online": 8,
+  "online": 9,
   "players": [
     {
       "steamId": "76561198352984050",
       "name": "Vlad",
       "sessionSeconds": 7,
-      "playTimeSeconds": 248251,
+      "playTimeSeconds": 248313,
       "money": 1978788,
       "gold": 3410,
       "fame": 7491,
@@ -15,7 +15,7 @@
       "steamId": "76561198029476275",
       "name": "XEH",
       "sessionSeconds": 7,
-      "playTimeSeconds": 35930,
+      "playTimeSeconds": 35992,
       "money": 1734325,
       "gold": 1198,
       "fame": 6494,
@@ -25,17 +25,17 @@
       "steamId": "76561198054804619",
       "name": "Zephyr",
       "sessionSeconds": 7,
-      "playTimeSeconds": 41966,
+      "playTimeSeconds": 42028,
       "money": 799299,
       "gold": 300,
-      "fame": 592,
+      "fame": 593,
       "rank": 58
     },
     {
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
       "sessionSeconds": 7,
-      "playTimeSeconds": 201234,
+      "playTimeSeconds": 201296,
       "money": 1517297,
       "gold": 3420,
       "fame": 5414,
@@ -45,7 +45,7 @@
       "steamId": "76561198611677089",
       "name": "Love",
       "sessionSeconds": 7,
-      "playTimeSeconds": 54759,
+      "playTimeSeconds": 54821,
       "money": 28470,
       "gold": 80,
       "fame": 345,
@@ -55,17 +55,17 @@
       "steamId": "76561199136246088",
       "name": "ҀSTEBASLO_64",
       "sessionSeconds": 7,
-      "playTimeSeconds": 264277,
-      "money": 5302862,
+      "playTimeSeconds": 264339,
+      "money": 5304962,
       "gold": 582,
-      "fame": 19922,
+      "fame": 19942,
       "rank": 1
     },
     {
       "steamId": "76561198602908478",
       "name": "Славян",
       "sessionSeconds": 7,
-      "playTimeSeconds": 112351,
+      "playTimeSeconds": 112413,
       "money": 1073045,
       "gold": 171,
       "fame": 1213,
@@ -75,12 +75,22 @@
       "steamId": "76561198978639910",
       "name": "Dragun",
       "sessionSeconds": 7,
-      "playTimeSeconds": 6848,
+      "playTimeSeconds": 6910,
       "money": 2900,
       "gold": 15,
       "fame": 58,
       "rank": 101
+    },
+    {
+      "steamId": "76561198181830155",
+      "name": "Tuman",
+      "sessionSeconds": 7,
+      "playTimeSeconds": 19806,
+      "money": 103361,
+      "gold": 25,
+      "fame": 181,
+      "rank": 77
     }
   ],
-  "updated": "2026-12-02T05:51:35.015Z"
+  "updated": "2026-12-02T05:52:35.023Z"
 }
