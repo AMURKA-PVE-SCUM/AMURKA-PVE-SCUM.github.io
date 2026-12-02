@@ -1,16 +1,46 @@
 {
-  "online": 1,
+  "online": 4,
   "players": [
+    {
+      "steamId": "76561199552589497",
+      "name": "Raskalbasman",
+      "sessionSeconds": 1793,
+      "playTimeSeconds": 101750,
+      "money": 853842,
+      "gold": 1925,
+      "fame": 6650,
+      "rank": 25
+    },
     {
       "steamId": "76561198695697712",
       "name": "Симон",
       "sessionSeconds": 16,
-      "playTimeSeconds": 229223,
+      "playTimeSeconds": 229282,
       "money": 1696867,
       "gold": 515,
       "fame": 2856,
       "rank": 5
+    },
+    {
+      "steamId": "76561199557062401",
+      "name": "Halloween",
+      "sessionSeconds": 16,
+      "playTimeSeconds": 9117,
+      "money": 2000,
+      "gold": 10,
+      "fame": 135,
+      "rank": 100
+    },
+    {
+      "steamId": "76561198352984050",
+      "name": "Vlad",
+      "sessionSeconds": 4,
+      "playTimeSeconds": 268419,
+      "money": 1999080,
+      "gold": 3435,
+      "fame": 7558,
+      "rank": 2
     }
   ],
-  "updated": "2026-12-02T18:03:40.216Z"
+  "updated": "2026-12-02T18:04:40.221Z"
 }
