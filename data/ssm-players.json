@@ -1,31 +1,31 @@
 {
-  "online": 7,
+  "online": 8,
   "players": [
     {
       "steamId": "76561198352984050",
       "name": "Vlad",
-      "sessionSeconds": 11,
-      "playTimeSeconds": 245797,
+      "sessionSeconds": 10,
+      "playTimeSeconds": 245857,
       "money": 1977788,
       "gold": 3405,
-      "fame": 7478,
+      "fame": 7479,
       "rank": 2
     },
     {
       "steamId": "76561198029476275",
       "name": "XEH",
-      "sessionSeconds": 11,
-      "playTimeSeconds": 33476,
+      "sessionSeconds": 10,
+      "playTimeSeconds": 33536,
       "money": 1726862,
       "gold": 1193,
-      "fame": 6455,
+      "fame": 6458,
       "rank": 65
     },
     {
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
-      "sessionSeconds": 11,
-      "playTimeSeconds": 198810,
+      "sessionSeconds": 10,
+      "playTimeSeconds": 198870,
       "money": 1516297,
       "gold": 3415,
       "fame": 5402,
@@ -34,8 +34,8 @@
     {
       "steamId": "76561198775651698",
       "name": "Добряк",
-      "sessionSeconds": 11,
-      "playTimeSeconds": 143572,
+      "sessionSeconds": 10,
+      "playTimeSeconds": 143632,
       "money": 514980,
       "gold": 755,
       "fame": 18918,
@@ -44,8 +44,8 @@
     {
       "steamId": "76561198978639910",
       "name": "Dragun",
-      "sessionSeconds": 11,
-      "playTimeSeconds": 6514,
+      "sessionSeconds": 10,
+      "playTimeSeconds": 6574,
       "money": 2900,
       "gold": 15,
       "fame": 58,
@@ -54,8 +54,8 @@
     {
       "steamId": "76561198611677089",
       "name": "Love",
-      "sessionSeconds": 11,
-      "playTimeSeconds": 52665,
+      "sessionSeconds": 10,
+      "playTimeSeconds": 52725,
       "money": 27470,
       "gold": 75,
       "fame": 333,
@@ -64,13 +64,23 @@
     {
       "steamId": "76561198054804619",
       "name": "Zephyr",
-      "sessionSeconds": 11,
-      "playTimeSeconds": 39512,
+      "sessionSeconds": 10,
+      "playTimeSeconds": 39572,
       "money": 798299,
       "gold": 295,
       "fame": 571,
       "rank": 60
+    },
+    {
+      "steamId": "76561198602908478",
+      "name": "Славян",
+      "sessionSeconds": 0,
+      "playTimeSeconds": 111087,
+      "money": 1073045,
+      "gold": 171,
+      "fame": 1212,
+      "rank": 20
     }
   ],
-  "updated": "2026-12-02T05:10:34.710Z"
+  "updated": "2026-12-02T05:11:34.720Z"
 }
