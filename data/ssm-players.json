@@ -1,11 +1,11 @@
 {
-  "online": 2,
+  "online": 4,
   "players": [
     {
       "steamId": "76561198022523272",
       "name": "Tolikx201",
-      "sessionSeconds": 13,
-      "playTimeSeconds": 11316,
+      "sessionSeconds": 22,
+      "playTimeSeconds": 11376,
       "money": 18441,
       "gold": 147,
       "fame": 557,
@@ -14,13 +14,33 @@
     {
       "steamId": "76561198805051788",
       "name": "ТОПОР",
-      "sessionSeconds": 3,
-      "playTimeSeconds": 4343,
+      "sessionSeconds": 22,
+      "playTimeSeconds": 4403,
       "money": 4700,
       "gold": 25,
       "fame": 80,
-      "rank": 114
+      "rank": 113
+    },
+    {
+      "steamId": "76561198083018086",
+      "name": "Fearless",
+      "sessionSeconds": 22,
+      "playTimeSeconds": 187178,
+      "money": 7862458,
+      "gold": 1499,
+      "fame": 7649,
+      "rank": 9
+    },
+    {
+      "steamId": "76561198695697712",
+      "name": "Симон",
+      "sessionSeconds": 3,
+      "playTimeSeconds": 224310,
+      "money": 1693567,
+      "gold": 505,
+      "fame": 2822,
+      "rank": 5
     }
   ],
-  "updated": "2026-12-02T16:37:39.561Z"
+  "updated": "2026-12-02T16:38:39.574Z"
 }
