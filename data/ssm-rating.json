@@ -14,7 +14,7 @@
       "rank": 2,
       "steamId": "76561198352984050",
       "name": "Vlad",
-      "playTimeSeconds": 266259,
+      "playTimeSeconds": 266318,
       "money": 1999080,
       "gold": 3435,
       "fame": 7557,
@@ -34,7 +34,7 @@
       "rank": 4,
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
-      "playTimeSeconds": 236581,
+      "playTimeSeconds": 236640,
       "money": 1496434,
       "gold": 3465,
       "fame": 5499,
@@ -44,7 +44,7 @@
       "rank": 5,
       "steamId": "76561198695697712",
       "name": "Симон",
-      "playTimeSeconds": 227007,
+      "playTimeSeconds": 227066,
       "money": 1694567,
       "gold": 510,
       "fame": 2835,
@@ -64,7 +64,7 @@
       "rank": 7,
       "steamId": "76561198083074543",
       "name": "ShilkA",
-      "playTimeSeconds": 216404,
+      "playTimeSeconds": 216463,
       "money": 325462,
       "gold": 590,
       "fame": 5643,
@@ -84,7 +84,7 @@
       "rank": 9,
       "steamId": "76561198083018086",
       "name": "Fearless",
-      "playTimeSeconds": 189673,
+      "playTimeSeconds": 189732,
       "money": 7849418,
       "gold": 1504,
       "fame": 7661,
@@ -94,7 +94,7 @@
       "rank": 10,
       "steamId": "76561198790887864",
       "name": "Roma",
-      "playTimeSeconds": 187117,
+      "playTimeSeconds": 187176,
       "money": 5664613,
       "gold": 2287,
       "fame": 20950,
@@ -142,6 +142,16 @@
     },
     {
       "rank": 15,
+      "steamId": "76561199032843848",
+      "name": "Varlon",
+      "playTimeSeconds": 155196,
+      "money": 1316897,
+      "gold": 219,
+      "fame": 2994,
+      "isOnline": true
+    },
+    {
+      "rank": 16,
       "steamId": "76561198775651698",
       "name": "Добряк",
       "playTimeSeconds": 155188,
@@ -149,16 +159,6 @@
       "gold": 775,
       "fame": 18976,
       "isOnline": false
-    },
-    {
-      "rank": 16,
-      "steamId": "76561199032843848",
-      "name": "Varlon",
-      "playTimeSeconds": 155137,
-      "money": 1316897,
-      "gold": 219,
-      "fame": 2994,
-      "isOnline": true
     },
     {
       "rank": 17,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-02T17:23:39.905Z"
+  "updated": "2026-12-02T17:24:39.916Z"
 }
