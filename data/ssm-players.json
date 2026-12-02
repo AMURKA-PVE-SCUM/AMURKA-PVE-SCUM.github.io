@@ -1,16 +1,26 @@
 {
-  "online": 1,
+  "online": 2,
   "players": [
     {
       "steamId": "76561198085989464",
       "name": "daimon",
-      "sessionSeconds": 5,
-      "playTimeSeconds": 60982,
+      "sessionSeconds": 7,
+      "playTimeSeconds": 61042,
       "money": 361969,
       "gold": 217,
       "fame": 1106,
       "rank": 40
+    },
+    {
+      "steamId": "76561198083074543",
+      "name": "ShilkA",
+      "sessionSeconds": 7,
+      "playTimeSeconds": 202648,
+      "money": 371336,
+      "gold": 572,
+      "fame": 5330,
+      "rank": 8
     }
   ],
-  "updated": "2026-12-02T12:02:37.688Z"
+  "updated": "2026-12-02T12:03:37.691Z"
 }
