@@ -1,11 +1,11 @@
 {
-  "online": 2,
+  "online": 5,
   "players": [
     {
       "steamId": "76561198156375337",
       "name": "Domo",
-      "sessionSeconds": 1,
-      "playTimeSeconds": 47173,
+      "sessionSeconds": 23,
+      "playTimeSeconds": 47233,
       "money": 11197956,
       "gold": 11640,
       "fame": 463,
@@ -14,13 +14,43 @@
     {
       "steamId": "76561198314365447",
       "name": "GANORCI",
-      "sessionSeconds": 1,
-      "playTimeSeconds": 43137,
+      "sessionSeconds": 23,
+      "playTimeSeconds": 43197,
       "money": 18055,
       "gold": 55,
       "fame": 176,
       "rank": 61
+    },
+    {
+      "steamId": "76561198085989464",
+      "name": "daimon",
+      "sessionSeconds": 23,
+      "playTimeSeconds": 71698,
+      "money": 24022,
+      "gold": 227,
+      "fame": 1149,
+      "rank": 35
+    },
+    {
+      "steamId": "76561198140281063",
+      "name": "NetrezvbIi_Kot",
+      "sessionSeconds": 21,
+      "playTimeSeconds": 110554,
+      "money": 1246150,
+      "gold": 145,
+      "fame": 12324,
+      "rank": 22
+    },
+    {
+      "steamId": "76561198330024864",
+      "name": "Alcohol",
+      "sessionSeconds": 21,
+      "playTimeSeconds": 53533,
+      "money": 17119,
+      "gold": 70,
+      "fame": 299,
+      "rank": 47
     }
   ],
-  "updated": "2026-12-02T15:02:39.051Z"
+  "updated": "2026-12-02T15:03:39.063Z"
 }
