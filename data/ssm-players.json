@@ -1,11 +1,21 @@
 {
-  "online": 4,
+  "online": 7,
   "players": [
+    {
+      "steamId": "76561198083018086",
+      "name": "Fearless",
+      "sessionSeconds": 2719,
+      "playTimeSeconds": 192009,
+      "money": 7849418,
+      "gold": 1504,
+      "fame": 7664,
+      "rank": 9
+    },
     {
       "steamId": "76561199552589497",
       "name": "Raskalbasman",
-      "sessionSeconds": 1793,
-      "playTimeSeconds": 101750,
+      "sessionSeconds": 1853,
+      "playTimeSeconds": 101810,
       "money": 853842,
       "gold": 1925,
       "fame": 6650,
@@ -15,7 +25,7 @@
       "steamId": "76561198695697712",
       "name": "Симон",
       "sessionSeconds": 16,
-      "playTimeSeconds": 229282,
+      "playTimeSeconds": 229342,
       "money": 1696867,
       "gold": 515,
       "fame": 2856,
@@ -25,7 +35,7 @@
       "steamId": "76561199557062401",
       "name": "Halloween",
       "sessionSeconds": 16,
-      "playTimeSeconds": 9117,
+      "playTimeSeconds": 9177,
       "money": 2000,
       "gold": 10,
       "fame": 135,
@@ -34,13 +44,33 @@
     {
       "steamId": "76561198352984050",
       "name": "Vlad",
-      "sessionSeconds": 4,
-      "playTimeSeconds": 268419,
+      "sessionSeconds": 16,
+      "playTimeSeconds": 268479,
       "money": 1999080,
       "gold": 3435,
       "fame": 7558,
       "rank": 2
+    },
+    {
+      "steamId": "76561198790887864",
+      "name": "Roma",
+      "sessionSeconds": 16,
+      "playTimeSeconds": 189262,
+      "money": 5664613,
+      "gold": 2287,
+      "fame": 20952,
+      "rank": 10
+    },
+    {
+      "steamId": "76561198330024864",
+      "name": "Alcohol",
+      "sessionSeconds": 14,
+      "playTimeSeconds": 58945,
+      "money": 19119,
+      "gold": 80,
+      "fame": 327,
+      "rank": 42
     }
   ],
-  "updated": "2026-12-02T18:04:40.221Z"
+  "updated": "2026-12-02T18:05:40.220Z"
 }
