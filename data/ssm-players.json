@@ -1,5 +1,26 @@
 {
-  "online": 0,
-  "players": [],
-  "updated": "2026-12-02T16:36:39.549Z"
+  "online": 2,
+  "players": [
+    {
+      "steamId": "76561198022523272",
+      "name": "Tolikx201",
+      "sessionSeconds": 13,
+      "playTimeSeconds": 11316,
+      "money": 18441,
+      "gold": 147,
+      "fame": 557,
+      "rank": 92
+    },
+    {
+      "steamId": "76561198805051788",
+      "name": "ТОПОР",
+      "sessionSeconds": 3,
+      "playTimeSeconds": 4343,
+      "money": 4700,
+      "gold": 25,
+      "fame": 80,
+      "rank": 114
+    }
+  ],
+  "updated": "2026-12-02T16:37:39.561Z"
 }
