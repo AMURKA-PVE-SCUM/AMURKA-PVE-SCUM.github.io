@@ -1,11 +1,11 @@
 {
-  "online": 6,
+  "online": 7,
   "players": [
     {
       "steamId": "76561199758816988",
       "name": "Nikolai",
       "sessionSeconds": 5,
-      "playTimeSeconds": 193405,
+      "playTimeSeconds": 193465,
       "money": 521159,
       "gold": 748,
       "fame": 5115,
@@ -15,7 +15,7 @@
       "steamId": "76561198611677089",
       "name": "Love",
       "sessionSeconds": 5,
-      "playTimeSeconds": 93334,
+      "playTimeSeconds": 93394,
       "money": 100490,
       "gold": 130,
       "fame": 580,
@@ -25,17 +25,17 @@
       "steamId": "76561198327689237",
       "name": "Albert",
       "sessionSeconds": 5,
-      "playTimeSeconds": 31563,
+      "playTimeSeconds": 31623,
       "money": 1543117,
       "gold": 11722,
-      "fame": 7875,
+      "fame": 7876,
       "rank": 71
     },
     {
       "steamId": "76561199068619753",
       "name": "Fobos",
       "sessionSeconds": 5,
-      "playTimeSeconds": 59821,
+      "playTimeSeconds": 59881,
       "money": 632994,
       "gold": 175,
       "fame": 891,
@@ -45,7 +45,7 @@
       "steamId": "76561199580351165",
       "name": "ШРинат",
       "sessionSeconds": 5,
-      "playTimeSeconds": 82248,
+      "playTimeSeconds": 82308,
       "money": 5526501,
       "gold": 6594,
       "fame": 10747,
@@ -55,12 +55,22 @@
       "steamId": "76561198029599248",
       "name": "DAI_DENEG",
       "sessionSeconds": 5,
-      "playTimeSeconds": 18329,
-      "money": 811809,
+      "playTimeSeconds": 18389,
+      "money": 813509,
       "gold": 241,
-      "fame": 2106,
+      "fame": 2121,
       "rank": 84
+    },
+    {
+      "steamId": "76561198028621423",
+      "name": "Lesnik",
+      "sessionSeconds": 5,
+      "playTimeSeconds": 56743,
+      "money": 1113792,
+      "gold": 9014,
+      "fame": 10870,
+      "rank": 48
     }
   ],
-  "updated": "2026-12-03T02:34:44.200Z"
+  "updated": "2026-12-03T02:35:44.209Z"
 }
