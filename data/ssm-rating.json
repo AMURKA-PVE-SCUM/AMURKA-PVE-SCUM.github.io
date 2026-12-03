@@ -82,6 +82,16 @@
     },
     {
       "rank": 9,
+      "steamId": "76561199758816988",
+      "name": "Nikolai",
+      "playTimeSeconds": 199743,
+      "money": 453159,
+      "gold": 758,
+      "fame": 5139,
+      "isOnline": true
+    },
+    {
+      "rank": 10,
       "steamId": "76561198790887864",
       "name": "Roma",
       "playTimeSeconds": 199736,
@@ -89,16 +99,6 @@
       "gold": 2302,
       "fame": 21217,
       "isOnline": false
-    },
-    {
-      "rank": 10,
-      "steamId": "76561199758816988",
-      "name": "Nikolai",
-      "playTimeSeconds": 199683,
-      "money": 453159,
-      "gold": 758,
-      "fame": 5139,
-      "isOnline": true
     },
     {
       "rank": 11,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-03T04:43:45.229Z"
+  "updated": "2026-12-03T04:44:45.245Z"
 }
