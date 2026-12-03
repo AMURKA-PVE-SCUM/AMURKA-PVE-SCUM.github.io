@@ -1,21 +1,21 @@
 {
-  "online": 4,
+  "online": 6,
   "players": [
     {
       "steamId": "76561199698644671",
       "name": "Scary_bug",
       "sessionSeconds": 5,
-      "playTimeSeconds": 182,
+      "playTimeSeconds": 242,
       "money": 0,
       "gold": 0,
       "fame": 0,
-      "rank": 152
+      "rank": 149
     },
     {
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
       "sessionSeconds": 5,
-      "playTimeSeconds": 260401,
+      "playTimeSeconds": 260461,
       "money": 1506909,
       "gold": 3500,
       "fame": 5605,
@@ -25,7 +25,7 @@
       "steamId": "76561198083074543",
       "name": "ShilkA",
       "sessionSeconds": 5,
-      "playTimeSeconds": 232305,
+      "playTimeSeconds": 232365,
       "money": 329341,
       "gold": 609,
       "fame": 5751,
@@ -35,12 +35,32 @@
       "steamId": "76561198140281063",
       "name": "NetrezvbIi_Kot",
       "sessionSeconds": 5,
-      "playTimeSeconds": 133673,
+      "playTimeSeconds": 133733,
       "money": 1324880,
       "gold": 181,
       "fame": 12723,
       "rank": 19
+    },
+    {
+      "steamId": "76561198117979766",
+      "name": "Хлебушек",
+      "sessionSeconds": 5,
+      "playTimeSeconds": 108370,
+      "money": 4749092,
+      "gold": 1234,
+      "fame": 27140,
+      "rank": 26
+    },
+    {
+      "steamId": "76561199557062401",
+      "name": "Halloween",
+      "sessionSeconds": 5,
+      "playTimeSeconds": 21899,
+      "money": 60184,
+      "gold": 30,
+      "fame": 232,
+      "rank": 80
     }
   ],
-  "updated": "2026-12-03T09:03:47.282Z"
+  "updated": "2026-12-03T09:04:47.284Z"
 }
