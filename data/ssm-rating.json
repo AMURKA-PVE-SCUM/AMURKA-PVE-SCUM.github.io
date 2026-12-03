@@ -4,7 +4,7 @@
       "rank": 1,
       "steamId": "76561198352984050",
       "name": "Vlad",
-      "playTimeSeconds": 310317,
+      "playTimeSeconds": 310376,
       "money": 2074099,
       "gold": 3495,
       "fame": 7711,
@@ -14,7 +14,7 @@
       "rank": 2,
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
-      "playTimeSeconds": 288715,
+      "playTimeSeconds": 288774,
       "money": 1814319,
       "gold": 3540,
       "fame": 5742,
@@ -24,11 +24,11 @@
       "rank": 3,
       "steamId": "76561199136246088",
       "name": "ҀSTEBASLO_64",
-      "playTimeSeconds": 275247,
+      "playTimeSeconds": 275280,
       "money": 5363350,
       "gold": 597,
-      "fame": 20306,
-      "isOnline": true
+      "fame": 20307,
+      "isOnline": false
     },
     {
       "rank": 4,
@@ -94,7 +94,7 @@
       "rank": 10,
       "steamId": "76561198790887864",
       "name": "Roma",
-      "playTimeSeconds": 216529,
+      "playTimeSeconds": 216588,
       "money": 5795125,
       "gold": 2327,
       "fame": 21533,
@@ -104,7 +104,7 @@
       "rank": 11,
       "steamId": "76561199486830797",
       "name": "yuriiermolenko861",
-      "playTimeSeconds": 206222,
+      "playTimeSeconds": 206281,
       "money": 2486878,
       "gold": 261,
       "fame": 68215,
@@ -114,7 +114,7 @@
       "rank": 12,
       "steamId": "76561198602908478",
       "name": "Славян",
-      "playTimeSeconds": 202978,
+      "playTimeSeconds": 203037,
       "money": 1308969,
       "gold": 318,
       "fame": 2194,
@@ -152,6 +152,16 @@
     },
     {
       "rank": 16,
+      "steamId": "76561199032843848",
+      "name": "Varlon",
+      "playTimeSeconds": 179695,
+      "money": 1919015,
+      "gold": 254,
+      "fame": 3420,
+      "isOnline": true
+    },
+    {
+      "rank": 17,
       "steamId": "76561198775651698",
       "name": "Добряк",
       "playTimeSeconds": 179641,
@@ -161,20 +171,10 @@
       "isOnline": false
     },
     {
-      "rank": 17,
-      "steamId": "76561199032843848",
-      "name": "Varlon",
-      "playTimeSeconds": 179636,
-      "money": 1919015,
-      "gold": 254,
-      "fame": 3420,
-      "isOnline": true
-    },
-    {
       "rank": 18,
       "steamId": "76561199125649189",
       "name": "HEADLESS",
-      "playTimeSeconds": 158305,
+      "playTimeSeconds": 158364,
       "money": 17855290,
       "gold": 4229,
       "fame": 61299,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-03T17:04:51.115Z"
+  "updated": "2026-12-03T17:05:51.122Z"
 }
