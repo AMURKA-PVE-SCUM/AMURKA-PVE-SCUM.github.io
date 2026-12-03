@@ -1,21 +1,21 @@
 {
-  "online": 5,
+  "online": 6,
   "players": [
     {
       "steamId": "76561198611677089",
       "name": "Love",
       "sessionSeconds": 25,
-      "playTimeSeconds": 99942,
+      "playTimeSeconds": 100002,
       "money": 67490,
       "gold": 140,
-      "fame": 604,
+      "fame": 605,
       "rank": 26
     },
     {
       "steamId": "76561199758816988",
       "name": "Nikolai",
       "sessionSeconds": 25,
-      "playTimeSeconds": 199923,
+      "playTimeSeconds": 199983,
       "money": 453159,
       "gold": 758,
       "fame": 5140,
@@ -25,7 +25,7 @@
       "steamId": "76561198029599248",
       "name": "DAI_DENEG",
       "sessionSeconds": 25,
-      "playTimeSeconds": 24624,
+      "playTimeSeconds": 24684,
       "money": 814392,
       "gold": 246,
       "fame": 2149,
@@ -35,7 +35,7 @@
       "steamId": "76561198338334108",
       "name": "OMOH",
       "sessionSeconds": 25,
-      "playTimeSeconds": 41220,
+      "playTimeSeconds": 41280,
       "money": 214044,
       "gold": 125,
       "fame": 961,
@@ -45,12 +45,22 @@
       "steamId": "76561198068992719",
       "name": "Alina",
       "sessionSeconds": 25,
-      "playTimeSeconds": 47816,
+      "playTimeSeconds": 47876,
       "money": 3146567,
       "gold": 880,
       "fame": 2045,
       "rank": 58
+    },
+    {
+      "steamId": "76561199805732426",
+      "name": "Gorodok",
+      "sessionSeconds": 25,
+      "playTimeSeconds": 816,
+      "money": 0,
+      "gold": 0,
+      "fame": 3,
+      "rank": 135
     }
   ],
-  "updated": "2026-12-03T04:47:45.273Z"
+  "updated": "2026-12-03T04:48:45.280Z"
 }
