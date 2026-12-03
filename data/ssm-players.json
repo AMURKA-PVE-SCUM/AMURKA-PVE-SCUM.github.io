@@ -1,21 +1,31 @@
 {
-  "online": 5,
+  "online": 6,
   "players": [
+    {
+      "steamId": "76561198846871689",
+      "name": "THE_PAHA",
+      "sessionSeconds": 89442,
+      "playTimeSeconds": 43993,
+      "money": 974941,
+      "gold": 435,
+      "fame": 1414,
+      "rank": 63
+    },
     {
       "steamId": "76561198975090556",
       "name": "Dimon_763rus",
-      "sessionSeconds": 33136,
-      "playTimeSeconds": 84871,
+      "sessionSeconds": 33196,
+      "playTimeSeconds": 84931,
       "money": 813268,
       "gold": 261,
       "fame": 2142,
-      "rank": 33
+      "rank": 32
     },
     {
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
       "sessionSeconds": 7,
-      "playTimeSeconds": 302571,
+      "playTimeSeconds": 302631,
       "money": 1818319,
       "gold": 3560,
       "fame": 5795,
@@ -25,7 +35,7 @@
       "steamId": "76561198071060590",
       "name": "Sushi",
       "sessionSeconds": 7,
-      "playTimeSeconds": 100193,
+      "playTimeSeconds": 100253,
       "money": 7270408,
       "gold": 311,
       "fame": 17739,
@@ -35,7 +45,7 @@
       "steamId": "76561198083074543",
       "name": "ShilkA",
       "sessionSeconds": 7,
-      "playTimeSeconds": 268916,
+      "playTimeSeconds": 268976,
       "money": 481180,
       "gold": 660,
       "fame": 6099,
@@ -45,12 +55,12 @@
       "steamId": "76561198666374177",
       "name": "Prof",
       "sessionSeconds": 7,
-      "playTimeSeconds": 38540,
+      "playTimeSeconds": 38600,
       "money": 22402,
       "gold": 50,
       "fame": 713,
-      "rank": 71
+      "rank": 70
     }
   ],
-  "updated": "2026-12-03T21:03:53.057Z"
+  "updated": "2026-12-03T21:04:53.068Z"
 }
