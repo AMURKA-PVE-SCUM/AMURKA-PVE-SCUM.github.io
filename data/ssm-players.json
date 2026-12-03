@@ -1,16 +1,46 @@
 {
-  "online": 1,
+  "online": 4,
   "players": [
     {
       "steamId": "76561199698644671",
       "name": "Scary_bug",
       "sessionSeconds": 5,
-      "playTimeSeconds": 122,
+      "playTimeSeconds": 182,
       "money": 0,
       "gold": 0,
       "fame": 0,
-      "rank": 158
+      "rank": 152
+    },
+    {
+      "steamId": "76561198159265980",
+      "name": "Evelina_Live",
+      "sessionSeconds": 5,
+      "playTimeSeconds": 260401,
+      "money": 1506909,
+      "gold": 3500,
+      "fame": 5605,
+      "rank": 3
+    },
+    {
+      "steamId": "76561198083074543",
+      "name": "ShilkA",
+      "sessionSeconds": 5,
+      "playTimeSeconds": 232305,
+      "money": 329341,
+      "gold": 609,
+      "fame": 5751,
+      "rank": 6
+    },
+    {
+      "steamId": "76561198140281063",
+      "name": "NetrezvbIi_Kot",
+      "sessionSeconds": 5,
+      "playTimeSeconds": 133673,
+      "money": 1324880,
+      "gold": 181,
+      "fame": 12723,
+      "rank": 19
     }
   ],
-  "updated": "2026-12-03T09:02:47.275Z"
+  "updated": "2026-12-03T09:03:47.282Z"
 }
