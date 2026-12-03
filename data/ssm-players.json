@@ -1,16 +1,76 @@
 {
-  "online": 1,
+  "online": 7,
   "players": [
+    {
+      "steamId": "76561198826257359",
+      "name": "XXXX",
+      "sessionSeconds": 22429,
+      "playTimeSeconds": 56010,
+      "money": 3116304,
+      "gold": 68,
+      "fame": 368,
+      "rank": 50
+    },
     {
       "steamId": "76561198075815394",
       "name": "Raiden",
-      "sessionSeconds": 21998,
-      "playTimeSeconds": 226759,
+      "sessionSeconds": 22058,
+      "playTimeSeconds": 226819,
       "money": 4292323,
       "gold": 450,
       "fame": 11449,
       "rank": 9
+    },
+    {
+      "steamId": "76561198707187491",
+      "name": "75iness",
+      "sessionSeconds": 21,
+      "playTimeSeconds": 36780,
+      "money": 782934,
+      "gold": 183,
+      "fame": 851,
+      "rank": 70
+    },
+    {
+      "steamId": "76561198300998931",
+      "name": "Шустрый",
+      "sessionSeconds": 21,
+      "playTimeSeconds": 5459,
+      "money": 1000,
+      "gold": 5,
+      "fame": 16,
+      "rank": 118
+    },
+    {
+      "steamId": "76561199136246088",
+      "name": "ҀSTEBASLO_64",
+      "sessionSeconds": 21,
+      "playTimeSeconds": 278589,
+      "money": 5129350,
+      "gold": 602,
+      "fame": 20319,
+      "rank": 3
+    },
+    {
+      "steamId": "76561198330024864",
+      "name": "Alcohol",
+      "sessionSeconds": 21,
+      "playTimeSeconds": 81516,
+      "money": 54664,
+      "gold": 110,
+      "fame": 413,
+      "rank": 34
+    },
+    {
+      "steamId": "76561198666374177",
+      "name": "Prof",
+      "sessionSeconds": 9,
+      "playTimeSeconds": 28955,
+      "money": 20402,
+      "gold": 40,
+      "fame": 676,
+      "rank": 77
     }
   ],
-  "updated": "2026-12-03T18:02:51.554Z"
+  "updated": "2026-12-03T18:03:51.557Z"
 }
