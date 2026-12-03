@@ -1,21 +1,31 @@
 {
-  "online": 5,
+  "online": 7,
   "players": [
     {
       "steamId": "76561198826257359",
       "name": "XXXX",
-      "sessionSeconds": 11688,
-      "playTimeSeconds": 45515,
+      "sessionSeconds": 11748,
+      "playTimeSeconds": 45577,
       "money": 2900791,
       "gold": 53,
       "fame": 256,
       "rank": 61
     },
     {
+      "steamId": "76561198075815394",
+      "name": "Raiden",
+      "sessionSeconds": 11377,
+      "playTimeSeconds": 218186,
+      "money": 4189817,
+      "gold": 439,
+      "fame": 10970,
+      "rank": 9
+    },
+    {
       "steamId": "76561198666374177",
       "name": "Prof",
       "sessionSeconds": 6,
-      "playTimeSeconds": 18400,
+      "playTimeSeconds": 18462,
       "money": 52402,
       "gold": 25,
       "fame": 635,
@@ -25,32 +35,42 @@
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
       "sessionSeconds": 6,
-      "playTimeSeconds": 281522,
+      "playTimeSeconds": 281584,
       "money": 1847319,
       "gold": 3530,
       "fame": 5717,
       "rank": 2
     },
     {
-      "steamId": "76561199032843848",
-      "name": "Varlon",
-      "sessionSeconds": 6,
-      "playTimeSeconds": 172453,
-      "money": 1792981,
-      "gold": 244,
-      "fame": 3324,
-      "rank": 17
-    },
-    {
       "steamId": "76561199125649189",
       "name": "HEADLESS",
       "sessionSeconds": 6,
-      "playTimeSeconds": 151112,
+      "playTimeSeconds": 151174,
       "money": 17853290,
       "gold": 4219,
       "fame": 61272,
       "rank": 18
+    },
+    {
+      "steamId": "76561198352984050",
+      "name": "Vlad",
+      "sessionSeconds": 6,
+      "playTimeSeconds": 303186,
+      "money": 2044811,
+      "gold": 3485,
+      "fame": 7686,
+      "rank": 1
+    },
+    {
+      "steamId": "76561199032843848",
+      "name": "Varlon",
+      "sessionSeconds": 6,
+      "playTimeSeconds": 172515,
+      "money": 1792981,
+      "gold": 244,
+      "fame": 3324,
+      "rank": 17
     }
   ],
-  "updated": "2026-12-03T15:04:50.216Z"
+  "updated": "2026-12-03T15:05:50.231Z"
 }
