@@ -1,11 +1,11 @@
 {
-  "online": 5,
+  "online": 6,
   "players": [
     {
       "steamId": "76561198666374177",
       "name": "Prof",
       "sessionSeconds": 18,
-      "playTimeSeconds": 1826,
+      "playTimeSeconds": 1886,
       "money": 0,
       "gold": 0,
       "fame": 3,
@@ -15,27 +15,27 @@
       "steamId": "76561198611677089",
       "name": "Love",
       "sessionSeconds": 18,
-      "playTimeSeconds": 105132,
-      "money": 69280,
-      "gold": 145,
-      "fame": 624,
+      "playTimeSeconds": 105192,
+      "money": 70280,
+      "gold": 150,
+      "fame": 634,
       "rank": 25
     },
     {
       "steamId": "76561198338334108",
       "name": "OMOH",
       "sessionSeconds": 18,
-      "playTimeSeconds": 46417,
+      "playTimeSeconds": 46477,
       "money": 215494,
       "gold": 130,
-      "fame": 984,
+      "fame": 988,
       "rank": 60
     },
     {
       "steamId": "76561199758816988",
       "name": "Nikolai",
       "sessionSeconds": 18,
-      "playTimeSeconds": 205073,
+      "playTimeSeconds": 205133,
       "money": 455009,
       "gold": 763,
       "fame": 5165,
@@ -45,12 +45,22 @@
       "steamId": "76561198602908478",
       "name": "Славян",
       "sessionSeconds": 18,
-      "playTimeSeconds": 169299,
+      "playTimeSeconds": 169359,
       "money": 1116902,
       "gold": 271,
       "fame": 1599,
       "rank": 15
+    },
+    {
+      "steamId": "76561198053503933",
+      "name": "BlackStalker",
+      "sessionSeconds": 18,
+      "playTimeSeconds": 157,
+      "money": 3466,
+      "gold": 25,
+      "fame": 176,
+      "rank": 154
     }
   ],
-  "updated": "2026-12-03T06:19:46.016Z"
+  "updated": "2026-12-03T06:20:46.030Z"
 }
