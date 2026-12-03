@@ -72,6 +72,16 @@
     },
     {
       "rank": 8,
+      "steamId": "76561199758816988",
+      "name": "Nikolai",
+      "playTimeSeconds": 203697,
+      "money": 455009,
+      "gold": 763,
+      "fame": 5164,
+      "isOnline": true
+    },
+    {
+      "rank": 9,
       "steamId": "76561198075815394",
       "name": "Raiden",
       "playTimeSeconds": 203663,
@@ -79,16 +89,6 @@
       "gold": 419,
       "fame": 10220,
       "isOnline": false
-    },
-    {
-      "rank": 9,
-      "steamId": "76561199758816988",
-      "name": "Nikolai",
-      "playTimeSeconds": 203638,
-      "money": 455009,
-      "gold": 763,
-      "fame": 5164,
-      "isOnline": true
     },
     {
       "rank": 10,
@@ -144,7 +144,7 @@
       "rank": 15,
       "steamId": "76561198602908478",
       "name": "Славян",
-      "playTimeSeconds": 168017,
+      "playTimeSeconds": 168076,
       "money": 1101902,
       "gold": 261,
       "fame": 1548,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-03T05:49:45.765Z"
+  "updated": "2026-12-03T05:50:45.779Z"
 }
