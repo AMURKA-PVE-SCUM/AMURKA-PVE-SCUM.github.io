@@ -1,11 +1,11 @@
 {
-  "online": 2,
+  "online": 3,
   "players": [
     {
       "steamId": "76561199068619753",
       "name": "Fobos",
       "sessionSeconds": 2,
-      "playTimeSeconds": 62362,
+      "playTimeSeconds": 62421,
       "money": 682075,
       "gold": 175,
       "fame": 893,
@@ -15,12 +15,22 @@
       "steamId": "76561199583022205",
       "name": "Raguinargames",
       "sessionSeconds": 2,
-      "playTimeSeconds": 171,
+      "playTimeSeconds": 230,
       "money": 0,
       "gold": 0,
       "fame": 0,
-      "rank": 148
+      "rank": 146
+    },
+    {
+      "steamId": "76561198611677089",
+      "name": "Love",
+      "sessionSeconds": 2,
+      "playTimeSeconds": 94848,
+      "money": 66490,
+      "gold": 135,
+      "fame": 591,
+      "rank": 26
     }
   ],
-  "updated": "2026-12-03T03:21:44.608Z"
+  "updated": "2026-12-03T03:22:44.609Z"
 }
