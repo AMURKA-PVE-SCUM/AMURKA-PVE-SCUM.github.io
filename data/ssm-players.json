@@ -1,16 +1,26 @@
 {
-  "online": 1,
+  "online": 2,
   "players": [
     {
       "steamId": "76561199068619753",
       "name": "Fobos",
       "sessionSeconds": 3,
-      "playTimeSeconds": 61463,
+      "playTimeSeconds": 61521,
       "money": 657486,
       "gold": 175,
       "fame": 892,
       "rank": 44
+    },
+    {
+      "steamId": "76561199580351165",
+      "name": "ШРинат",
+      "sessionSeconds": 3,
+      "playTimeSeconds": 83652,
+      "money": 1045118,
+      "gold": 6599,
+      "fame": 10758,
+      "rank": 30
     }
   ],
-  "updated": "2026-12-03T03:06:44.488Z"
+  "updated": "2026-12-03T03:07:44.489Z"
 }
