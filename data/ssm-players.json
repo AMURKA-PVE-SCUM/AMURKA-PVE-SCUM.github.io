@@ -1,11 +1,11 @@
 {
-  "online": 6,
+  "online": 7,
   "players": [
     {
       "steamId": "76561198965689934",
       "name": "ViTaLkA",
-      "sessionSeconds": 65679,
-      "playTimeSeconds": 13556,
+      "sessionSeconds": 65739,
+      "playTimeSeconds": 13618,
       "money": 14744,
       "gold": 15,
       "fame": 49,
@@ -15,7 +15,7 @@
       "steamId": "76561199138259707",
       "name": "ILYA_ANDREEVIH",
       "sessionSeconds": 25,
-      "playTimeSeconds": 10261,
+      "playTimeSeconds": 10323,
       "money": 1900,
       "gold": 10,
       "fame": 37,
@@ -25,27 +25,17 @@
       "steamId": "76561198983792010",
       "name": "MISHA",
       "sessionSeconds": 25,
-      "playTimeSeconds": 13620,
+      "playTimeSeconds": 13682,
       "money": 57508,
       "gold": 15,
       "fame": 45,
       "rank": 97
     },
     {
-      "steamId": "76561199758816988",
-      "name": "Nikolai",
-      "sessionSeconds": 25,
-      "playTimeSeconds": 241432,
-      "money": 308914,
-      "gold": 813,
-      "fame": 5371,
-      "rank": 8
-    },
-    {
       "steamId": "76561198611677089",
       "name": "Love",
       "sessionSeconds": 25,
-      "playTimeSeconds": 141106,
+      "playTimeSeconds": 141168,
       "money": 539370,
       "gold": 195,
       "fame": 796,
@@ -54,13 +44,33 @@
     {
       "steamId": "76561199801792277",
       "name": "Сол Хоггар",
-      "sessionSeconds": 23,
-      "playTimeSeconds": 69383,
+      "sessionSeconds": 25,
+      "playTimeSeconds": 69446,
       "money": 1099237,
       "gold": 481,
       "fame": 4111,
       "rank": 42
+    },
+    {
+      "steamId": "76561198338334108",
+      "name": "OMOH",
+      "sessionSeconds": 25,
+      "playTimeSeconds": 71500,
+      "money": 601320,
+      "gold": 166,
+      "fame": 1517,
+      "rank": 41
+    },
+    {
+      "steamId": "76561199758816988",
+      "name": "Nikolai",
+      "sessionSeconds": 23,
+      "playTimeSeconds": 241474,
+      "money": 308914,
+      "gold": 813,
+      "fame": 5371,
+      "rank": 8
     }
   ],
-  "updated": "2026-12-04T06:04:57.513Z"
+  "updated": "2026-12-04T06:05:57.523Z"
 }
