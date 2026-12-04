@@ -1,16 +1,26 @@
 {
-  "online": 1,
+  "online": 2,
   "players": [
     {
       "steamId": "76561199118978658",
       "name": "Каратель",
       "sessionSeconds": 23,
-      "playTimeSeconds": 10017,
+      "playTimeSeconds": 10077,
       "money": 15595,
       "gold": 10,
       "fame": 49,
       "rank": 105
+    },
+    {
+      "steamId": "76561199580351165",
+      "name": "ШРинат",
+      "sessionSeconds": 23,
+      "playTimeSeconds": 95407,
+      "money": 1522849,
+      "gold": 6624,
+      "fame": 10847,
+      "rank": 29
     }
   ],
-  "updated": "2026-12-04T00:02:54.505Z"
+  "updated": "2026-12-04T00:03:54.513Z"
 }
