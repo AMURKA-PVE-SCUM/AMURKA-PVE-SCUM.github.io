@@ -1,11 +1,11 @@
 {
-  "online": 2,
+  "online": 6,
   "players": [
     {
       "steamId": "76561198330024864",
       "name": "Alcohol",
       "sessionSeconds": 23,
-      "playTimeSeconds": 92667,
+      "playTimeSeconds": 92724,
       "money": 68440,
       "gold": 125,
       "fame": 454,
@@ -14,13 +14,53 @@
     {
       "steamId": "76561198274455117",
       "name": "Baba_Yaga",
-      "sessionSeconds": 11,
-      "playTimeSeconds": 100432,
+      "sessionSeconds": 23,
+      "playTimeSeconds": 100490,
       "money": 1266012,
       "gold": 238,
       "fame": 1729,
       "rank": 31
+    },
+    {
+      "steamId": "76561198611677089",
+      "name": "Love",
+      "sessionSeconds": 23,
+      "playTimeSeconds": 193122,
+      "money": 603290,
+      "gold": 270,
+      "fame": 1161,
+      "rank": 17
+    },
+    {
+      "steamId": "76561199812501532",
+      "name": "Эля75",
+      "sessionSeconds": 23,
+      "playTimeSeconds": 16712,
+      "money": 563795,
+      "gold": 40,
+      "fame": 1333,
+      "rank": 100
+    },
+    {
+      "steamId": "76561198846871689",
+      "name": "THE_PAHA",
+      "sessionSeconds": 23,
+      "playTimeSeconds": 59022,
+      "money": 1039448,
+      "gold": 455,
+      "fame": 1528,
+      "rank": 53
+    },
+    {
+      "steamId": "76561199032843848",
+      "name": "Varlon",
+      "sessionSeconds": 1,
+      "playTimeSeconds": 221123,
+      "money": 3145948,
+      "gold": 318,
+      "fame": 4805,
+      "rank": 14
     }
   ],
-  "updated": "2026-12-04T21:04:04.582Z"
+  "updated": "2026-12-04T21:05:04.591Z"
 }
