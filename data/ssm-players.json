@@ -1,11 +1,21 @@
 {
-  "online": 7,
+  "online": 8,
   "players": [
+    {
+      "steamId": "76561198965689934",
+      "name": "ViTaLkA",
+      "sessionSeconds": 63939,
+      "playTimeSeconds": 11921,
+      "money": 14744,
+      "gold": 15,
+      "fame": 47,
+      "rank": 101
+    },
     {
       "steamId": "76561198775651698",
       "name": "Добряк",
-      "sessionSeconds": 63514,
-      "playTimeSeconds": 188917,
+      "sessionSeconds": 63634,
+      "playTimeSeconds": 189036,
       "money": 1280287,
       "gold": 822,
       "fame": 20950,
@@ -15,7 +25,7 @@
       "steamId": "76561198385450067",
       "name": "Alexander",
       "sessionSeconds": 27,
-      "playTimeSeconds": 28527,
+      "playTimeSeconds": 28646,
       "money": 48079,
       "gold": 35,
       "fame": 96,
@@ -25,17 +35,17 @@
       "steamId": "76561199480908551",
       "name": "gv_61 rus",
       "sessionSeconds": 27,
-      "playTimeSeconds": 92969,
-      "money": 2090020,
+      "playTimeSeconds": 93088,
+      "money": 2092020,
       "gold": 2187,
-      "fame": 3951,
+      "fame": 3961,
       "rank": 30
     },
     {
       "steamId": "76561198602908478",
       "name": "Славян",
       "sessionSeconds": 27,
-      "playTimeSeconds": 219667,
+      "playTimeSeconds": 219786,
       "money": 1328256,
       "gold": 343,
       "fame": 2327,
@@ -45,7 +55,7 @@
       "steamId": "76561198338334108",
       "name": "OMOH",
       "sessionSeconds": 27,
-      "playTimeSeconds": 69884,
+      "playTimeSeconds": 70003,
       "money": 490557,
       "gold": 166,
       "fame": 1516,
@@ -55,7 +65,7 @@
       "steamId": "76561198352984050",
       "name": "Vlad",
       "sessionSeconds": 27,
-      "playTimeSeconds": 326647,
+      "playTimeSeconds": 326766,
       "money": 2098564,
       "gold": 3520,
       "fame": 7774,
@@ -65,12 +75,12 @@
       "steamId": "76561199801792277",
       "name": "Сол Хоггар",
       "sessionSeconds": 27,
-      "playTimeSeconds": 67780,
+      "playTimeSeconds": 67899,
       "money": 1078788,
       "gold": 476,
       "fame": 4100,
-      "rank": 45
+      "rank": 44
     }
   ],
-  "updated": "2026-12-04T05:33:57.239Z"
+  "updated": "2026-12-04T05:35:57.261Z"
 }
