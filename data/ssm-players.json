@@ -1,11 +1,11 @@
 {
-  "online": 5,
+  "online": 6,
   "players": [
     {
       "steamId": "76561198666374177",
       "name": "Prof",
       "sessionSeconds": 28,
-      "playTimeSeconds": 52489,
+      "playTimeSeconds": 52549,
       "money": 223770,
       "gold": 70,
       "fame": 763,
@@ -15,17 +15,17 @@
       "steamId": "76561198027274150",
       "name": "Hiltor",
       "sessionSeconds": 28,
-      "playTimeSeconds": 28941,
+      "playTimeSeconds": 29001,
       "money": 570069,
       "gold": 296,
       "fame": 1422,
-      "rank": 87
+      "rank": 86
     },
     {
       "steamId": "76561198179021974",
       "name": "ПОТАСКУШКА",
       "sessionSeconds": 28,
-      "playTimeSeconds": 281167,
+      "playTimeSeconds": 281227,
       "money": 1099207,
       "gold": 427,
       "fame": 3208,
@@ -35,7 +35,7 @@
       "steamId": "76561199580351165",
       "name": "ШРинат",
       "sessionSeconds": 28,
-      "playTimeSeconds": 121758,
+      "playTimeSeconds": 121818,
       "money": 1457099,
       "gold": 6659,
       "fame": 11000,
@@ -45,12 +45,22 @@
       "steamId": "76561198338334108",
       "name": "OMOH",
       "sessionSeconds": 28,
-      "playTimeSeconds": 81767,
+      "playTimeSeconds": 81827,
       "money": 604820,
       "gold": 181,
       "fame": 1609,
       "rank": 38
+    },
+    {
+      "steamId": "76561198054804619",
+      "name": "Zephyr",
+      "sessionSeconds": 8,
+      "playTimeSeconds": 51450,
+      "money": 844886,
+      "gold": 410,
+      "fame": 628,
+      "rank": 63
     }
   ],
-  "updated": "2026-12-05T02:11:07.042Z"
+  "updated": "2026-12-05T02:12:07.053Z"
 }
