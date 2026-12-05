@@ -1,146 +1,106 @@
 {
-  "online": 14,
+  "online": 10,
   "players": [
+    {
+      "steamId": "76561198083018086",
+      "name": "Fearless",
+      "sessionSeconds": 229249,
+      "playTimeSeconds": 204099,
+      "money": 7935115,
+      "gold": 1534,
+      "fame": 7775,
+      "rank": 17
+    },
+    {
+      "steamId": "76561198198157306",
+      "name": "alekx838",
+      "sessionSeconds": 228772,
+      "playTimeSeconds": 120660,
+      "money": 2217598,
+      "gold": 1116,
+      "fame": 6936,
+      "rank": 26
+    },
+    {
+      "steamId": "76561198826257359",
+      "name": "XXXX",
+      "sessionSeconds": 162668,
+      "playTimeSeconds": 58890,
+      "money": 3117304,
+      "gold": 73,
+      "fame": 383,
+      "rank": 59
+    },
+    {
+      "steamId": "76561198862441306",
+      "name": "Chudo Niotkuda",
+      "sessionSeconds": 162663,
+      "playTimeSeconds": 81188,
+      "money": 1526788,
+      "gold": 110,
+      "fame": 617,
+      "rank": 41
+    },
     {
       "steamId": "76561198965689934",
       "name": "ViTaLkA",
-      "sessionSeconds": 162592,
-      "playTimeSeconds": 64777,
+      "sessionSeconds": 162652,
+      "playTimeSeconds": 64803,
       "money": 128430,
       "gold": 85,
       "fame": 432,
       "rank": 50
     },
     {
+      "steamId": "76561198053503933",
+      "name": "BlackStalker",
+      "sessionSeconds": 162645,
+      "playTimeSeconds": 23402,
+      "money": 10159,
+      "gold": 60,
+      "fame": 277,
+      "rank": 90
+    },
+    {
+      "steamId": "76561198975090556",
+      "name": "Dimon_763rus",
+      "sessionSeconds": 162573,
+      "playTimeSeconds": 98022,
+      "money": 851587,
+      "gold": 81,
+      "fame": 2320,
+      "rank": 35
+    },
+    {
+      "steamId": "76561198775651698",
+      "name": "Добряк",
+      "sessionSeconds": 162347,
+      "playTimeSeconds": 214112,
+      "money": 1702892,
+      "gold": 858,
+      "fame": 22072,
+      "rank": 15
+    },
+    {
+      "steamId": "76561198075815394",
+      "name": "Raiden",
+      "sessionSeconds": 162297,
+      "playTimeSeconds": 248786,
+      "money": 5131991,
+      "gold": 484,
+      "fame": 13665,
+      "rank": 11
+    },
+    {
       "steamId": "76561198695697712",
       "name": "Симон",
-      "sessionSeconds": 43714,
-      "playTimeSeconds": 272923,
+      "sessionSeconds": 43774,
+      "playTimeSeconds": 272949,
       "money": 2283377,
       "gold": 575,
       "fame": 3049,
       "rank": 9
-    },
-    {
-      "steamId": "76561198666374177",
-      "name": "Prof",
-      "sessionSeconds": 26,
-      "playTimeSeconds": 71189,
-      "money": 28770,
-      "gold": 95,
-      "fame": 846,
-      "rank": 47
-    },
-    {
-      "steamId": "76561198300998931",
-      "name": "Шустрый",
-      "sessionSeconds": 26,
-      "playTimeSeconds": 40877,
-      "money": 102443,
-      "gold": 55,
-      "fame": 259,
-      "rank": 76
-    },
-    {
-      "steamId": "76561198384962778",
-      "name": "Рик",
-      "sessionSeconds": 26,
-      "playTimeSeconds": 322009,
-      "money": 1405986,
-      "gold": 7673,
-      "fame": 18088,
-      "rank": 3
-    },
-    {
-      "steamId": "76561199138259707",
-      "name": "ILYA_ANDREEVIH",
-      "sessionSeconds": 26,
-      "playTimeSeconds": 57283,
-      "money": 31461,
-      "gold": 75,
-      "fame": 425,
-      "rank": 61
-    },
-    {
-      "steamId": "76561198028754050",
-      "name": "KyT",
-      "sessionSeconds": 26,
-      "playTimeSeconds": 18249,
-      "money": 32101,
-      "gold": 25,
-      "fame": 259,
-      "rank": 103
-    },
-    {
-      "steamId": "76561198335985629",
-      "name": "Lapis",
-      "sessionSeconds": 26,
-      "playTimeSeconds": 103674,
-      "money": 316420,
-      "gold": 265,
-      "fame": 1414,
-      "rank": 31
-    },
-    {
-      "steamId": "76561199842907079",
-      "name": "TeHb_JIeBou_n9ITku",
-      "sessionSeconds": 26,
-      "playTimeSeconds": 5174,
-      "money": 1000,
-      "gold": 5,
-      "fame": 16,
-      "rank": 130
-    },
-    {
-      "steamId": "76561198140281063",
-      "name": "NetrezvbIi_Kot",
-      "sessionSeconds": 26,
-      "playTimeSeconds": 148015,
-      "money": 2529723,
-      "gold": 201,
-      "fame": 12806,
-      "rank": 22
-    },
-    {
-      "steamId": "76561198430997104",
-      "name": "Владимир 2703",
-      "sessionSeconds": 26,
-      "playTimeSeconds": 9317,
-      "money": 118030,
-      "gold": 141,
-      "fame": 1072,
-      "rank": 116
-    },
-    {
-      "steamId": "76561199032843848",
-      "name": "Varlon",
-      "sessionSeconds": 26,
-      "playTimeSeconds": 229805,
-      "money": 335325,
-      "gold": 328,
-      "fame": 4859,
-      "rank": 14
-    },
-    {
-      "steamId": "76561198385450067",
-      "name": "Alexander",
-      "sessionSeconds": 26,
-      "playTimeSeconds": 42076,
-      "money": 178128,
-      "gold": 55,
-      "fame": 227,
-      "rank": 74
-    },
-    {
-      "steamId": "76561199812501532",
-      "name": "Эля75",
-      "sessionSeconds": 26,
-      "playTimeSeconds": 21775,
-      "money": 556255,
-      "gold": 45,
-      "fame": 1358,
-      "rank": 96
     }
   ],
-  "updated": "2026-12-05T09:00:10.148Z"
+  "updated": "2026-12-05T09:01:10.158Z"
 }
