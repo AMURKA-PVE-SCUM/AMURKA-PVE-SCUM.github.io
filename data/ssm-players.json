@@ -1,11 +1,11 @@
 {
-  "online": 8,
+  "online": 9,
   "players": [
     {
       "steamId": "76561198965689934",
       "name": "ViTaLkA",
-      "sessionSeconds": 148430,
-      "playTimeSeconds": 51202,
+      "sessionSeconds": 148490,
+      "playTimeSeconds": 51262,
       "money": 102635,
       "gold": 70,
       "fame": 284,
@@ -14,8 +14,8 @@
     {
       "steamId": "76561198695697712",
       "name": "Симон",
-      "sessionSeconds": 29552,
-      "playTimeSeconds": 258976,
+      "sessionSeconds": 29612,
+      "playTimeSeconds": 259036,
       "money": 2004342,
       "gold": 555,
       "fame": 2983,
@@ -25,17 +25,17 @@
       "steamId": "76561198384962778",
       "name": "Рик",
       "sessionSeconds": 15,
-      "playTimeSeconds": 309122,
+      "playTimeSeconds": 309182,
       "money": 1346897,
       "gold": 7658,
-      "fame": 17885,
+      "fame": 17886,
       "rank": 4
     },
     {
       "steamId": "76561198121549932",
       "name": "Prostyak",
       "sessionSeconds": 15,
-      "playTimeSeconds": 59381,
+      "playTimeSeconds": 59441,
       "money": 1470970,
       "gold": 667,
       "fame": 5677,
@@ -45,7 +45,7 @@
       "steamId": "76561198028621423",
       "name": "Lesnik",
       "sessionSeconds": 15,
-      "playTimeSeconds": 83227,
+      "playTimeSeconds": 83287,
       "money": 366361,
       "gold": 10285,
       "fame": 11241,
@@ -55,7 +55,7 @@
       "steamId": "76561198352984050",
       "name": "Vlad",
       "sessionSeconds": 15,
-      "playTimeSeconds": 337588,
+      "playTimeSeconds": 337648,
       "money": 2101564,
       "gold": 3535,
       "fame": 7811,
@@ -65,7 +65,7 @@
       "steamId": "76561199758816988",
       "name": "Nikolai",
       "sessionSeconds": 15,
-      "playTimeSeconds": 296442,
+      "playTimeSeconds": 296502,
       "money": 348475,
       "gold": 888,
       "fame": 5728,
@@ -75,12 +75,22 @@
       "steamId": "76561198335985629",
       "name": "Lapis",
       "sessionSeconds": 15,
-      "playTimeSeconds": 90998,
+      "playTimeSeconds": 91058,
       "money": 313948,
       "gold": 245,
       "fame": 1365,
       "rank": 36
+    },
+    {
+      "steamId": "76561198338334108",
+      "name": "OMOH",
+      "sessionSeconds": 5,
+      "playTimeSeconds": 86084,
+      "money": 607120,
+      "gold": 186,
+      "fame": 1642,
+      "rank": 38
     }
   ],
-  "updated": "2026-12-05T05:04:08.388Z"
+  "updated": "2026-12-05T05:05:08.399Z"
 }
