@@ -1,11 +1,11 @@
 {
-  "online": 5,
+  "online": 6,
   "players": [
     {
       "steamId": "76561198965689934",
       "name": "ViTaLkA",
-      "sessionSeconds": 147290,
-      "playTimeSeconds": 50064,
+      "sessionSeconds": 147350,
+      "playTimeSeconds": 50124,
       "money": 101635,
       "gold": 65,
       "fame": 272,
@@ -14,8 +14,8 @@
     {
       "steamId": "76561198695697712",
       "name": "Симон",
-      "sessionSeconds": 28412,
-      "playTimeSeconds": 257838,
+      "sessionSeconds": 28472,
+      "playTimeSeconds": 257898,
       "money": 2004342,
       "gold": 555,
       "fame": 2982,
@@ -25,17 +25,17 @@
       "steamId": "76561198384962778",
       "name": "Рик",
       "sessionSeconds": 16,
-      "playTimeSeconds": 307984,
-      "money": 1274049,
+      "playTimeSeconds": 308044,
+      "money": 1324033,
       "gold": 7653,
-      "fame": 17863,
+      "fame": 17873,
       "rank": 4
     },
     {
       "steamId": "76561198121549932",
       "name": "Prostyak",
       "sessionSeconds": 16,
-      "playTimeSeconds": 58243,
+      "playTimeSeconds": 58303,
       "money": 1470970,
       "gold": 667,
       "fame": 5676,
@@ -45,12 +45,22 @@
       "steamId": "76561198028621423",
       "name": "Lesnik",
       "sessionSeconds": 16,
-      "playTimeSeconds": 82089,
-      "money": 254972,
+      "playTimeSeconds": 82149,
+      "money": 264972,
       "gold": 10285,
-      "fame": 11175,
+      "fame": 11205,
       "rank": 39
+    },
+    {
+      "steamId": "76561198335985629",
+      "name": "Lapis",
+      "sessionSeconds": 16,
+      "playTimeSeconds": 89950,
+      "money": 316031,
+      "gold": 245,
+      "fame": 1364,
+      "rank": 36
     }
   ],
-  "updated": "2026-12-05T04:45:08.206Z"
+  "updated": "2026-12-05T04:46:08.214Z"
 }
