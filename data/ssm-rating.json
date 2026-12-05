@@ -4,7 +4,7 @@
       "rank": 1,
       "steamId": "76561198352984050",
       "name": "Vlad",
-      "playTimeSeconds": 352052,
+      "playTimeSeconds": 352112,
       "money": 1149705,
       "gold": 4555,
       "fame": 7863,
@@ -24,10 +24,10 @@
       "rank": 3,
       "steamId": "76561198384962778",
       "name": "Рик",
-      "playTimeSeconds": 323207,
+      "playTimeSeconds": 323267,
       "money": 1408836,
       "gold": 7673,
-      "fame": 18115,
+      "fame": 18116,
       "isOnline": true
     },
     {
@@ -44,7 +44,7 @@
       "rank": 5,
       "steamId": "76561199758816988",
       "name": "Nikolai",
-      "playTimeSeconds": 311466,
+      "playTimeSeconds": 311526,
       "money": 487588,
       "gold": 614,
       "fame": 6046,
@@ -74,7 +74,7 @@
       "rank": 8,
       "steamId": "76561198602908478",
       "name": "Славян",
-      "playTimeSeconds": 276535,
+      "playTimeSeconds": 276595,
       "money": 1650273,
       "gold": 436,
       "fame": 3395,
@@ -84,7 +84,7 @@
       "rank": 9,
       "steamId": "76561198695697712",
       "name": "Симон",
-      "playTimeSeconds": 274310,
+      "playTimeSeconds": 274370,
       "money": 2712390,
       "gold": 575,
       "fame": 3050,
@@ -124,7 +124,7 @@
       "rank": 13,
       "steamId": "76561198037904934",
       "name": "Astaf",
-      "playTimeSeconds": 238685,
+      "playTimeSeconds": 238745,
       "money": 4150714,
       "gold": 1382,
       "fame": 12513,
@@ -134,14 +134,24 @@
       "rank": 14,
       "steamId": "76561199032843848",
       "name": "Varlon",
-      "playTimeSeconds": 230883,
+      "playTimeSeconds": 230943,
       "money": 435325,
       "gold": 330,
-      "fame": 5260,
+      "fame": 5262,
       "isOnline": true
     },
     {
       "rank": 15,
+      "steamId": "76561198611677089",
+      "name": "Love",
+      "playTimeSeconds": 214160,
+      "money": 610090,
+      "gold": 300,
+      "fame": 1249,
+      "isOnline": true
+    },
+    {
+      "rank": 16,
       "steamId": "76561198775651698",
       "name": "Добряк",
       "playTimeSeconds": 214112,
@@ -149,16 +159,6 @@
       "gold": 858,
       "fame": 22072,
       "isOnline": false
-    },
-    {
-      "rank": 16,
-      "steamId": "76561198611677089",
-      "name": "Love",
-      "playTimeSeconds": 214100,
-      "money": 610090,
-      "gold": 300,
-      "fame": 1249,
-      "isOnline": true
     },
     {
       "rank": 17,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-05T09:40:10.489Z"
+  "updated": "2026-12-05T09:41:10.499Z"
 }
