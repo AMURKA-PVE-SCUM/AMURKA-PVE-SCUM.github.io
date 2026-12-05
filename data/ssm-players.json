@@ -1,16 +1,26 @@
 {
-  "online": 1,
+  "online": 2,
   "players": [
     {
       "steamId": "76561198390095727",
       "name": "КалеО",
       "sessionSeconds": 9,
-      "playTimeSeconds": 357,
+      "playTimeSeconds": 417,
       "money": 0,
       "gold": 0,
       "fame": 0,
-      "rank": 156
+      "rank": 154
+    },
+    {
+      "steamId": "76561198027274150",
+      "name": "Hiltor",
+      "sessionSeconds": 9,
+      "playTimeSeconds": 21463,
+      "money": 542679,
+      "gold": 281,
+      "fame": 1383,
+      "rank": 95
     }
   ],
-  "updated": "2026-12-05T00:05:06.029Z"
+  "updated": "2026-12-05T00:06:06.038Z"
 }
