@@ -1,11 +1,21 @@
 {
-  "online": 3,
+  "online": 6,
   "players": [
+    {
+      "steamId": "76561198826257359",
+      "name": "XXXX",
+      "sessionSeconds": 173589,
+      "playTimeSeconds": 60747,
+      "money": 3117304,
+      "gold": 73,
+      "fame": 385,
+      "rank": 57
+    },
     {
       "steamId": "76561198965689934",
       "name": "ViTaLkA",
-      "sessionSeconds": 173513,
-      "playTimeSeconds": 75506,
+      "sessionSeconds": 173573,
+      "playTimeSeconds": 75567,
       "money": 204386,
       "gold": 101,
       "fame": 760,
@@ -14,8 +24,8 @@
     {
       "steamId": "76561198053503933",
       "name": "BlackStalker",
-      "sessionSeconds": 173507,
-      "playTimeSeconds": 24597,
+      "sessionSeconds": 173567,
+      "playTimeSeconds": 24658,
       "money": 10159,
       "gold": 60,
       "fame": 278,
@@ -25,12 +35,32 @@
       "steamId": "76561199138259707",
       "name": "ILYA_ANDREEVIH",
       "sessionSeconds": 11,
-      "playTimeSeconds": 68002,
+      "playTimeSeconds": 68063,
       "money": 46930,
       "gold": 90,
       "fame": 240,
       "rank": 51
+    },
+    {
+      "steamId": "76561198121549932",
+      "name": "Prostyak",
+      "sessionSeconds": 11,
+      "playTimeSeconds": 60333,
+      "money": 1975629,
+      "gold": 668,
+      "fame": 5878,
+      "rank": 60
+    },
+    {
+      "steamId": "76561198330024864",
+      "name": "Alcohol",
+      "sessionSeconds": 9,
+      "playTimeSeconds": 101768,
+      "money": 71440,
+      "gold": 140,
+      "fame": 492,
+      "rank": 33
     }
   ],
-  "updated": "2026-12-05T12:02:11.648Z"
+  "updated": "2026-12-05T12:03:11.653Z"
 }
