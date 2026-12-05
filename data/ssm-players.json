@@ -1,16 +1,46 @@
 {
-  "online": 1,
+  "online": 4,
   "players": [
+    {
+      "steamId": "76561198826257359",
+      "name": "XXXX",
+      "sessionSeconds": 184391,
+      "playTimeSeconds": 68917,
+      "money": 3206708,
+      "gold": 88,
+      "fame": 466,
+      "rank": 53
+    },
     {
       "steamId": "76561199138259707",
       "name": "ILYA_ANDREEVIH",
-      "sessionSeconds": 8,
-      "playTimeSeconds": 78706,
+      "sessionSeconds": 26,
+      "playTimeSeconds": 78765,
       "money": 76127,
       "gold": 105,
       "fame": 324,
       "rank": 49
+    },
+    {
+      "steamId": "76561199122792955",
+      "name": "AZI",
+      "sessionSeconds": 26,
+      "playTimeSeconds": 7870,
+      "money": 11760,
+      "gold": 10,
+      "fame": 178,
+      "rank": 123
+    },
+    {
+      "steamId": "76561198352984050",
+      "name": "Vlad",
+      "sessionSeconds": 18,
+      "playTimeSeconds": 370529,
+      "money": 1154705,
+      "gold": 4580,
+      "fame": 7930,
+      "rank": 1
     }
   ],
-  "updated": "2026-12-05T15:02:13.018Z"
+  "updated": "2026-12-05T15:03:13.031Z"
 }
