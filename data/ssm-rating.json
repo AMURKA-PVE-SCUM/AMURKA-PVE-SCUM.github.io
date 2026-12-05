@@ -4,7 +4,7 @@
       "rank": 1,
       "steamId": "76561198352984050",
       "name": "Vlad",
-      "playTimeSeconds": 369282,
+      "playTimeSeconds": 369344,
       "money": 1153705,
       "gold": 4575,
       "fame": 7919,
@@ -24,7 +24,7 @@
       "rank": 3,
       "steamId": "76561198384962778",
       "name": "Рик",
-      "playTimeSeconds": 340837,
+      "playTimeSeconds": 340899,
       "money": 4313836,
       "gold": 7698,
       "fame": 18187,
@@ -34,7 +34,7 @@
       "rank": 4,
       "steamId": "76561199758816988",
       "name": "Nikolai",
-      "playTimeSeconds": 329055,
+      "playTimeSeconds": 329117,
       "money": 490639,
       "gold": 634,
       "fame": 6118,
@@ -62,6 +62,16 @@
     },
     {
       "rank": 7,
+      "steamId": "76561198695697712",
+      "name": "Симон",
+      "playTimeSeconds": 283264,
+      "money": 2832758,
+      "gold": 590,
+      "fame": 3132,
+      "isOnline": true
+    },
+    {
+      "rank": 8,
       "steamId": "76561198179021974",
       "name": "ПОТАСКУШКА",
       "playTimeSeconds": 283210,
@@ -69,16 +79,6 @@
       "gold": 432,
       "fame": 3212,
       "isOnline": false
-    },
-    {
-      "rank": 8,
-      "steamId": "76561198695697712",
-      "name": "Симон",
-      "playTimeSeconds": 283202,
-      "money": 2832758,
-      "gold": 590,
-      "fame": 3132,
-      "isOnline": true
     },
     {
       "rank": 9,
@@ -124,10 +124,10 @@
       "rank": 13,
       "steamId": "76561199486830797",
       "name": "yuriiermolenko861",
-      "playTimeSeconds": 243489,
+      "playTimeSeconds": 243551,
       "money": 3179333,
       "gold": 212,
-      "fame": 69295,
+      "fame": 69296,
       "isOnline": true
     },
     {
@@ -144,7 +144,7 @@
       "rank": 15,
       "steamId": "76561198611677089",
       "name": "Love",
-      "playTimeSeconds": 231849,
+      "playTimeSeconds": 231911,
       "money": 616990,
       "gold": 325,
       "fame": 1330,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-05T14:40:12.842Z"
+  "updated": "2026-12-05T14:41:12.855Z"
 }
