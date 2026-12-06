@@ -1,11 +1,21 @@
 {
-  "online": 4,
+  "online": 5,
   "players": [
+    {
+      "steamId": "76561198602908478",
+      "name": "Славян",
+      "sessionSeconds": 19176,
+      "playTimeSeconds": 47231,
+      "money": 1974992,
+      "gold": 359,
+      "fame": 4632,
+      "rank": 5
+    },
     {
       "steamId": "76561199125649189",
       "name": "HEADLESS",
       "sessionSeconds": 27,
-      "playTimeSeconds": 66858,
+      "playTimeSeconds": 66918,
       "money": 21515739,
       "gold": 4454,
       "fame": 74985,
@@ -15,7 +25,7 @@
       "steamId": "76561199580351165",
       "name": "ШРинат",
       "sessionSeconds": 27,
-      "playTimeSeconds": 19853,
+      "playTimeSeconds": 19913,
       "money": 2403865,
       "gold": 6714,
       "fame": 11205,
@@ -25,7 +35,7 @@
       "steamId": "76561198846871689",
       "name": "THE_PAHA",
       "sessionSeconds": 27,
-      "playTimeSeconds": 15551,
+      "playTimeSeconds": 15611,
       "money": 943753,
       "gold": 525,
       "fame": 1737,
@@ -35,12 +45,12 @@
       "steamId": "76561198220604597",
       "name": "ApxuTekTop",
       "sessionSeconds": 27,
-      "playTimeSeconds": 2347,
+      "playTimeSeconds": 2407,
       "money": 47459,
       "gold": 35,
       "fame": 329,
       "rank": 78
     }
   ],
-  "updated": "2026-12-06T23:14:28.404Z"
+  "updated": "2026-12-06T23:15:28.405Z"
 }
