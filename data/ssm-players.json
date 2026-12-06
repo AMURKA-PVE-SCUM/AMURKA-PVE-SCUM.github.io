@@ -1,21 +1,21 @@
 {
-  "online": 3,
+  "online": 4,
   "players": [
     {
       "steamId": "76561198156375337",
       "name": "Domo",
       "sessionSeconds": 3,
-      "playTimeSeconds": 533,
+      "playTimeSeconds": 593,
       "money": 11198956,
       "gold": 11645,
-      "fame": 474,
+      "fame": 424,
       "rank": 6
     },
     {
       "steamId": "76561198338334108",
       "name": "OMOH",
       "sessionSeconds": 3,
-      "playTimeSeconds": 7593,
+      "playTimeSeconds": 7653,
       "money": 1102576,
       "gold": 221,
       "fame": 2077,
@@ -25,12 +25,22 @@
       "steamId": "76561198028621423",
       "name": "Lesnik",
       "sessionSeconds": 3,
-      "playTimeSeconds": 1313,
+      "playTimeSeconds": 1373,
       "money": 1120055,
       "gold": 10325,
       "fame": 11790,
       "rank": 5
+    },
+    {
+      "steamId": "76561198978639910",
+      "name": "Dragun",
+      "sessionSeconds": 3,
+      "playTimeSeconds": 53,
+      "money": 28600,
+      "gold": 40,
+      "fame": 153,
+      "rank": 8
     }
   ],
-  "updated": "2026-12-06T03:26:18.793Z"
+  "updated": "2026-12-06T03:27:18.795Z"
 }
