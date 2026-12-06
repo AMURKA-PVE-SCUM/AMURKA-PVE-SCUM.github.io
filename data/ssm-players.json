@@ -1,11 +1,11 @@
 {
-  "online": 3,
+  "online": 4,
   "players": [
     {
       "steamId": "76561199125649189",
       "name": "HEADLESS",
       "sessionSeconds": 10,
-      "playTimeSeconds": 2310,
+      "playTimeSeconds": 2370,
       "money": 20213952,
       "gold": 4364,
       "fame": 68252,
@@ -15,7 +15,7 @@
       "steamId": "76561198338334108",
       "name": "OMOH",
       "sessionSeconds": 10,
-      "playTimeSeconds": 2310,
+      "playTimeSeconds": 2370,
       "money": 1015627,
       "gold": 211,
       "fame": 2032,
@@ -25,12 +25,22 @@
       "steamId": "76561198831332942",
       "name": "vanskool",
       "sessionSeconds": 10,
-      "playTimeSeconds": 840,
+      "playTimeSeconds": 900,
       "money": 0,
       "gold": 0,
       "fame": 2,
       "rank": 4
+    },
+    {
+      "steamId": "76561198121549932",
+      "name": "Prostyak",
+      "sessionSeconds": 10,
+      "playTimeSeconds": 10,
+      "money": 2385701,
+      "gold": 679,
+      "fame": 6266,
+      "rank": 5
     }
   ],
-  "updated": "2026-12-06T01:40:18.016Z"
+  "updated": "2026-12-06T01:41:18.026Z"
 }
