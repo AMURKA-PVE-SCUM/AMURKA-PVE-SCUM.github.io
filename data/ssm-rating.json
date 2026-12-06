@@ -22,22 +22,22 @@
     },
     {
       "rank": 3,
+      "steamId": "76561198384962778",
+      "name": "Рик",
+      "playTimeSeconds": 8967,
+      "money": 126806,
+      "gold": 7818,
+      "fame": 18497,
+      "isOnline": true
+    },
+    {
+      "rank": 4,
       "steamId": "76561199487570874",
       "name": "vivas7613",
       "playTimeSeconds": 8946,
       "money": 368448,
       "gold": 146,
       "fame": 785,
-      "isOnline": false
-    },
-    {
-      "rank": 4,
-      "steamId": "76561198384962778",
-      "name": "Рик",
-      "playTimeSeconds": 8926,
-      "money": 126806,
-      "gold": 7818,
-      "fame": 18497,
       "isOnline": false
     },
     {
@@ -122,6 +122,16 @@
     },
     {
       "rank": 13,
+      "steamId": "76561198602908478",
+      "name": "Славян",
+      "playTimeSeconds": 645,
+      "money": 1829137,
+      "gold": 493,
+      "fame": 4076,
+      "isOnline": true
+    },
+    {
+      "rank": 14,
       "steamId": "76561198780187270",
       "name": "Ivanesa",
       "playTimeSeconds": 600,
@@ -131,20 +141,10 @@
       "isOnline": false
     },
     {
-      "rank": 14,
-      "steamId": "76561198602908478",
-      "name": "Славян",
-      "playTimeSeconds": 585,
-      "money": 1829137,
-      "gold": 493,
-      "fame": 4076,
-      "isOnline": true
-    },
-    {
       "rank": 15,
       "steamId": "76561199439595394",
       "name": "Bru",
-      "playTimeSeconds": 425,
+      "playTimeSeconds": 485,
       "money": 37850,
       "gold": 35,
       "fame": 268,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-06T06:06:20.155Z"
+  "updated": "2026-12-06T06:07:20.169Z"
 }
