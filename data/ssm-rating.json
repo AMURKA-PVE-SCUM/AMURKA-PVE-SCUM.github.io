@@ -4,7 +4,7 @@
       "rank": 1,
       "steamId": "76561198338334108",
       "name": "OMOH",
-      "playTimeSeconds": 15921,
+      "playTimeSeconds": 15981,
       "money": 1185481,
       "gold": 231,
       "fame": 2203,
@@ -24,7 +24,7 @@
       "rank": 3,
       "steamId": "76561199487570874",
       "name": "vivas7613",
-      "playTimeSeconds": 8071,
+      "playTimeSeconds": 8131,
       "money": 367448,
       "gold": 141,
       "fame": 774,
@@ -34,7 +34,7 @@
       "rank": 4,
       "steamId": "76561198384962778",
       "name": "Рик",
-      "playTimeSeconds": 8061,
+      "playTimeSeconds": 8121,
       "money": 126806,
       "gold": 7818,
       "fame": 18496,
@@ -54,7 +54,7 @@
       "rank": 6,
       "steamId": "76561198028621423",
       "name": "Lesnik",
-      "playTimeSeconds": 7382,
+      "playTimeSeconds": 7442,
       "money": 1295393,
       "gold": 10330,
       "fame": 11859,
@@ -64,7 +64,7 @@
       "rank": 7,
       "steamId": "76561198415996611",
       "name": "AND",
-      "playTimeSeconds": 5743,
+      "playTimeSeconds": 5803,
       "money": 105649,
       "gold": 51,
       "fame": 18,
@@ -74,7 +74,7 @@
       "rank": 8,
       "steamId": "76561198611677089",
       "name": "Love",
-      "playTimeSeconds": 5453,
+      "playTimeSeconds": 5513,
       "money": 620160,
       "gold": 345,
       "fame": 1395,
@@ -84,7 +84,7 @@
       "rank": 9,
       "steamId": "76561199758816988",
       "name": "Nikolai",
-      "playTimeSeconds": 4454,
+      "playTimeSeconds": 4514,
       "money": 394879,
       "gold": 654,
       "fame": 6223,
@@ -142,6 +142,16 @@
     },
     {
       "rank": 15,
+      "steamId": "76561198028754050",
+      "name": "KyT",
+      "playTimeSeconds": 95,
+      "money": 32079,
+      "gold": 72,
+      "fame": 941,
+      "isOnline": true
+    },
+    {
+      "rank": 16,
       "steamId": "76561198978639910",
       "name": "Dragun",
       "playTimeSeconds": 60,
@@ -149,16 +159,6 @@
       "gold": 40,
       "fame": 153,
       "isOnline": false
-    },
-    {
-      "rank": 16,
-      "steamId": "76561198028754050",
-      "name": "KyT",
-      "playTimeSeconds": 35,
-      "money": 32079,
-      "gold": 72,
-      "fame": 941,
-      "isOnline": true
     },
     {
       "rank": 17,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-06T05:45:19.964Z"
+  "updated": "2026-12-06T05:46:19.969Z"
 }
