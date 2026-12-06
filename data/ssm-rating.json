@@ -4,7 +4,7 @@
       "rank": 1,
       "steamId": "76561199125649189",
       "name": "HEADLESS",
-      "playTimeSeconds": 62122,
+      "playTimeSeconds": 62182,
       "money": 21513739,
       "gold": 4444,
       "fame": 74962,
@@ -52,6 +52,16 @@
     },
     {
       "rank": 6,
+      "steamId": "76561198602908478",
+      "name": "Славян",
+      "playTimeSeconds": 44975,
+      "money": 1978642,
+      "gold": 354,
+      "fame": 4595,
+      "isOnline": true
+    },
+    {
+      "rank": 7,
       "steamId": "76561198611677089",
       "name": "Love",
       "playTimeSeconds": 44915,
@@ -59,16 +69,6 @@
       "gold": 400,
       "fame": 1534,
       "isOnline": false
-    },
-    {
-      "rank": 7,
-      "steamId": "76561198602908478",
-      "name": "Славян",
-      "playTimeSeconds": 44915,
-      "money": 1978642,
-      "gold": 354,
-      "fame": 4595,
-      "isOnline": true
     },
     {
       "rank": 8,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-06T21:55:27.788Z"
+  "updated": "2026-12-06T21:56:27.792Z"
 }
