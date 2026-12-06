@@ -1,16 +1,26 @@
 {
-  "online": 1,
+  "online": 2,
   "players": [
     {
       "steamId": "76561198156375337",
       "name": "Domo",
       "sessionSeconds": 20,
-      "playTimeSeconds": 4159,
+      "playTimeSeconds": 4219,
       "money": 11199956,
       "gold": 11650,
       "fame": 437,
       "rank": 10
+    },
+    {
+      "steamId": "76561198068992719",
+      "name": "Alina",
+      "sessionSeconds": 13,
+      "playTimeSeconds": 985,
+      "money": 3153567,
+      "gold": 890,
+      "fame": 2074,
+      "rank": 13
     }
   ],
-  "updated": "2026-12-06T06:04:20.130Z"
+  "updated": "2026-12-06T06:05:20.142Z"
 }
