@@ -4,7 +4,7 @@
       "rank": 1,
       "steamId": "76561198338334108",
       "name": "OMOH",
-      "playTimeSeconds": 14543,
+      "playTimeSeconds": 14603,
       "money": 1185481,
       "gold": 231,
       "fame": 2202,
@@ -34,7 +34,7 @@
       "rank": 4,
       "steamId": "76561199487570874",
       "name": "vivas7613",
-      "playTimeSeconds": 6693,
+      "playTimeSeconds": 6753,
       "money": 367448,
       "gold": 141,
       "fame": 772,
@@ -44,7 +44,7 @@
       "rank": 5,
       "steamId": "76561198384962778",
       "name": "Рик",
-      "playTimeSeconds": 6683,
+      "playTimeSeconds": 6743,
       "money": 126806,
       "gold": 7818,
       "fame": 18494,
@@ -54,7 +54,7 @@
       "rank": 6,
       "steamId": "76561198028621423",
       "name": "Lesnik",
-      "playTimeSeconds": 6004,
+      "playTimeSeconds": 6064,
       "money": 1200844,
       "gold": 10330,
       "fame": 11853,
@@ -64,7 +64,7 @@
       "rank": 7,
       "steamId": "76561198415996611",
       "name": "AND",
-      "playTimeSeconds": 4365,
+      "playTimeSeconds": 4425,
       "money": 105649,
       "gold": 51,
       "fame": 15,
@@ -74,7 +74,7 @@
       "rank": 8,
       "steamId": "76561198611677089",
       "name": "Love",
-      "playTimeSeconds": 4075,
+      "playTimeSeconds": 4135,
       "money": 619160,
       "gold": 340,
       "fame": 1384,
@@ -94,7 +94,7 @@
       "rank": 10,
       "steamId": "76561199758816988",
       "name": "Nikolai",
-      "playTimeSeconds": 3076,
+      "playTimeSeconds": 3136,
       "money": 375857,
       "gold": 654,
       "fame": 6207,
@@ -122,6 +122,16 @@
     },
     {
       "rank": 13,
+      "steamId": "76561198137764401",
+      "name": "ЛАСКА",
+      "playTimeSeconds": 67,
+      "money": 138942,
+      "gold": 46,
+      "fame": 637,
+      "isOnline": true
+    },
+    {
+      "rank": 14,
       "steamId": "76561198978639910",
       "name": "Dragun",
       "playTimeSeconds": 60,
@@ -129,16 +139,6 @@
       "gold": 40,
       "fame": 153,
       "isOnline": false
-    },
-    {
-      "rank": 14,
-      "steamId": "76561198137764401",
-      "name": "ЛАСКА",
-      "playTimeSeconds": 7,
-      "money": 138942,
-      "gold": 46,
-      "fame": 637,
-      "isOnline": true
     },
     {
       "rank": 15,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-06T05:22:19.745Z"
+  "updated": "2026-12-06T05:23:19.753Z"
 }
