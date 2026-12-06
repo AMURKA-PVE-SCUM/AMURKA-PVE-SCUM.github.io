@@ -1,21 +1,41 @@
 {
-  "online": 6,
+  "online": 17,
   "players": [
+    {
+      "steamId": "76561199569191127",
+      "name": "Mira",
+      "sessionSeconds": 1047,
+      "playTimeSeconds": 959,
+      "money": 1361447,
+      "gold": 1240,
+      "fame": 17037,
+      "rank": 57
+    },
     {
       "steamId": "76561199240242094",
       "name": "КАБАН",
-      "sessionSeconds": 534,
-      "playTimeSeconds": 9521,
+      "sessionSeconds": 594,
+      "playTimeSeconds": 9581,
       "money": 2000,
       "gold": 10,
       "fame": 34,
-      "rank": 29
+      "rank": 28
+    },
+    {
+      "steamId": "76561198790887864",
+      "name": "Roma",
+      "sessionSeconds": 270,
+      "playTimeSeconds": 97,
+      "money": 6311975,
+      "gold": 2428,
+      "fame": 23413,
+      "rank": 62
     },
     {
       "steamId": "76561198372506322",
       "name": "BIGI",
       "sessionSeconds": 22,
-      "playTimeSeconds": 17402,
+      "playTimeSeconds": 17462,
       "money": 73996,
       "gold": 40,
       "fame": 134,
@@ -25,7 +45,7 @@
       "steamId": "76561198453300743",
       "name": "КОМЕТА",
       "sessionSeconds": 22,
-      "playTimeSeconds": 17372,
+      "playTimeSeconds": 17432,
       "money": 42239,
       "gold": 40,
       "fame": 171,
@@ -35,7 +55,7 @@
       "steamId": "76561199091903566",
       "name": "Dedoc",
       "sessionSeconds": 22,
-      "playTimeSeconds": 1321,
+      "playTimeSeconds": 1381,
       "money": 0,
       "gold": 0,
       "fame": 1,
@@ -45,7 +65,7 @@
       "steamId": "76561199125649189",
       "name": "HEADLESS",
       "sessionSeconds": 22,
-      "playTimeSeconds": 27102,
+      "playTimeSeconds": 27162,
       "money": 20674625,
       "gold": 4400,
       "fame": 70809,
@@ -54,13 +74,103 @@
     {
       "steamId": "76561198780187270",
       "name": "Ivanesa",
-      "sessionSeconds": 9,
-      "playTimeSeconds": 9647,
+      "sessionSeconds": 22,
+      "playTimeSeconds": 9707,
       "money": 893945,
       "gold": 197,
       "fame": 3008,
       "rank": 27
+    },
+    {
+      "steamId": "76561199032843848",
+      "name": "Varlon",
+      "sessionSeconds": 22,
+      "playTimeSeconds": 7821,
+      "money": 1203604,
+      "gold": 378,
+      "fame": 6558,
+      "rank": 34
+    },
+    {
+      "steamId": "76561198775651698",
+      "name": "Добряк",
+      "sessionSeconds": 22,
+      "playTimeSeconds": 2725,
+      "money": 1702892,
+      "gold": 858,
+      "fame": 22075,
+      "rank": 46
+    },
+    {
+      "steamId": "76561198983792010",
+      "name": "MISHA",
+      "sessionSeconds": 22,
+      "playTimeSeconds": 3621,
+      "money": 149783,
+      "gold": 55,
+      "fame": 167,
+      "rank": 41
+    },
+    {
+      "steamId": "76561198159265980",
+      "name": "Evelina_Live",
+      "sessionSeconds": 22,
+      "playTimeSeconds": 20719,
+      "money": 2124539,
+      "gold": 3855,
+      "fame": 6057,
+      "rank": 8
+    },
+    {
+      "steamId": "76561199504735154",
+      "name": "BuHHu nyx",
+      "sessionSeconds": 22,
+      "playTimeSeconds": 10045,
+      "money": 6734118,
+      "gold": 875,
+      "fame": 6972,
+      "rank": 25
+    },
+    {
+      "steamId": "76561198352984050",
+      "name": "Vlad",
+      "sessionSeconds": 22,
+      "playTimeSeconds": 16912,
+      "money": 1277721,
+      "gold": 4945,
+      "fame": 8100,
+      "rank": 19
+    },
+    {
+      "steamId": "76561198813988306",
+      "name": "GoodZ1Ra",
+      "sessionSeconds": 22,
+      "playTimeSeconds": 1948,
+      "money": 481514,
+      "gold": 215,
+      "fame": 859,
+      "rank": 49
+    },
+    {
+      "steamId": "76561198611677089",
+      "name": "Love",
+      "sessionSeconds": 19,
+      "playTimeSeconds": 27082,
+      "money": 176160,
+      "gold": 375,
+      "fame": 1471,
+      "rank": 3
+    },
+    {
+      "steamId": "76561199842907079",
+      "name": "TeHb_JIeBou_n9ITku",
+      "sessionSeconds": 19,
+      "playTimeSeconds": 18611,
+      "money": 170923,
+      "gold": 82,
+      "fame": 800,
+      "rank": 11
     }
   ],
-  "updated": "2026-12-06T12:03:23.128Z"
+  "updated": "2026-12-06T12:04:23.142Z"
 }
