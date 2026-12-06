@@ -2,39 +2,39 @@
   "leaderboard": [
     {
       "rank": 1,
-      "steamId": "76561198028621423",
-      "name": "Lesnik",
-      "playTimeSeconds": 1111,
-      "money": 1120055,
-      "gold": 10325,
-      "fame": 11790,
-      "isOnline": true
-    },
-    {
-      "rank": 2,
       "steamId": "76561198338334108",
       "name": "OMOH",
-      "playTimeSeconds": 1111,
+      "playTimeSeconds": 1171,
       "money": 1015627,
       "gold": 211,
       "fame": 2031,
       "isOnline": true
     },
     {
-      "rank": 3,
+      "rank": 2,
       "steamId": "76561199125649189",
       "name": "HEADLESS",
-      "playTimeSeconds": 1111,
+      "playTimeSeconds": 1171,
       "money": 20213952,
       "gold": 4364,
-      "fame": 68251,
+      "fame": 68252,
       "isOnline": true
+    },
+    {
+      "rank": 3,
+      "steamId": "76561198028621423",
+      "name": "Lesnik",
+      "playTimeSeconds": 1140,
+      "money": 1120055,
+      "gold": 10325,
+      "fame": 11790,
+      "isOnline": false
     },
     {
       "rank": 4,
       "steamId": "76561198831332942",
       "name": "vanskool",
-      "playTimeSeconds": 141,
+      "playTimeSeconds": 201,
       "money": 0,
       "gold": 0,
       "fame": 0,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-06T01:20:17.838Z"
+  "updated": "2026-12-06T01:21:17.853Z"
 }
