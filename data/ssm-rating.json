@@ -4,7 +4,7 @@
       "rank": 1,
       "steamId": "76561199125649189",
       "name": "HEADLESS",
-      "playTimeSeconds": 54994,
+      "playTimeSeconds": 55054,
       "money": 21132119,
       "gold": 4431,
       "fame": 73952,
@@ -14,7 +14,7 @@
       "rank": 2,
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
-      "playTimeSeconds": 48351,
+      "playTimeSeconds": 48411,
       "money": 2193641,
       "gold": 3895,
       "fame": 6138,
@@ -24,7 +24,7 @@
       "rank": 3,
       "steamId": "76561199439595394",
       "name": "Bru",
-      "playTimeSeconds": 46877,
+      "playTimeSeconds": 46937,
       "money": 251077,
       "gold": 102,
       "fame": 1041,
@@ -32,6 +32,16 @@
     },
     {
       "rank": 4,
+      "steamId": "76561198695697712",
+      "name": "Симон",
+      "playTimeSeconds": 44945,
+      "money": 4261274,
+      "gold": 685,
+      "fame": 3492,
+      "isOnline": true
+    },
+    {
+      "rank": 5,
       "steamId": "76561198611677089",
       "name": "Love",
       "playTimeSeconds": 44915,
@@ -41,20 +51,10 @@
       "isOnline": false
     },
     {
-      "rank": 5,
-      "steamId": "76561198695697712",
-      "name": "Симон",
-      "playTimeSeconds": 44885,
-      "money": 4264500,
-      "gold": 685,
-      "fame": 3492,
-      "isOnline": true
-    },
-    {
       "rank": 6,
       "steamId": "76561198352984050",
       "name": "Vlad",
-      "playTimeSeconds": 44091,
+      "playTimeSeconds": 44151,
       "money": 1285521,
       "gold": 4985,
       "fame": 8206,
@@ -74,7 +74,7 @@
       "rank": 8,
       "steamId": "76561199122792955",
       "name": "AZI",
-      "playTimeSeconds": 43495,
+      "playTimeSeconds": 43555,
       "money": 358126,
       "gold": 28,
       "fame": 1302,
@@ -124,7 +124,7 @@
       "rank": 13,
       "steamId": "76561199812501532",
       "name": "Эля75",
-      "playTimeSeconds": 37958,
+      "playTimeSeconds": 38018,
       "money": 196252,
       "gold": 110,
       "fame": 1628,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-06T19:53:26.861Z"
+  "updated": "2026-12-06T19:54:26.863Z"
 }
