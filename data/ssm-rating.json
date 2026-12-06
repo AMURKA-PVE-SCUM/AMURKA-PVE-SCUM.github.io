@@ -14,17 +14,17 @@
       "rank": 2,
       "steamId": "76561199125649189",
       "name": "HEADLESS",
-      "playTimeSeconds": 37717,
+      "playTimeSeconds": 37761,
       "money": 20799215,
       "gold": 4415,
       "fame": 72597,
-      "isOnline": false
+      "isOnline": true
     },
     {
       "rank": 3,
       "steamId": "76561198611677089",
       "name": "Love",
-      "playTimeSeconds": 37661,
+      "playTimeSeconds": 37721,
       "money": 179160,
       "gold": 390,
       "fame": 1508,
@@ -122,6 +122,16 @@
     },
     {
       "rank": 13,
+      "steamId": "76561198372506322",
+      "name": "BIGI",
+      "playTimeSeconds": 27131,
+      "money": 93125,
+      "gold": 50,
+      "fame": 321,
+      "isOnline": true
+    },
+    {
+      "rank": 14,
       "steamId": "76561199122792955",
       "name": "AZI",
       "playTimeSeconds": 27107,
@@ -129,16 +139,6 @@
       "gold": 6,
       "fame": 738,
       "isOnline": false
-    },
-    {
-      "rank": 14,
-      "steamId": "76561198372506322",
-      "name": "BIGI",
-      "playTimeSeconds": 27071,
-      "money": 93125,
-      "gold": 50,
-      "fame": 321,
-      "isOnline": true
     },
     {
       "rank": 15,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-06T15:02:24.594Z"
+  "updated": "2026-12-06T15:03:24.601Z"
 }
