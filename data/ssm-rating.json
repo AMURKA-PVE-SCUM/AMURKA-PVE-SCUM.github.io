@@ -4,7 +4,7 @@
       "rank": 1,
       "steamId": "76561198338334108",
       "name": "OMOH",
-      "playTimeSeconds": 5065,
+      "playTimeSeconds": 5125,
       "money": 1016627,
       "gold": 216,
       "fame": 2044,
@@ -14,7 +14,7 @@
       "rank": 2,
       "steamId": "76561199125649189",
       "name": "HEADLESS",
-      "playTimeSeconds": 5065,
+      "playTimeSeconds": 5125,
       "money": 20214952,
       "gold": 4369,
       "fame": 68264,
@@ -22,6 +22,16 @@
     },
     {
       "rank": 3,
+      "steamId": "76561198121549932",
+      "name": "Prostyak",
+      "playTimeSeconds": 2765,
+      "money": 2386701,
+      "gold": 684,
+      "fame": 6279,
+      "isOnline": true
+    },
+    {
+      "rank": 4,
       "steamId": "76561198831332942",
       "name": "vanskool",
       "playTimeSeconds": 2720,
@@ -29,16 +39,6 @@
       "gold": 0,
       "fame": 104,
       "isOnline": false
-    },
-    {
-      "rank": 4,
-      "steamId": "76561198121549932",
-      "name": "Prostyak",
-      "playTimeSeconds": 2705,
-      "money": 2386701,
-      "gold": 684,
-      "fame": 6279,
-      "isOnline": true
     },
     {
       "rank": 5,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-06T02:26:18.390Z"
+  "updated": "2026-12-06T02:27:18.396Z"
 }
