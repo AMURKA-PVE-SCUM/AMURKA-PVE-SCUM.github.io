@@ -14,7 +14,7 @@
       "rank": 2,
       "steamId": "76561198338334108",
       "name": "OMOH",
-      "playTimeSeconds": 7773,
+      "playTimeSeconds": 7833,
       "money": 1102576,
       "gold": 221,
       "fame": 2077,
@@ -44,7 +44,7 @@
       "rank": 5,
       "steamId": "76561198028621423",
       "name": "Lesnik",
-      "playTimeSeconds": 1493,
+      "playTimeSeconds": 1553,
       "money": 1120055,
       "gold": 10325,
       "fame": 11790,
@@ -62,6 +62,16 @@
     },
     {
       "rank": 7,
+      "steamId": "76561198384962778",
+      "name": "Рик",
+      "playTimeSeconds": 73,
+      "money": 28722,
+      "gold": 7808,
+      "fame": 18332,
+      "isOnline": true
+    },
+    {
+      "rank": 8,
       "steamId": "76561198978639910",
       "name": "Dragun",
       "playTimeSeconds": 60,
@@ -69,16 +79,6 @@
       "gold": 40,
       "fame": 153,
       "isOnline": false
-    },
-    {
-      "rank": 8,
-      "steamId": "76561198384962778",
-      "name": "Рик",
-      "playTimeSeconds": 33,
-      "money": 28722,
-      "gold": 7808,
-      "fame": 18332,
-      "isOnline": true
     },
     {
       "rank": 9,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-06T03:29:18.799Z"
+  "updated": "2026-12-06T03:30:18.803Z"
 }
