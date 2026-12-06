@@ -2,29 +2,29 @@
   "leaderboard": [
     {
       "rank": 1,
-      "steamId": "76561198338334108",
-      "name": "OMOH",
-      "playTimeSeconds": 6983,
-      "money": 1102576,
-      "gold": 221,
-      "fame": 2076,
-      "isOnline": true
-    },
-    {
-      "rank": 2,
       "steamId": "76561199125649189",
       "name": "HEADLESS",
-      "playTimeSeconds": 6983,
+      "playTimeSeconds": 7043,
       "money": 20214952,
       "gold": 4369,
       "fame": 68265,
       "isOnline": true
     },
     {
+      "rank": 2,
+      "steamId": "76561198338334108",
+      "name": "OMOH",
+      "playTimeSeconds": 7040,
+      "money": 1102576,
+      "gold": 221,
+      "fame": 2076,
+      "isOnline": false
+    },
+    {
       "rank": 3,
       "steamId": "76561198121549932",
       "name": "Prostyak",
-      "playTimeSeconds": 4623,
+      "playTimeSeconds": 4683,
       "money": 2800229,
       "gold": 584,
       "fame": 6390,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-06T02:58:18.623Z"
+  "updated": "2026-12-06T02:59:18.631Z"
 }
