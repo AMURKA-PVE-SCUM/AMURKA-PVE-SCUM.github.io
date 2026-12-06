@@ -24,7 +24,7 @@
       "rank": 3,
       "steamId": "76561198384962778",
       "name": "Рик",
-      "playTimeSeconds": 9087,
+      "playTimeSeconds": 9147,
       "money": 126806,
       "gold": 7818,
       "fame": 18497,
@@ -64,7 +64,7 @@
       "rank": 7,
       "steamId": "76561198611677089",
       "name": "Love",
-      "playTimeSeconds": 6423,
+      "playTimeSeconds": 6483,
       "money": 620160,
       "gold": 345,
       "fame": 1396,
@@ -84,11 +84,11 @@
       "rank": 9,
       "steamId": "76561199758816988",
       "name": "Nikolai",
-      "playTimeSeconds": 5299,
+      "playTimeSeconds": 5330,
       "money": 394879,
       "gold": 654,
       "fame": 6225,
-      "isOnline": false
+      "isOnline": true
     },
     {
       "rank": 10,
@@ -124,7 +124,7 @@
       "rank": 13,
       "steamId": "76561198602908478",
       "name": "Славян",
-      "playTimeSeconds": 765,
+      "playTimeSeconds": 825,
       "money": 1829137,
       "gold": 493,
       "fame": 4076,
@@ -174,14 +174,24 @@
       "rank": 18,
       "steamId": "76561199812501532",
       "name": "Эля75",
-      "playTimeSeconds": 174,
+      "playTimeSeconds": 205,
       "money": 536361,
       "gold": 60,
       "fame": 1395,
-      "isOnline": false
+      "isOnline": true
     },
     {
       "rank": 19,
+      "steamId": "76561198159265980",
+      "name": "Evelina_Live",
+      "playTimeSeconds": 71,
+      "money": 2079320,
+      "gold": 3825,
+      "fame": 5928,
+      "isOnline": true
+    },
+    {
+      "rank": 20,
       "steamId": "76561198978639910",
       "name": "Dragun",
       "playTimeSeconds": 60,
@@ -189,17 +199,7 @@
       "gold": 40,
       "fame": 153,
       "isOnline": false
-    },
-    {
-      "rank": 20,
-      "steamId": "76561198159265980",
-      "name": "Evelina_Live",
-      "playTimeSeconds": 11,
-      "money": 2079320,
-      "gold": 3825,
-      "fame": 5928,
-      "isOnline": true
     }
   ],
-  "updated": "2026-12-06T06:09:20.191Z"
+  "updated": "2026-12-06T06:10:20.195Z"
 }
