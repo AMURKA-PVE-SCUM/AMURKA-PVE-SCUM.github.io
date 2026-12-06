@@ -118,7 +118,7 @@
       "money": 1856407,
       "gold": 518,
       "fame": 4239,
-      "isOnline": true
+      "isOnline": false
     },
     {
       "rank": 13,
@@ -128,7 +128,7 @@
       "money": 3090603,
       "gold": 650,
       "fame": 3580,
-      "isOnline": true
+      "isOnline": false
     },
     {
       "rank": 14,
@@ -154,21 +154,21 @@
       "rank": 16,
       "steamId": "76561198372506322",
       "name": "BIGI",
-      "playTimeSeconds": 17312,
+      "playTimeSeconds": 17342,
       "money": 73996,
       "gold": 40,
       "fame": 134,
-      "isOnline": false
+      "isOnline": true
     },
     {
       "rank": 17,
       "steamId": "76561198453300743",
       "name": "КОМЕТА",
-      "playTimeSeconds": 17302,
+      "playTimeSeconds": 17312,
       "money": 42239,
       "gold": 40,
       "fame": 171,
-      "isOnline": false
+      "isOnline": true
     },
     {
       "rank": 18,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-06T12:01:23.101Z"
+  "updated": "2026-12-06T12:02:23.113Z"
 }
