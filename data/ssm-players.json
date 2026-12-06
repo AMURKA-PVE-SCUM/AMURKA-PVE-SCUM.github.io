@@ -1,16 +1,36 @@
 {
-  "online": 1,
+  "online": 3,
   "players": [
     {
       "steamId": "76561198156375337",
       "name": "Domo",
       "sessionSeconds": 3,
-      "playTimeSeconds": 113,
+      "playTimeSeconds": 173,
       "money": 11198956,
       "gold": 11645,
       "fame": 473,
       "rank": 6
+    },
+    {
+      "steamId": "76561198415996611",
+      "name": "AND",
+      "sessionSeconds": 3,
+      "playTimeSeconds": 23,
+      "money": 105649,
+      "gold": 51,
+      "fame": 292,
+      "rank": 7
+    },
+    {
+      "steamId": "76561198338334108",
+      "name": "OMOH",
+      "sessionSeconds": 3,
+      "playTimeSeconds": 7233,
+      "money": 1102576,
+      "gold": 221,
+      "fame": 2076,
+      "rank": 2
     }
   ],
-  "updated": "2026-12-06T03:19:18.729Z"
+  "updated": "2026-12-06T03:20:18.735Z"
 }
