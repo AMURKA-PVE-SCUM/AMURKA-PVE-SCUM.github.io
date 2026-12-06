@@ -1,11 +1,21 @@
 {
-  "online": 3,
+  "online": 7,
   "players": [
+    {
+      "steamId": "76561199569191127",
+      "name": "Mira",
+      "sessionSeconds": 11788,
+      "playTimeSeconds": 2561,
+      "money": 1392963,
+      "gold": 1245,
+      "fame": 17048,
+      "rank": 61
+    },
     {
       "steamId": "76561198611677089",
       "name": "Love",
       "sessionSeconds": 7,
-      "playTimeSeconds": 37661,
+      "playTimeSeconds": 37721,
       "money": 179160,
       "gold": 390,
       "fame": 1508,
@@ -15,7 +25,7 @@
       "steamId": "76561198300998931",
       "name": "Шустрый",
       "sessionSeconds": 7,
-      "playTimeSeconds": 6981,
+      "playTimeSeconds": 7041,
       "money": 128581,
       "gold": 105,
       "fame": 477,
@@ -25,12 +35,42 @@
       "steamId": "76561198372506322",
       "name": "BIGI",
       "sessionSeconds": 7,
-      "playTimeSeconds": 27071,
+      "playTimeSeconds": 27131,
       "money": 93125,
       "gold": 50,
       "fame": 321,
-      "rank": 14
+      "rank": 13
+    },
+    {
+      "steamId": "76561198037904934",
+      "name": "Astaf",
+      "sessionSeconds": 7,
+      "playTimeSeconds": 9090,
+      "money": 10240904,
+      "gold": 1683,
+      "fame": 12504,
+      "rank": 38
+    },
+    {
+      "steamId": "76561199125649189",
+      "name": "HEADLESS",
+      "sessionSeconds": 7,
+      "playTimeSeconds": 37761,
+      "money": 20799215,
+      "gold": 4415,
+      "fame": 72597,
+      "rank": 2
+    },
+    {
+      "steamId": "76561198983792010",
+      "name": "MISHA",
+      "sessionSeconds": 7,
+      "playTimeSeconds": 13960,
+      "money": 181506,
+      "gold": 70,
+      "fame": 219,
+      "rank": 32
     }
   ],
-  "updated": "2026-12-06T15:02:24.594Z"
+  "updated": "2026-12-06T15:03:24.601Z"
 }
