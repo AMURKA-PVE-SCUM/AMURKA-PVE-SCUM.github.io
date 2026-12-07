@@ -1,11 +1,21 @@
 {
-  "online": 6,
+  "online": 7,
   "players": [
+    {
+      "steamId": "76561199023617426",
+      "name": "AquaGen4ik",
+      "sessionSeconds": 13,
+      "playTimeSeconds": 33188,
+      "money": 160076,
+      "gold": 15,
+      "fame": 1709,
+      "rank": 20
+    },
     {
       "steamId": "76561198666374177",
       "name": "Prof",
       "sessionSeconds": 1,
-      "playTimeSeconds": 12048,
+      "playTimeSeconds": 12108,
       "money": 1019000,
       "gold": 290,
       "fame": 1506,
@@ -15,17 +25,17 @@
       "steamId": "76561198068992719",
       "name": "Alina",
       "sessionSeconds": 1,
-      "playTimeSeconds": 28674,
-      "money": 3160567,
-      "gold": 925,
-      "fame": 2200,
+      "playTimeSeconds": 28734,
+      "money": 3161567,
+      "gold": 930,
+      "fame": 2212,
       "rank": 21
     },
     {
       "steamId": "76561198611677089",
       "name": "Love",
       "sessionSeconds": 1,
-      "playTimeSeconds": 45759,
+      "playTimeSeconds": 45819,
       "money": 181160,
       "gold": 400,
       "fame": 1534,
@@ -35,7 +45,7 @@
       "steamId": "76561198156375337",
       "name": "Domo",
       "sessionSeconds": 1,
-      "playTimeSeconds": 19980,
+      "playTimeSeconds": 20040,
       "money": 11203956,
       "gold": 11670,
       "fame": 492,
@@ -45,7 +55,7 @@
       "steamId": "76561199758816988",
       "name": "Nikolai",
       "sessionSeconds": 1,
-      "playTimeSeconds": 38283,
+      "playTimeSeconds": 38343,
       "money": 113913,
       "gold": 699,
       "fame": 6421,
@@ -55,12 +65,12 @@
       "steamId": "76561198080496122",
       "name": "WhiteFang",
       "sessionSeconds": 1,
-      "playTimeSeconds": 22297,
+      "playTimeSeconds": 22357,
       "money": 4819089,
       "gold": 140,
-      "fame": 665,
+      "fame": 1165,
       "rank": 27
     }
   ],
-  "updated": "2026-12-07T03:23:30.438Z"
+  "updated": "2026-12-07T03:24:30.447Z"
 }
