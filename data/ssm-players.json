@@ -1,11 +1,31 @@
 {
-  "online": 4,
+  "online": 8,
   "players": [
+    {
+      "steamId": "76561198080496122",
+      "name": "WhiteFang",
+      "sessionSeconds": 1320,
+      "playTimeSeconds": 45268,
+      "money": 4000139,
+      "gold": 170,
+      "fame": 1259,
+      "rank": 12
+    },
+    {
+      "steamId": "76561198862441306",
+      "name": "Chudo Niotkuda",
+      "sessionSeconds": 960,
+      "playTimeSeconds": 3463,
+      "money": 1610215,
+      "gold": 135,
+      "fame": 789,
+      "rank": 83
+    },
     {
       "steamId": "76561198983792010",
       "name": "MISHA",
-      "sessionSeconds": 200,
-      "playTimeSeconds": 41650,
+      "sessionSeconds": 260,
+      "playTimeSeconds": 41710,
       "money": 335097,
       "gold": 110,
       "fame": 434,
@@ -15,7 +35,7 @@
       "steamId": "76561198666374177",
       "name": "Prof",
       "sessionSeconds": 13,
-      "playTimeSeconds": 30753,
+      "playTimeSeconds": 30813,
       "money": 1340530,
       "gold": 310,
       "fame": 1563,
@@ -25,7 +45,7 @@
       "steamId": "76561198068577955",
       "name": "Dimon_1981_56RUS",
       "sessionSeconds": 13,
-      "playTimeSeconds": 16269,
+      "playTimeSeconds": 16329,
       "money": 22997,
       "gold": 20,
       "fame": 168,
@@ -34,13 +54,33 @@
     {
       "steamId": "76561199866705968",
       "name": "BESTиЯ",
-      "sessionSeconds": 1,
-      "playTimeSeconds": 41530,
+      "sessionSeconds": 13,
+      "playTimeSeconds": 41590,
       "money": 605662,
       "gold": 27,
       "fame": 1972,
       "rank": 18
+    },
+    {
+      "steamId": "76561198685723121",
+      "name": "FINN",
+      "sessionSeconds": 13,
+      "playTimeSeconds": 10642,
+      "money": 29566,
+      "gold": 10,
+      "fame": 207,
+      "rank": 63
+    },
+    {
+      "steamId": "76561198300998931",
+      "name": "Шустрый",
+      "sessionSeconds": 13,
+      "playTimeSeconds": 24714,
+      "money": 140286,
+      "gold": 125,
+      "fame": 570,
+      "rank": 39
     }
   ],
-  "updated": "2026-12-07T15:03:35.934Z"
+  "updated": "2026-12-07T15:04:35.938Z"
 }
