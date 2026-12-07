@@ -1,71 +1,41 @@
 {
-  "online": 8,
+  "online": 6,
   "players": [
-    {
-      "steamId": "76561199023617426",
-      "name": "AquaGen4ik",
-      "sessionSeconds": 1412,
-      "playTimeSeconds": 34628,
-      "money": 211176,
-      "gold": 15,
-      "fame": 1770,
-      "rank": 18
-    },
-    {
-      "steamId": "76561198338334108",
-      "name": "OMOH",
-      "sessionSeconds": 898,
-      "playTimeSeconds": 22296,
-      "money": 1250081,
-      "gold": 241,
-      "fame": 2304,
-      "rank": 28
-    },
     {
       "steamId": "76561198666374177",
       "name": "Prof",
-      "sessionSeconds": 826,
-      "playTimeSeconds": 13482,
+      "sessionSeconds": 886,
+      "playTimeSeconds": 13542,
       "money": 1019000,
       "gold": 290,
       "fame": 1508,
-      "rank": 50
+      "rank": 49
     },
     {
       "steamId": "76561198068992719",
       "name": "Alina",
       "sessionSeconds": 0,
-      "playTimeSeconds": 30174,
+      "playTimeSeconds": 30234,
       "money": 3161567,
       "gold": 930,
-      "fame": 2228,
+      "fame": 2229,
       "rank": 21
     },
     {
       "steamId": "76561198611677089",
       "name": "Love",
       "sessionSeconds": 0,
-      "playTimeSeconds": 47259,
+      "playTimeSeconds": 47319,
       "money": 181160,
       "gold": 400,
       "fame": 1535,
       "rank": 6
     },
     {
-      "steamId": "76561198156375337",
-      "name": "Domo",
-      "sessionSeconds": 0,
-      "playTimeSeconds": 21480,
-      "money": 11203956,
-      "gold": 11670,
-      "fame": 493,
-      "rank": 31
-    },
-    {
       "steamId": "76561199758816988",
       "name": "Nikolai",
       "sessionSeconds": 0,
-      "playTimeSeconds": 39783,
+      "playTimeSeconds": 39843,
       "money": 114913,
       "gold": 704,
       "fame": 6432,
@@ -75,12 +45,22 @@
       "steamId": "76561198080496122",
       "name": "WhiteFang",
       "sessionSeconds": 0,
-      "playTimeSeconds": 23797,
+      "playTimeSeconds": 23857,
       "money": 4784089,
       "gold": 140,
       "fame": 1166,
       "rank": 25
+    },
+    {
+      "steamId": "76561198338334108",
+      "name": "OMOH",
+      "sessionSeconds": null,
+      "playTimeSeconds": 22343,
+      "money": 1250081,
+      "gold": 241,
+      "fame": 2304,
+      "rank": 28
     }
   ],
-  "updated": "2026-12-07T03:48:30.613Z"
+  "updated": "2026-12-07T03:49:30.614Z"
 }
