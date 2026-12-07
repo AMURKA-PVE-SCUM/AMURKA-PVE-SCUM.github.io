@@ -1,11 +1,11 @@
 {
-  "online": 7,
+  "online": 9,
   "players": [
     {
       "steamId": "76561198338334108",
       "name": "OMOH",
-      "sessionSeconds": 5760,
-      "playTimeSeconds": 28243,
+      "sessionSeconds": 5820,
+      "playTimeSeconds": 28303,
       "money": 1252081,
       "gold": 251,
       "fame": 2336,
@@ -14,8 +14,8 @@
     {
       "steamId": "76561199084874778",
       "name": "DELANI",
-      "sessionSeconds": 5589,
-      "playTimeSeconds": 5603,
+      "sessionSeconds": 5649,
+      "playTimeSeconds": 5643,
       "money": 1000,
       "gold": 5,
       "fame": 117,
@@ -24,18 +24,28 @@
     {
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
-      "sessionSeconds": 3152,
-      "playTimeSeconds": 57067,
+      "sessionSeconds": 3212,
+      "playTimeSeconds": 57127,
       "money": 2192935,
       "gold": 3905,
       "fame": 6169,
       "rank": 2
     },
     {
+      "steamId": "76561198080496122",
+      "name": "WhiteFang",
+      "sessionSeconds": 2384,
+      "playTimeSeconds": 30657,
+      "money": 4651089,
+      "gold": 150,
+      "fame": 1192,
+      "rank": 22
+    },
+    {
       "steamId": "76561199842907079",
       "name": "TeHb_JIeBou_n9ITku",
-      "sessionSeconds": 2277,
-      "playTimeSeconds": 41272,
+      "sessionSeconds": 2337,
+      "playTimeSeconds": 41332,
       "money": 194200,
       "gold": 112,
       "fame": 978,
@@ -45,17 +55,17 @@
       "steamId": "76561199758816988",
       "name": "Nikolai",
       "sessionSeconds": 23,
-      "playTimeSeconds": 47419,
+      "playTimeSeconds": 47479,
       "money": 135043,
       "gold": 714,
       "fame": 6647,
-      "rank": 9
+      "rank": 8
     },
     {
       "steamId": "76561198611677089",
       "name": "Love",
       "sessionSeconds": 23,
-      "playTimeSeconds": 54948,
+      "playTimeSeconds": 55008,
       "money": 183160,
       "gold": 410,
       "fame": 1561,
@@ -64,13 +74,23 @@
     {
       "steamId": "76561199480908551",
       "name": "gv_61 rus",
-      "sessionSeconds": 6,
-      "playTimeSeconds": 8285,
+      "sessionSeconds": 23,
+      "playTimeSeconds": 8345,
       "money": 2270644,
       "gold": 2217,
       "fame": 4228,
       "rank": 62
+    },
+    {
+      "steamId": "76561199125649189",
+      "name": "HEADLESS",
+      "sessionSeconds": 23,
+      "playTimeSeconds": 76652,
+      "money": 21588319,
+      "gold": 4469,
+      "fame": 75226,
+      "rank": 1
     }
   ],
-  "updated": "2026-12-07T06:04:31.652Z"
+  "updated": "2026-12-07T06:05:31.664Z"
 }
