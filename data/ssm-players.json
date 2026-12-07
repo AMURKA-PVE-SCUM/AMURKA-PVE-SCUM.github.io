@@ -1,11 +1,41 @@
 {
-  "online": 9,
+  "online": 16,
   "players": [
+    {
+      "steamId": "76561199439595394",
+      "name": "Bru",
+      "sessionSeconds": 23588,
+      "playTimeSeconds": 73624,
+      "money": 226987,
+      "gold": 137,
+      "fame": 1183,
+      "rank": 4
+    },
+    {
+      "steamId": "76561198159265980",
+      "name": "Evelina_Live",
+      "sessionSeconds": 3059,
+      "playTimeSeconds": 80245,
+      "money": 1926392,
+      "gold": 3941,
+      "fame": 6431,
+      "rank": 3
+    },
+    {
+      "steamId": "76561198080496122",
+      "name": "WhiteFang",
+      "sessionSeconds": 1440,
+      "playTimeSeconds": 45379,
+      "money": 4000139,
+      "gold": 170,
+      "fame": 1259,
+      "rank": 12
+    },
     {
       "steamId": "76561198862441306",
       "name": "Chudo Niotkuda",
-      "sessionSeconds": 1020,
-      "playTimeSeconds": 3524,
+      "sessionSeconds": 1080,
+      "playTimeSeconds": 3584,
       "money": 1610215,
       "gold": 135,
       "fame": 789,
@@ -14,8 +44,8 @@
     {
       "steamId": "76561198983792010",
       "name": "MISHA",
-      "sessionSeconds": 320,
-      "playTimeSeconds": 41771,
+      "sessionSeconds": 380,
+      "playTimeSeconds": 41831,
       "money": 335097,
       "gold": 110,
       "fame": 434,
@@ -25,7 +55,7 @@
       "steamId": "76561198666374177",
       "name": "Prof",
       "sessionSeconds": 13,
-      "playTimeSeconds": 30874,
+      "playTimeSeconds": 30934,
       "money": 1340530,
       "gold": 310,
       "fame": 1563,
@@ -35,17 +65,17 @@
       "steamId": "76561198068577955",
       "name": "Dimon_1981_56RUS",
       "sessionSeconds": 13,
-      "playTimeSeconds": 16390,
-      "money": 22997,
-      "gold": 20,
-      "fame": 168,
+      "playTimeSeconds": 16450,
+      "money": 23997,
+      "gold": 25,
+      "fame": 178,
       "rank": 49
     },
     {
       "steamId": "76561199866705968",
       "name": "BESTиЯ",
       "sessionSeconds": 13,
-      "playTimeSeconds": 41651,
+      "playTimeSeconds": 41711,
       "money": 605662,
       "gold": 27,
       "fame": 1972,
@@ -55,7 +85,7 @@
       "steamId": "76561198685723121",
       "name": "FINN",
       "sessionSeconds": 13,
-      "playTimeSeconds": 10703,
+      "playTimeSeconds": 10763,
       "money": 29566,
       "gold": 10,
       "fame": 208,
@@ -65,32 +95,72 @@
       "steamId": "76561198300998931",
       "name": "Шустрый",
       "sessionSeconds": 13,
-      "playTimeSeconds": 24775,
-      "money": 140286,
-      "gold": 125,
-      "fame": 570,
+      "playTimeSeconds": 24835,
+      "money": 141286,
+      "gold": 130,
+      "fame": 580,
       "rank": 39
-    },
-    {
-      "steamId": "76561199032843848",
-      "name": "Varlon",
-      "sessionSeconds": 13,
-      "playTimeSeconds": 39494,
-      "money": 1966547,
-      "gold": 428,
-      "fame": 8249,
-      "rank": 25
     },
     {
       "steamId": "76561198848391167",
       "name": "HoBu4eK",
       "sessionSeconds": 13,
-      "playTimeSeconds": 26877,
+      "playTimeSeconds": 26937,
       "money": 156879,
       "gold": 35,
       "fame": 222,
-      "rank": 35
+      "rank": 34
+    },
+    {
+      "steamId": "76561198707187491",
+      "name": "75iness",
+      "sessionSeconds": 13,
+      "playTimeSeconds": 45188,
+      "money": 368663,
+      "gold": 248,
+      "fame": 1067,
+      "rank": 13
+    },
+    {
+      "steamId": "76561199812501532",
+      "name": "Эля75",
+      "sessionSeconds": 13,
+      "playTimeSeconds": 65639,
+      "money": 413686,
+      "gold": 150,
+      "fame": 1737,
+      "rank": 8
+    },
+    {
+      "steamId": "76561198846871689",
+      "name": "THE_PAHA",
+      "sessionSeconds": 13,
+      "playTimeSeconds": 30161,
+      "money": 947753,
+      "gold": 545,
+      "fame": 1797,
+      "rank": 32
+    },
+    {
+      "steamId": "76561199125649189",
+      "name": "HEADLESS",
+      "sessionSeconds": 13,
+      "playTimeSeconds": 108407,
+      "money": 21348439,
+      "gold": 4514,
+      "fame": 77131,
+      "rank": 1
+    },
+    {
+      "steamId": "76561198611677089",
+      "name": "Love",
+      "sessionSeconds": 1,
+      "playTimeSeconds": 86264,
+      "money": 192160,
+      "gold": 460,
+      "fame": 1674,
+      "rank": 2
     }
   ],
-  "updated": "2026-12-07T15:05:35.948Z"
+  "updated": "2026-12-07T15:06:35.960Z"
 }
