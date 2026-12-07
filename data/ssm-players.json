@@ -1,11 +1,11 @@
 {
-  "online": 4,
+  "online": 5,
   "players": [
     {
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
-      "sessionSeconds": 33423,
-      "playTimeSeconds": 110051,
+      "sessionSeconds": 33483,
+      "playTimeSeconds": 110111,
       "money": 1973762,
       "gold": 3981,
       "fame": 6563,
@@ -15,7 +15,7 @@
       "steamId": "76561199125649189",
       "name": "HEADLESS",
       "sessionSeconds": 2,
-      "playTimeSeconds": 135292,
+      "playTimeSeconds": 135352,
       "money": 21360089,
       "gold": 4554,
       "fame": 77351,
@@ -25,7 +25,7 @@
       "steamId": "76561198695697712",
       "name": "Симон",
       "sessionSeconds": 2,
-      "playTimeSeconds": 65985,
+      "playTimeSeconds": 66045,
       "money": 4343380,
       "gold": 715,
       "fame": 3682,
@@ -35,12 +35,22 @@
       "steamId": "76561198415996611",
       "name": "AND",
       "sessionSeconds": 2,
-      "playTimeSeconds": 41682,
+      "playTimeSeconds": 41742,
       "money": 33737,
       "gold": 45,
       "fame": 230,
       "rank": 23
+    },
+    {
+      "steamId": "76561198037904934",
+      "name": "Astaf",
+      "sessionSeconds": 2,
+      "playTimeSeconds": 34426,
+      "money": 10085071,
+      "gold": 1842,
+      "fame": 13238,
+      "rank": 33
     }
   ],
-  "updated": "2026-12-07T23:32:39.957Z"
+  "updated": "2026-12-07T23:33:39.962Z"
 }
