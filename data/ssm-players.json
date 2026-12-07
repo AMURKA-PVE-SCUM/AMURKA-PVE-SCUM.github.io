@@ -1,16 +1,26 @@
 {
-  "online": 1,
+  "online": 2,
   "players": [
+    {
+      "steamId": "76561198666374177",
+      "name": "Prof",
+      "sessionSeconds": 1126,
+      "playTimeSeconds": 13692,
+      "money": 1019000,
+      "gold": 290,
+      "fame": 1508,
+      "rank": 47
+    },
     {
       "steamId": "76561198029599248",
       "name": "DAI_DENEG",
       "sessionSeconds": 0,
-      "playTimeSeconds": 30,
+      "playTimeSeconds": 90,
       "money": 977631,
       "gold": 271,
       "fame": 2397,
-      "rank": 102
+      "rank": 100
     }
   ],
-  "updated": "2026-12-07T03:52:30.629Z"
+  "updated": "2026-12-07T03:53:30.644Z"
 }
