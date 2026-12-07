@@ -4,7 +4,7 @@
       "rank": 1,
       "steamId": "76561199125649189",
       "name": "HEADLESS",
-      "playTimeSeconds": 73554,
+      "playTimeSeconds": 73614,
       "money": 21516739,
       "gold": 4459,
       "fame": 74999,
@@ -14,11 +14,11 @@
       "rank": 2,
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
-      "playTimeSeconds": 54111,
+      "playTimeSeconds": 54114,
       "money": 2191935,
       "gold": 3900,
       "fame": 6157,
-      "isOnline": true
+      "isOnline": false
     },
     {
       "rank": 3,
@@ -34,7 +34,7 @@
       "rank": 4,
       "steamId": "76561198611677089",
       "name": "Love",
-      "playTimeSeconds": 52016,
+      "playTimeSeconds": 52076,
       "money": 183160,
       "gold": 410,
       "fame": 1559,
@@ -74,7 +74,7 @@
       "rank": 8,
       "steamId": "76561198384962778",
       "name": "Рик",
-      "playTimeSeconds": 46533,
+      "playTimeSeconds": 46593,
       "money": 1016783,
       "gold": 7889,
       "fame": 20331,
@@ -84,7 +84,7 @@
       "rank": 9,
       "steamId": "76561199758816988",
       "name": "Nikolai",
-      "playTimeSeconds": 44540,
+      "playTimeSeconds": 44600,
       "money": 115913,
       "gold": 709,
       "fame": 6450,
@@ -122,6 +122,16 @@
     },
     {
       "rank": 13,
+      "steamId": "76561199023617426",
+      "name": "AquaGen4ik",
+      "playTimeSeconds": 39189,
+      "money": 224276,
+      "gold": 25,
+      "fame": 1849,
+      "isOnline": true
+    },
+    {
+      "rank": 14,
       "steamId": "76561199842907079",
       "name": "TeHb_JIeBou_n9ITku",
       "playTimeSeconds": 39166,
@@ -131,7 +141,7 @@
       "isOnline": false
     },
     {
-      "rank": 14,
+      "rank": 15,
       "steamId": "76561199812501532",
       "name": "Эля75",
       "playTimeSeconds": 39137,
@@ -139,16 +149,6 @@
       "gold": 115,
       "fame": 1659,
       "isOnline": false
-    },
-    {
-      "rank": 15,
-      "steamId": "76561199023617426",
-      "name": "AquaGen4ik",
-      "playTimeSeconds": 39129,
-      "money": 224276,
-      "gold": 25,
-      "fame": 1849,
-      "isOnline": true
     },
     {
       "rank": 16,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-07T05:09:31.245Z"
+  "updated": "2026-12-07T05:10:31.246Z"
 }
