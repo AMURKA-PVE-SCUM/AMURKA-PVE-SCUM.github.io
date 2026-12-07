@@ -4,7 +4,7 @@
       "rank": 1,
       "steamId": "76561199125649189",
       "name": "HEADLESS",
-      "playTimeSeconds": 81988,
+      "playTimeSeconds": 82048,
       "money": 21669309,
       "gold": 4479,
       "fame": 75755,
@@ -14,7 +14,7 @@
       "rank": 2,
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
-      "playTimeSeconds": 62463,
+      "playTimeSeconds": 62523,
       "money": 2194935,
       "gold": 3915,
       "fame": 6144,
@@ -24,7 +24,7 @@
       "rank": 3,
       "steamId": "76561198611677089",
       "name": "Love",
-      "playTimeSeconds": 60344,
+      "playTimeSeconds": 60404,
       "money": 185160,
       "gold": 425,
       "fame": 1585,
@@ -34,7 +34,7 @@
       "rank": 4,
       "steamId": "76561198602908478",
       "name": "Славян",
-      "playTimeSeconds": 54265,
+      "playTimeSeconds": 54325,
       "money": 1986807,
       "gold": 369,
       "fame": 4685,
@@ -44,7 +44,7 @@
       "rank": 5,
       "steamId": "76561199439595394",
       "name": "Bru",
-      "playTimeSeconds": 53532,
+      "playTimeSeconds": 53592,
       "money": 253577,
       "gold": 107,
       "fame": 1066,
@@ -54,10 +54,10 @@
       "rank": 6,
       "steamId": "76561198352984050",
       "name": "Vlad",
-      "playTimeSeconds": 52582,
+      "playTimeSeconds": 52642,
       "money": 1287521,
       "gold": 4995,
-      "fame": 8232,
+      "fame": 8233,
       "isOnline": true
     },
     {
@@ -74,17 +74,17 @@
       "rank": 8,
       "steamId": "76561198384962778",
       "name": "Рик",
-      "playTimeSeconds": 49578,
+      "playTimeSeconds": 49631,
       "money": 1039459,
       "gold": 7889,
-      "fame": 20445,
-      "isOnline": false
+      "fame": 20446,
+      "isOnline": true
     },
     {
       "rank": 9,
       "steamId": "76561199122792955",
       "name": "AZI",
-      "playTimeSeconds": 48954,
+      "playTimeSeconds": 49014,
       "money": 411626,
       "gold": 39,
       "fame": 1639,
@@ -162,6 +162,16 @@
     },
     {
       "rank": 17,
+      "steamId": "76561198080496122",
+      "name": "WhiteFang",
+      "playTimeSeconds": 35344,
+      "money": 4001089,
+      "gold": 155,
+      "fame": 1207,
+      "isOnline": true
+    },
+    {
+      "rank": 18,
       "steamId": "76561198780187270",
       "name": "Ivanesa",
       "playTimeSeconds": 35300,
@@ -169,16 +179,6 @@
       "gold": 15,
       "fame": 3776,
       "isOnline": false
-    },
-    {
-      "rank": 18,
-      "steamId": "76561198080496122",
-      "name": "WhiteFang",
-      "playTimeSeconds": 35284,
-      "money": 4001089,
-      "gold": 155,
-      "fame": 1207,
-      "isOnline": true
     },
     {
       "rank": 19,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-07T07:34:32.367Z"
+  "updated": "2026-12-07T07:35:32.377Z"
 }
