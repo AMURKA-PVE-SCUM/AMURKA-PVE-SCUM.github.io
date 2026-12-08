@@ -4,11 +4,11 @@
       "rank": 1,
       "steamId": "76561199125649189",
       "name": "HEADLESS",
-      "playTimeSeconds": 162568,
+      "playTimeSeconds": 162621,
       "money": 19000840,
       "gold": 4589,
       "fame": 77563,
-      "isOnline": false
+      "isOnline": true
     },
     {
       "rank": 2,
@@ -132,22 +132,22 @@
     },
     {
       "rank": 14,
+      "steamId": "76561198695697712",
+      "name": "Симон",
+      "playTimeSeconds": 79073,
+      "money": 765248,
+      "gold": 735,
+      "fame": 3907,
+      "isOnline": true
+    },
+    {
+      "rank": 15,
       "steamId": "76561198780187270",
       "name": "Ivanesa",
       "playTimeSeconds": 79031,
       "money": 3000,
       "gold": 80,
       "fame": 3900,
-      "isOnline": false
-    },
-    {
-      "rank": 15,
-      "steamId": "76561198695697712",
-      "name": "Симон",
-      "playTimeSeconds": 79030,
-      "money": 765248,
-      "gold": 735,
-      "fame": 3907,
       "isOnline": false
     },
     {
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-08T21:03:50.094Z"
+  "updated": "2026-12-08T21:04:50.108Z"
 }
