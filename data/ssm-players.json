@@ -1,11 +1,11 @@
 {
-  "online": 6,
+  "online": 7,
   "players": [
     {
       "steamId": "76561199439595394",
       "name": "Bru",
-      "sessionSeconds": 78075,
-      "playTimeSeconds": 93900,
+      "sessionSeconds": 78135,
+      "playTimeSeconds": 93960,
       "money": 352529,
       "gold": 167,
       "fame": 1410,
@@ -14,8 +14,8 @@
     {
       "steamId": "76561198384962778",
       "name": "Рик",
-      "sessionSeconds": 56252,
-      "playTimeSeconds": 74450,
+      "sessionSeconds": 56312,
+      "playTimeSeconds": 74510,
       "money": 2162979,
       "gold": 8034,
       "fame": 21227,
@@ -24,8 +24,8 @@
     {
       "steamId": "76561199758816988",
       "name": "Nikolai",
-      "sessionSeconds": 3,
-      "playTimeSeconds": 57122,
+      "sessionSeconds": 2,
+      "playTimeSeconds": 57182,
       "money": 162091,
       "gold": 729,
       "fame": 6766,
@@ -34,18 +34,18 @@
     {
       "steamId": "76561198780187270",
       "name": "Ivanesa",
-      "sessionSeconds": 3,
-      "playTimeSeconds": 35968,
+      "sessionSeconds": 2,
+      "playTimeSeconds": 36028,
       "money": 1000,
       "gold": 20,
       "fame": 3787,
-      "rank": 32
+      "rank": 31
     },
     {
       "steamId": "76561198611677089",
       "name": "Love",
-      "sessionSeconds": 3,
-      "playTimeSeconds": 106730,
+      "sessionSeconds": 2,
+      "playTimeSeconds": 106790,
       "money": 199820,
       "gold": 490,
       "fame": 1767,
@@ -54,13 +54,23 @@
     {
       "steamId": "76561198068992719",
       "name": "Alina",
-      "sessionSeconds": 3,
-      "playTimeSeconds": 49233,
+      "sessionSeconds": 2,
+      "playTimeSeconds": 49293,
       "money": 4499793,
       "gold": 955,
       "fame": 2317,
       "rank": 18
+    },
+    {
+      "steamId": "76561198602908478",
+      "name": "Славян",
+      "sessionSeconds": 2,
+      "playTimeSeconds": 91318,
+      "money": 3017872,
+      "gold": 529,
+      "fame": 5221,
+      "rank": 6
     }
   ],
-  "updated": "2026-12-08T06:14:43.040Z"
+  "updated": "2026-12-08T06:15:43.044Z"
 }
