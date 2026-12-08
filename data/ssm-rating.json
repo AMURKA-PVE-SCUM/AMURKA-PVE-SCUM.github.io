@@ -4,7 +4,7 @@
       "rank": 1,
       "steamId": "76561199125649189",
       "name": "HEADLESS",
-      "playTimeSeconds": 168792,
+      "playTimeSeconds": 168852,
       "money": 18502840,
       "gold": 4599,
       "fame": 77587,
@@ -32,6 +32,16 @@
     },
     {
       "rank": 4,
+      "steamId": "76561198602908478",
+      "name": "Славян",
+      "playTimeSeconds": 136889,
+      "money": 3134402,
+      "gold": 604,
+      "fame": 5714,
+      "isOnline": true
+    },
+    {
+      "rank": 5,
       "steamId": "76561199439595394",
       "name": "Bru",
       "playTimeSeconds": 136865,
@@ -39,16 +49,6 @@
       "gold": 222,
       "fame": 2036,
       "isOnline": false
-    },
-    {
-      "rank": 5,
-      "steamId": "76561198602908478",
-      "name": "Славян",
-      "playTimeSeconds": 136829,
-      "money": 3134402,
-      "gold": 604,
-      "fame": 5714,
-      "isOnline": true
     },
     {
       "rank": 6,
@@ -112,6 +112,16 @@
     },
     {
       "rank": 12,
+      "steamId": "76561198695697712",
+      "name": "Симон",
+      "playTimeSeconds": 85304,
+      "money": 890627,
+      "gold": 740,
+      "fame": 3808,
+      "isOnline": true
+    },
+    {
+      "rank": 13,
       "steamId": "76561199023617426",
       "name": "AquaGen4ik",
       "playTimeSeconds": 85246,
@@ -119,16 +129,6 @@
       "gold": 85,
       "fame": 2188,
       "isOnline": false
-    },
-    {
-      "rank": 13,
-      "steamId": "76561198695697712",
-      "name": "Симон",
-      "playTimeSeconds": 85244,
-      "money": 883492,
-      "gold": 740,
-      "fame": 3798,
-      "isOnline": true
     },
     {
       "rank": 14,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-08T22:47:51.011Z"
+  "updated": "2026-12-08T22:48:51.017Z"
 }
