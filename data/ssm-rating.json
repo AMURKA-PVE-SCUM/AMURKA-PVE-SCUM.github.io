@@ -14,7 +14,7 @@
       "rank": 2,
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
-      "playTimeSeconds": 125685,
+      "playTimeSeconds": 125745,
       "money": 1973458,
       "gold": 4001,
       "fame": 6616,
@@ -24,7 +24,7 @@
       "rank": 3,
       "steamId": "76561198611677089",
       "name": "Love",
-      "playTimeSeconds": 123900,
+      "playTimeSeconds": 123960,
       "money": 206300,
       "gold": 510,
       "fame": 1841,
@@ -44,7 +44,7 @@
       "rank": 5,
       "steamId": "76561198602908478",
       "name": "Славян",
-      "playTimeSeconds": 106198,
+      "playTimeSeconds": 106258,
       "money": 3028846,
       "gold": 549,
       "fame": 5411,
@@ -54,7 +54,7 @@
       "rank": 6,
       "steamId": "76561198352984050",
       "name": "Vlad",
-      "playTimeSeconds": 100387,
+      "playTimeSeconds": 100447,
       "money": 1444957,
       "gold": 5060,
       "fame": 8407,
@@ -64,17 +64,17 @@
       "rank": 7,
       "steamId": "76561199812501532",
       "name": "Эля75",
-      "playTimeSeconds": 86597,
+      "playTimeSeconds": 86606,
       "money": 398701,
       "gold": 175,
       "fame": 1851,
-      "isOnline": false
+      "isOnline": true
     },
     {
       "rank": 8,
       "steamId": "76561198384962778",
       "name": "Рик",
-      "playTimeSeconds": 78582,
+      "playTimeSeconds": 78642,
       "money": 2155691,
       "gold": 8039,
       "fame": 21246,
@@ -144,7 +144,7 @@
       "rank": 15,
       "steamId": "76561199504735154",
       "name": "BuHHu nyx",
-      "playTimeSeconds": 58217,
+      "playTimeSeconds": 58277,
       "money": 2982530,
       "gold": 946,
       "fame": 7262,
@@ -154,7 +154,7 @@
       "rank": 16,
       "steamId": "76561199023617426",
       "name": "AquaGen4ik",
-      "playTimeSeconds": 56122,
+      "playTimeSeconds": 56182,
       "money": 1236847,
       "gold": 45,
       "fame": 2038,
@@ -162,6 +162,16 @@
     },
     {
       "rank": 17,
+      "steamId": "76561199240242094",
+      "name": "КАБАН",
+      "playTimeSeconds": 55624,
+      "money": 320776,
+      "gold": 75,
+      "fame": 380,
+      "isOnline": true
+    },
+    {
+      "rank": 18,
       "steamId": "76561198080496122",
       "name": "WhiteFang",
       "playTimeSeconds": 55566,
@@ -169,16 +179,6 @@
       "gold": 185,
       "fame": 1342,
       "isOnline": false
-    },
-    {
-      "rank": 18,
-      "steamId": "76561199240242094",
-      "name": "КАБАН",
-      "playTimeSeconds": 55564,
-      "money": 320776,
-      "gold": 75,
-      "fame": 380,
-      "isOnline": true
     },
     {
       "rank": 19,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-08T11:15:45.446Z"
+  "updated": "2026-12-08T11:16:45.461Z"
 }
