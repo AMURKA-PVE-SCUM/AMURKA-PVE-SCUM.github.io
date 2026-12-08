@@ -14,7 +14,7 @@
       "rank": 2,
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
-      "playTimeSeconds": 115911,
+      "playTimeSeconds": 115971,
       "money": 1974762,
       "gold": 3986,
       "fame": 6577,
@@ -24,7 +24,7 @@
       "rank": 3,
       "steamId": "76561198611677089",
       "name": "Love",
-      "playTimeSeconds": 114273,
+      "playTimeSeconds": 114333,
       "money": 204300,
       "gold": 500,
       "fame": 1813,
@@ -34,7 +34,7 @@
       "rank": 4,
       "steamId": "76561199439595394",
       "name": "Bru",
-      "playTimeSeconds": 101453,
+      "playTimeSeconds": 101513,
       "money": 355529,
       "gold": 177,
       "fame": 1500,
@@ -44,11 +44,11 @@
       "rank": 5,
       "steamId": "76561198602908478",
       "name": "Славян",
-      "playTimeSeconds": 96221,
+      "playTimeSeconds": 96238,
       "money": 3018872,
       "gold": 534,
       "fame": 5238,
-      "isOnline": true
+      "isOnline": false
     },
     {
       "rank": 6,
@@ -94,10 +94,10 @@
       "rank": 10,
       "steamId": "76561198707187491",
       "name": "75iness",
-      "playTimeSeconds": 66496,
+      "playTimeSeconds": 66556,
       "money": 438895,
       "gold": 278,
-      "fame": 1170,
+      "fame": 1171,
       "isOnline": true
     },
     {
@@ -162,6 +162,16 @@
     },
     {
       "rank": 17,
+      "steamId": "76561199504735154",
+      "name": "BuHHu nyx",
+      "playTimeSeconds": 49792,
+      "money": 2442326,
+      "gold": 931,
+      "fame": 7220,
+      "isOnline": true
+    },
+    {
+      "rank": 18,
       "steamId": "76561198790887864",
       "name": "Roma",
       "playTimeSeconds": 49764,
@@ -169,16 +179,6 @@
       "gold": 2498,
       "fame": 24496,
       "isOnline": false
-    },
-    {
-      "rank": 18,
-      "steamId": "76561199504735154",
-      "name": "BuHHu nyx",
-      "playTimeSeconds": 49732,
-      "money": 2442326,
-      "gold": 931,
-      "fame": 7220,
-      "isOnline": true
     },
     {
       "rank": 19,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-08T08:20:44.002Z"
+  "updated": "2026-12-08T08:21:44.015Z"
 }
