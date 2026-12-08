@@ -42,6 +42,16 @@
     },
     {
       "rank": 5,
+      "steamId": "76561198352984050",
+      "name": "Vlad",
+      "playTimeSeconds": 88844,
+      "money": 1370726,
+      "gold": 5045,
+      "fame": 8361,
+      "isOnline": true
+    },
+    {
+      "rank": 6,
       "steamId": "76561198602908478",
       "name": "Славян",
       "playTimeSeconds": 88837,
@@ -49,16 +59,6 @@
       "gold": 524,
       "fame": 5208,
       "isOnline": false
-    },
-    {
-      "rank": 6,
-      "steamId": "76561198352984050",
-      "name": "Vlad",
-      "playTimeSeconds": 88784,
-      "money": 1370726,
-      "gold": 5045,
-      "fame": 8361,
-      "isOnline": true
     },
     {
       "rank": 7,
@@ -201,5 +201,5 @@
       "isOnline": false
     }
   ],
-  "updated": "2026-12-08T04:28:42.297Z"
+  "updated": "2026-12-08T04:29:42.299Z"
 }
