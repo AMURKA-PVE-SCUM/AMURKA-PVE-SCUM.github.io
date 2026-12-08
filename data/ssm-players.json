@@ -1,61 +1,31 @@
 {
-  "online": 7,
+  "online": 5,
   "players": [
-    {
-      "steamId": "76561199084874778",
-      "name": "DELANI",
-      "sessionSeconds": 98648,
-      "playTimeSeconds": 34464,
-      "money": 515550,
-      "gold": 47,
-      "fame": 739,
-      "rank": 37
-    },
     {
       "steamId": "76561198159265980",
       "name": "Evelina_Live",
-      "sessionSeconds": 89831,
-      "playTimeSeconds": 138320,
+      "sessionSeconds": 89891,
+      "playTimeSeconds": 138379,
       "money": 2203652,
       "gold": 4021,
       "fame": 6568,
       "rank": 2
     },
     {
-      "steamId": "76561198826257359",
-      "name": "XXXX",
-      "sessionSeconds": 20,
-      "playTimeSeconds": 3985,
-      "money": 3417856,
-      "gold": 128,
-      "fame": 598,
-      "rank": 97
-    },
-    {
       "steamId": "76561199552589497",
       "name": "Raskalbasman",
       "sessionSeconds": 20,
-      "playTimeSeconds": 11951,
+      "playTimeSeconds": 12010,
       "money": 887206,
       "gold": 2010,
       "fame": 7013,
-      "rank": 70
-    },
-    {
-      "steamId": "76561198120086834",
-      "name": "Myp3ilka",
-      "sessionSeconds": 20,
-      "playTimeSeconds": 2237,
-      "money": 9843475,
-      "gold": 3422,
-      "fame": 14941,
-      "rank": 103
+      "rank": 69
     },
     {
       "steamId": "76561198850422932",
       "name": "Zloy",
       "sessionSeconds": 20,
-      "playTimeSeconds": 7492,
+      "playTimeSeconds": 7551,
       "money": 2750,
       "gold": 10,
       "fame": 136,
@@ -65,12 +35,22 @@
       "steamId": "76561199486093262",
       "name": "ДРЮНЯ",
       "sessionSeconds": 20,
-      "playTimeSeconds": 32023,
+      "playTimeSeconds": 32082,
       "money": 200899,
       "gold": 75,
       "fame": 341,
       "rank": 39
+    },
+    {
+      "steamId": "76561198330024864",
+      "name": "Alcohol",
+      "sessionSeconds": 17,
+      "playTimeSeconds": 15064,
+      "money": 83261,
+      "gold": 170,
+      "fame": 710,
+      "rank": 64
     }
   ],
-  "updated": "2026-12-08T15:12:47.325Z"
+  "updated": "2026-12-08T15:13:47.331Z"
 }
