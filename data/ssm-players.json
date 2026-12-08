@@ -1,11 +1,11 @@
 {
-  "online": 6,
+  "online": 7,
   "players": [
     {
       "steamId": "76561199439595394",
       "name": "Bru",
-      "sessionSeconds": 74775,
-      "playTimeSeconds": 90889,
+      "sessionSeconds": 74835,
+      "playTimeSeconds": 90949,
       "money": 352200,
       "gold": 162,
       "fame": 1394,
@@ -15,7 +15,7 @@
       "steamId": "76561198352984050",
       "name": "Vlad",
       "sessionSeconds": 7,
-      "playTimeSeconds": 91840,
+      "playTimeSeconds": 91900,
       "money": 1371726,
       "gold": 5050,
       "fame": 8374,
@@ -25,7 +25,7 @@
       "steamId": "76561198156375337",
       "name": "Domo",
       "sessionSeconds": 7,
-      "playTimeSeconds": 33840,
+      "playTimeSeconds": 33900,
       "money": 11207956,
       "gold": 11690,
       "fame": 542,
@@ -35,7 +35,7 @@
       "steamId": "76561198068992719",
       "name": "Alina",
       "sessionSeconds": 7,
-      "playTimeSeconds": 46252,
+      "playTimeSeconds": 46312,
       "money": 4498793,
       "gold": 950,
       "fame": 2304,
@@ -45,7 +45,7 @@
       "steamId": "76561198611677089",
       "name": "Love",
       "sessionSeconds": 7,
-      "playTimeSeconds": 103619,
+      "playTimeSeconds": 103679,
       "money": 197160,
       "gold": 485,
       "fame": 1739,
@@ -55,12 +55,22 @@
       "steamId": "76561199758816988",
       "name": "Nikolai",
       "sessionSeconds": 7,
-      "playTimeSeconds": 54001,
+      "playTimeSeconds": 54061,
       "money": 155791,
       "gold": 724,
       "fame": 6723,
       "rank": 15
+    },
+    {
+      "steamId": "76561198602908478",
+      "name": "Славян",
+      "sessionSeconds": 7,
+      "playTimeSeconds": 88887,
+      "money": 3016872,
+      "gold": 524,
+      "fame": 5208,
+      "rank": 6
     }
   ],
-  "updated": "2026-12-08T05:19:42.613Z"
+  "updated": "2026-12-08T05:20:42.624Z"
 }
