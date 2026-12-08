@@ -1,16 +1,26 @@
 {
-  "online": 1,
+  "online": 2,
   "players": [
     {
       "steamId": "76561199246198020",
       "name": "Komodo",
       "sessionSeconds": 20,
-      "playTimeSeconds": 3145,
+      "playTimeSeconds": 3205,
       "money": 1277891,
       "gold": 205,
       "fame": 2203,
       "rank": 89
+    },
+    {
+      "steamId": "76561198352984050",
+      "name": "Vlad",
+      "sessionSeconds": 15,
+      "playTimeSeconds": 81148,
+      "money": 1368726,
+      "gold": 5035,
+      "fame": 8336,
+      "rank": 7
     }
   ],
-  "updated": "2026-12-08T02:05:41.140Z"
+  "updated": "2026-12-08T02:06:41.144Z"
 }
