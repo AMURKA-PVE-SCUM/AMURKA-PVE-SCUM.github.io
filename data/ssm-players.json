@@ -1,11 +1,11 @@
 {
-  "online": 4,
+  "online": 8,
   "players": [
     {
       "steamId": "76561198037904934",
       "name": "Astaf",
       "sessionSeconds": 24,
-      "playTimeSeconds": 45886,
+      "playTimeSeconds": 45946,
       "money": 7669238,
       "gold": 2275,
       "fame": 12964,
@@ -15,7 +15,7 @@
       "steamId": "76561199569191127",
       "name": "Mira",
       "sessionSeconds": 24,
-      "playTimeSeconds": 41185,
+      "playTimeSeconds": 41245,
       "money": 1256104,
       "gold": 1300,
       "fame": 17244,
@@ -24,8 +24,8 @@
     {
       "steamId": "76561198083074543",
       "name": "ShilkA",
-      "sessionSeconds": 12,
-      "playTimeSeconds": 48013,
+      "sessionSeconds": 24,
+      "playTimeSeconds": 48073,
       "money": 734642,
       "gold": 822,
       "fame": 7060,
@@ -34,13 +34,53 @@
     {
       "steamId": "76561198071060590",
       "name": "Sushi",
-      "sessionSeconds": 2,
-      "playTimeSeconds": 40233,
+      "sessionSeconds": 24,
+      "playTimeSeconds": 40293,
       "money": 8129057,
       "gold": 430,
       "fame": 19260,
       "rank": 38
+    },
+    {
+      "steamId": "76561199125649189",
+      "name": "HEADLESS",
+      "sessionSeconds": 24,
+      "playTimeSeconds": 162621,
+      "money": 19000840,
+      "gold": 4589,
+      "fame": 77563,
+      "rank": 1
+    },
+    {
+      "steamId": "76561198330024864",
+      "name": "Alcohol",
+      "sessionSeconds": 24,
+      "playTimeSeconds": 33385,
+      "money": 61557,
+      "gold": 195,
+      "fame": 785,
+      "rank": 44
+    },
+    {
+      "steamId": "76561198695697712",
+      "name": "Симон",
+      "sessionSeconds": 24,
+      "playTimeSeconds": 79073,
+      "money": 765248,
+      "gold": 735,
+      "fame": 3907,
+      "rank": 14
+    },
+    {
+      "steamId": "76561198120086834",
+      "name": "Myp3ilka",
+      "sessionSeconds": 24,
+      "playTimeSeconds": 21823,
+      "money": 9848475,
+      "gold": 3447,
+      "fame": 15008,
+      "rank": 55
     }
   ],
-  "updated": "2026-12-08T21:03:50.094Z"
+  "updated": "2026-12-08T21:04:50.108Z"
 }
