@@ -1,11 +1,11 @@
 {
-  "online": 5,
+  "online": 6,
   "players": [
     {
       "steamId": "76561199439595394",
       "name": "Bru",
-      "sessionSeconds": 88336,
-      "playTimeSeconds": 103910,
+      "sessionSeconds": 88396,
+      "playTimeSeconds": 103970,
       "money": 355529,
       "gold": 177,
       "fame": 1503,
@@ -14,18 +14,18 @@
     {
       "steamId": "76561198384962778",
       "name": "Рик",
-      "sessionSeconds": 66513,
-      "playTimeSeconds": 77470,
+      "sessionSeconds": 66573,
+      "playTimeSeconds": 77530,
       "money": 2163979,
       "gold": 8039,
-      "fame": 21244,
+      "fame": 21245,
       "rank": 8
     },
     {
       "steamId": "76561198780187270",
       "name": "Ivanesa",
       "sessionSeconds": 19,
-      "playTimeSeconds": 44746,
+      "playTimeSeconds": 44806,
       "money": 235870,
       "gold": 30,
       "fame": 3827,
@@ -35,7 +35,7 @@
       "steamId": "76561198165745473",
       "name": "qwertyk",
       "sessionSeconds": 19,
-      "playTimeSeconds": 23328,
+      "playTimeSeconds": 23388,
       "money": 48913,
       "gold": 60,
       "fame": 355,
@@ -45,12 +45,22 @@
       "steamId": "76561199023617426",
       "name": "AquaGen4ik",
       "sessionSeconds": 19,
-      "playTimeSeconds": 48332,
+      "playTimeSeconds": 48392,
       "money": 413061,
       "gold": 35,
       "fame": 1919,
       "rank": 22
+    },
+    {
+      "steamId": "76561198611677089",
+      "name": "Love",
+      "sessionSeconds": 17,
+      "playTimeSeconds": 116550,
+      "money": 204300,
+      "gold": 500,
+      "fame": 1815,
+      "rank": 3
     }
   ],
-  "updated": "2026-12-08T09:05:44.363Z"
+  "updated": "2026-12-08T09:06:44.376Z"
 }
