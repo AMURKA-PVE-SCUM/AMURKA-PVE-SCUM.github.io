@@ -1,11 +1,21 @@
 {
-  "online": 5,
+  "online": 6,
   "players": [
+    {
+      "steamId": "76561198080496122",
+      "name": "WhiteFang",
+      "sessionSeconds": 126376,
+      "playTimeSeconds": 66784,
+      "money": 4068620,
+      "gold": 200,
+      "fame": 1383,
+      "rank": 19
+    },
     {
       "steamId": "76561198695697712",
       "name": "Симон",
       "sessionSeconds": 2,
-      "playTimeSeconds": 95828,
+      "playTimeSeconds": 95888,
       "money": 1051208,
       "gold": 755,
       "fame": 3729,
@@ -15,7 +25,7 @@
       "steamId": "76561199091901786",
       "name": "Стелс",
       "sessionSeconds": 2,
-      "playTimeSeconds": 10458,
+      "playTimeSeconds": 10518,
       "money": 2000,
       "gold": 10,
       "fame": 18,
@@ -25,7 +35,7 @@
       "steamId": "76561199480908551",
       "name": "gv_61 rus",
       "sessionSeconds": 2,
-      "playTimeSeconds": 25274,
+      "playTimeSeconds": 25334,
       "money": 2374743,
       "gold": 2242,
       "fame": 4508,
@@ -35,8 +45,8 @@
       "steamId": "76561199068619753",
       "name": "Fobos",
       "sessionSeconds": 2,
-      "playTimeSeconds": 17497,
-      "money": 864651,
+      "playTimeSeconds": 17557,
+      "money": 877161,
       "gold": 200,
       "fame": 957,
       "rank": 65
@@ -45,12 +55,12 @@
       "steamId": "76561198068992719",
       "name": "Alina",
       "sessionSeconds": 2,
-      "playTimeSeconds": 62331,
+      "playTimeSeconds": 62391,
       "money": 4531793,
       "gold": 975,
       "fame": 2412,
       "rank": 20
     }
   ],
-  "updated": "2026-12-09T01:47:52.472Z"
+  "updated": "2026-12-09T01:48:52.480Z"
 }
