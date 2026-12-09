@@ -1,11 +1,11 @@
 {
-  "online": 7,
+  "online": 8,
   "players": [
     {
       "steamId": "76561199439595394",
       "name": "Bru",
-      "sessionSeconds": 160046,
-      "playTimeSeconds": 145328,
+      "sessionSeconds": 160106,
+      "playTimeSeconds": 145388,
       "money": 197699,
       "gold": 237,
       "fame": 2184,
@@ -14,8 +14,8 @@
     {
       "steamId": "76561198080496122",
       "name": "WhiteFang",
-      "sessionSeconds": 137898,
-      "playTimeSeconds": 77557,
+      "sessionSeconds": 137958,
+      "playTimeSeconds": 77617,
       "money": 4258250,
       "gold": 227,
       "fame": 1874,
@@ -25,7 +25,7 @@
       "steamId": "76561198028621423",
       "name": "Lesnik",
       "sessionSeconds": 17,
-      "playTimeSeconds": 66138,
+      "playTimeSeconds": 66198,
       "money": 2296877,
       "gold": 10419,
       "fame": 13291,
@@ -35,7 +35,7 @@
       "steamId": "76561198611677089",
       "name": "Love",
       "sessionSeconds": 17,
-      "playTimeSeconds": 144621,
+      "playTimeSeconds": 144681,
       "money": 212300,
       "gold": 555,
       "fame": 1918,
@@ -45,7 +45,7 @@
       "steamId": "76561199758816988",
       "name": "Nikolai",
       "sessionSeconds": 17,
-      "playTimeSeconds": 83335,
+      "playTimeSeconds": 83395,
       "money": 255417,
       "gold": 764,
       "fame": 6880,
@@ -55,7 +55,7 @@
       "steamId": "76561199125649189",
       "name": "HEADLESS",
       "sessionSeconds": 17,
-      "playTimeSeconds": 174729,
+      "playTimeSeconds": 174789,
       "money": 18503840,
       "gold": 4604,
       "fame": 77602,
@@ -65,12 +65,22 @@
       "steamId": "76561199068619753",
       "name": "Fobos",
       "sessionSeconds": 17,
-      "playTimeSeconds": 26720,
+      "playTimeSeconds": 26780,
       "money": 1032535,
       "gold": 215,
       "fame": 999,
       "rank": 51
+    },
+    {
+      "steamId": "76561199091901786",
+      "name": "Стелс",
+      "sessionSeconds": 17,
+      "playTimeSeconds": 11302,
+      "money": 3000,
+      "gold": 15,
+      "fame": 30,
+      "rank": 78
     }
   ],
-  "updated": "2026-12-09T05:00:53.928Z"
+  "updated": "2026-12-09T05:01:53.939Z"
 }
