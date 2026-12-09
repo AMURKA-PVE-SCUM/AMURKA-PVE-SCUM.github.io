@@ -1,11 +1,11 @@
 {
-  "online": 2,
+  "online": 3,
   "players": [
     {
       "steamId": "76561198120086834",
       "name": "Myp3ilka",
       "sessionSeconds": 10,
-      "playTimeSeconds": 32306,
+      "playTimeSeconds": 32366,
       "money": 9851475,
       "gold": 3462,
       "fame": 15050,
@@ -14,13 +14,23 @@
     {
       "steamId": "76561198695697712",
       "name": "Симон",
-      "sessionSeconds": 8,
-      "playTimeSeconds": 89536,
+      "sessionSeconds": 10,
+      "playTimeSeconds": 89596,
       "money": 930032,
       "gold": 750,
-      "fame": 3682,
+      "fame": 3683,
       "rank": 11
+    },
+    {
+      "steamId": "76561198846871689",
+      "name": "THE_PAHA",
+      "sessionSeconds": 10,
+      "playTimeSeconds": 56553,
+      "money": 229767,
+      "gold": 580,
+      "fame": 1942,
+      "rank": 23
     }
   ],
-  "updated": "2026-12-09T00:02:51.624Z"
+  "updated": "2026-12-09T00:03:51.632Z"
 }
