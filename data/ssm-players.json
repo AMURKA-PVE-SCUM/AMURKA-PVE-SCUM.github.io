@@ -1,11 +1,11 @@
 {
-  "online": 7,
+  "online": 8,
   "players": [
     {
       "steamId": "76561199439595394",
       "name": "Bru",
-      "sessionSeconds": 159026,
-      "playTimeSeconds": 144306,
+      "sessionSeconds": 159086,
+      "playTimeSeconds": 144366,
       "money": 196899,
       "gold": 237,
       "fame": 2179,
@@ -14,8 +14,8 @@
     {
       "steamId": "76561199095490074",
       "name": "KeKsIk",
-      "sessionSeconds": 146769,
-      "playTimeSeconds": 21351,
+      "sessionSeconds": 146829,
+      "playTimeSeconds": 21411,
       "money": 974675,
       "gold": 52,
       "fame": 12396,
@@ -24,8 +24,8 @@
     {
       "steamId": "76561198080496122",
       "name": "WhiteFang",
-      "sessionSeconds": 136878,
-      "playTimeSeconds": 76535,
+      "sessionSeconds": 136938,
+      "playTimeSeconds": 76595,
       "money": 4251850,
       "gold": 227,
       "fame": 1847,
@@ -35,7 +35,7 @@
       "steamId": "76561198028621423",
       "name": "Lesnik",
       "sessionSeconds": 18,
-      "playTimeSeconds": 65116,
+      "playTimeSeconds": 65176,
       "money": 2295877,
       "gold": 10414,
       "fame": 13280,
@@ -45,7 +45,7 @@
       "steamId": "76561198611677089",
       "name": "Love",
       "sessionSeconds": 18,
-      "playTimeSeconds": 143599,
+      "playTimeSeconds": 143659,
       "money": 212300,
       "gold": 540,
       "fame": 1917,
@@ -55,22 +55,32 @@
       "steamId": "76561199758816988",
       "name": "Nikolai",
       "sessionSeconds": 18,
-      "playTimeSeconds": 82313,
+      "playTimeSeconds": 82373,
       "money": 255417,
       "gold": 764,
-      "fame": 6878,
+      "fame": 6879,
       "rank": 14
     },
     {
       "steamId": "76561199125649189",
       "name": "HEADLESS",
       "sessionSeconds": 18,
-      "playTimeSeconds": 173707,
+      "playTimeSeconds": 173767,
       "money": 18503840,
       "gold": 4604,
       "fame": 77601,
       "rank": 1
+    },
+    {
+      "steamId": "76561198068992719",
+      "name": "Alina",
+      "sessionSeconds": 8,
+      "playTimeSeconds": 65953,
+      "money": 4532793,
+      "gold": 980,
+      "fame": 2424,
+      "rank": 20
     }
   ],
-  "updated": "2026-12-09T04:43:53.825Z"
+  "updated": "2026-12-09T04:44:53.829Z"
 }
