@@ -4,7 +4,7 @@
       "rank": 1,
       "steamId": "76561199125649189",
       "name": "HEADLESS",
-      "playTimeSeconds": 177246,
+      "playTimeSeconds": 177306,
       "money": 18504840,
       "gold": 4609,
       "fame": 77616,
@@ -24,7 +24,7 @@
       "rank": 3,
       "steamId": "76561198611677089",
       "name": "Love",
-      "playTimeSeconds": 147138,
+      "playTimeSeconds": 147198,
       "money": 213300,
       "gold": 560,
       "fame": 1930,
@@ -54,7 +54,7 @@
       "rank": 6,
       "steamId": "76561198352984050",
       "name": "Vlad",
-      "playTimeSeconds": 122453,
+      "playTimeSeconds": 122513,
       "money": 1450957,
       "gold": 5090,
       "fame": 8495,
@@ -122,6 +122,16 @@
     },
     {
       "rank": 13,
+      "steamId": "76561199758816988",
+      "name": "Nikolai",
+      "playTimeSeconds": 85252,
+      "money": 255417,
+      "gold": 764,
+      "fame": 6881,
+      "isOnline": true
+    },
+    {
+      "rank": 14,
       "steamId": "76561199023617426",
       "name": "AquaGen4ik",
       "playTimeSeconds": 85246,
@@ -131,17 +141,17 @@
       "isOnline": false
     },
     {
-      "rank": 14,
-      "steamId": "76561199758816988",
-      "name": "Nikolai",
-      "playTimeSeconds": 85192,
-      "money": 255417,
-      "gold": 764,
-      "fame": 6881,
+      "rank": 15,
+      "steamId": "76561198080496122",
+      "name": "WhiteFang",
+      "playTimeSeconds": 80134,
+      "money": 3462044,
+      "gold": 232,
+      "fame": 1897,
       "isOnline": true
     },
     {
-      "rank": 15,
+      "rank": 16,
       "steamId": "76561198780187270",
       "name": "Ivanesa",
       "playTimeSeconds": 80110,
@@ -149,16 +159,6 @@
       "gold": 80,
       "fame": 3901,
       "isOnline": false
-    },
-    {
-      "rank": 16,
-      "steamId": "76561198080496122",
-      "name": "WhiteFang",
-      "playTimeSeconds": 80074,
-      "money": 3462044,
-      "gold": 232,
-      "fame": 1897,
-      "isOnline": true
     },
     {
       "rank": 17,
@@ -194,12 +194,12 @@
       "rank": 20,
       "steamId": "76561198028621423",
       "name": "Lesnik",
-      "playTimeSeconds": 68655,
+      "playTimeSeconds": 68715,
       "money": 2481209,
       "gold": 10420,
       "fame": 13503,
       "isOnline": true
     }
   ],
-  "updated": "2026-12-09T05:42:54.286Z"
+  "updated": "2026-12-09T05:43:54.292Z"
 }
